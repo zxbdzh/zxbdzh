@@ -25,37 +25,25 @@ Hi，我是 zxb —— 全栈开发者，当前深耕 **AI 工具链** 与 **桌
 
 ## ✨ 精选项目
 
-<a href="https://github.com/zxbdzh/Siftmark">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=Siftmark&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="Siftmark" />
-</a>
-<a href="https://github.com/zxbdzh/QuickPane">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=QuickPane&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="QuickPane" />
-</a>
-<a href="https://github.com/zxbdzh/MoLeMa">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=MoLeMa&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="MoLeMa" />
-</a>
-<a href="https://github.com/zxbdzh/pi-newapi-balance">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=pi-newapi-balance&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="pi-newapi-balance" />
-</a>
-<a href="https://github.com/zxbdzh/xige-quiz-nuxt">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=xige-quiz-nuxt&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="xige-quiz-nuxt" />
-</a>
-<a href="https://github.com/zxbdzh/lan-classroom-control">
-  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=lan-classroom-control&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="lan-classroom-control" />
-</a>
+| 项目 | 一句话 | 技术栈 |
+| --- | --- | --- |
+| [Siftmark](https://github.com/zxbdzh/Siftmark) | 本地优先的 Chromium AI 书签管理器，原生书签始终是唯一事实来源 | TypeScript · WXT · React |
+| [QuickPane](https://github.com/zxbdzh/QuickPane) | 随叫随收的轻量 Windows 浏览器，一个快捷键整窗显隐 | Tauri 2 · React 19 |
+| [MoLeMa](https://github.com/zxbdzh/MoLeMa) | 专为程序员打造的摸鱼神器：RSS / 笔记 / Todo / 新闻 | Electron · React |
+| [pi-newapi-balance](https://github.com/zxbdzh/pi-newapi-balance) | Pi 终端页脚实时显示 New API 余额，扣款瞬间滚动动画 | TypeScript · Pi Package |
+| [xige-quiz-nuxt](https://github.com/zxbdzh/xige-quiz-nuxt) | 把重点笔记 PDF 自动解析成可练习题库，跨设备同步进度 | Nuxt 3 · Drizzle |
+| [lan-classroom-control](https://github.com/zxbdzh/lan-classroom-control) | 学校机房局域网 C/S 管控：屏幕广播、黑屏肃静、文件分发 | Python · PyQt5 |
 
 ## 📈 数据
 
-<div align="center">
+<p>
+  <a href="https://github.com/zxbdzh?tab=followers"><img src="https://img.shields.io/github/followers/zxbdzh?style=flat&logo=github&label=followers&color=00f5ff&labelColor=111" alt="followers" /></a>
+  <img src="https://img.shields.io/badge/commits%20%C2%B7%20last%2012m-2931-41f287?style=flat&logo=git&logoColor=41f287&labelColor=111" alt="commits" />
+  <img src="https://img.shields.io/badge/public%20repos-62-7c3aed?style=flat&logo=github&logoColor=7c3aed&labelColor=111" alt="repos" />
+  <img src="https://img.shields.io/badge/stars%20earned-18-ff3864?style=flat&logo=star&logoColor=ff3864&labelColor=111" alt="stars" />
+</p>
 
-<a href="https://github.com/zxbdzh">
-  <img width="52%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=zxbdzh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&include_all_commits=true" alt="GitHub stats" />
-</a>
-<a href="https://github.com/zxbdzh">
-  <img width="44%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=zxbdzh&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
-</a>
-
-</div>
+<img src="./image/langs.svg" alt="Top languages" width="640" />
 
 ## 🚧 当前状态
 
