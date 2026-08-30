@@ -26,22 +26,22 @@ Hi，我是 zxb —— 全栈开发者，当前深耕 **AI 工具链** 与 **桌
 ## ✨ 精选项目
 
 <a href="https://github.com/zxbdzh/Siftmark">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=Siftmark&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="Siftmark" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=Siftmark&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="Siftmark" />
 </a>
 <a href="https://github.com/zxbdzh/QuickPane">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=QuickPane&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="QuickPane" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=QuickPane&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="QuickPane" />
 </a>
 <a href="https://github.com/zxbdzh/MoLeMa">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=MoLeMa&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="MoLeMa" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=MoLeMa&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="MoLeMa" />
 </a>
 <a href="https://github.com/zxbdzh/pi-newapi-balance">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=pi-newapi-balance&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="pi-newapi-balance" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=pi-newapi-balance&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="pi-newapi-balance" />
 </a>
 <a href="https://github.com/zxbdzh/xige-quiz-nuxt">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=xige-quiz-nuxt&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="xige-quiz-nuxt" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=xige-quiz-nuxt&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="xige-quiz-nuxt" />
 </a>
 <a href="https://github.com/zxbdzh/lan-classroom-control">
-  <img align="center" width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=zxbdzh&repo=lan-classroom-control&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="lan-classroom-control" />
+  <img align="center" width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=zxbdzh&repo=lan-classroom-control&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&bg_color=0d1117&border_color=21262d&show_owner=false" alt="lan-classroom-control" />
 </a>
 
 ## 📈 数据
@@ -49,10 +49,10 @@ Hi，我是 zxb —— 全栈开发者，当前深耕 **AI 工具链** 与 **桌
 <div align="center">
 
 <a href="https://github.com/zxbdzh">
-  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=zxbdzh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&include_all_commits=true" alt="GitHub stats" />
+  <img width="52%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=zxbdzh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&icon_color=41f287&include_all_commits=true" alt="GitHub stats" />
 </a>
 <a href="https://github.com/zxbdzh">
-  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zxbdzh&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+  <img width="44%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=zxbdzh&layout=compact&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 </a>
 
 </div>
@@ -66,8 +66,6 @@ writing:  ["技术文章 · blog.zxbdwy.online"]
 ```
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=zxbdzh&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F5FF&line=FF3864&point=41F287&area=true" alt="GitHub activity graph" />
 
 <br />
 
