@@ -65,13 +65,18 @@ test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚�
   const data = structuredClone(sample);
   assert.equal(update(data, root).length, 4);
   assert.deepEqual(update(data, root), []);
+  const cover = md => md.match(/<a href="https:\/\/zxbdzh\.github\.io\/zxbdzh\/"><picture>.*?<\/picture><\/a>/)?.[0];
+  const before = cover(readFileSync(readme, 'utf8'));
+  assert.equal(before?.match(/curve(-mobile)?\.svg\?v=[a-f\d]+/g)?.length, 2);
   data.repos[0].stars++;
   assert.deepEqual(update(data, root), ['README.md', 'site/data.json']);
+  assert.equal(cover(readFileSync(readme, 'utf8')), before);
   data.days.push(1234);
   data.prs.push({ repo: 'example/repo', number: 5, title: 'A < B & C', date: '2025-01-01' });
   assert.equal(update(data, root).length, 4);
   assert.deepEqual(update(data, root), []);
   const md = readFileSync(readme, 'utf8');
+  assert.notEqual(cover(md), before);
   assert(md.startsWith('开头') && md.endsWith('结尾'));
   assert.match(md, /A &lt; B &amp; C/);
   assert.match(md, /2025-01-01/);

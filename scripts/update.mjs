@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { hash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { chart, summary } from '../site/chart.mjs';
 import { escapeText, groups, projects, searchUrl } from '../site/works.mjs';
@@ -21,7 +22,7 @@ ${links.join('\n')}
 
 ${data.first} 至 ${last}　·　**${total}** 次贡献　·　活跃 **${active}** 天　·　最长连续 **${best}** 天
 
-在其他账号的 **${repos.length}** 个仓库里，[**${data.prs.length}** 个 PR 已合并 ↗](${searchUrl(period)})。
+在 **${repos.length}** 个外部仓库中，[**${data.prs.length}** 个 PR 已合并 ↗](${searchUrl(period)})。
 
 ${details.join('\n\n')}`;
 }
@@ -38,16 +39,31 @@ function works(repos) {
 </table>`;
 }
 
+function cover(version) {
+  // GitHub 会把多行内联标签拆成几段，首图与外层链接须保持在同一行。
+  const base = 'https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site';
+  return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+
+[按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)`;
+}
+
 export function render(data, readme) {
   const start = '<!-- profile:start -->', end = '<!-- profile:end -->';
   assert(readme.split(start).length === 2 && readme.split(end).length === 2 && readme.indexOf(start) < readme.indexOf(end), 'README 自动区标记异常');
   assert.deepEqual(data.repos.map(r => r.name), Object.keys(projects));
-  const next = [readme.slice(0, readme.indexOf(start) + start.length), contributions(data), works(data.repos), readme.slice(readme.indexOf(end))].join('\n\n');
+  // 原图会缓存五分钟，只有图形内容变更才更新两种尺寸的地址。
+  const desktop = chart(data), mobile = chart(data, true);
+  const version = hash('sha256', desktop + mobile).slice(0, 12);
+  const next = [
+    readme.slice(0, readme.indexOf(start) + start.length),
+    cover(version), contributions(data), works(data.repos),
+    readme.slice(readme.indexOf(end)),
+  ].join('\n\n');
   return {
     'README.md': next,
     'site/data.json': JSON.stringify(data) + '\n',
-    'site/curve.svg': chart(data),
-    'site/curve-mobile.svg': chart(data, true),
+    'site/curve.svg': desktop,
+    'site/curve-mobile.svg': mobile,
   };
 }
 
