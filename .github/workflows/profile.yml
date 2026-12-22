@@ -3,7 +3,7 @@ name: 刷新个人主页
 on:
   schedule:
     # 避开整点高峰；这是检查间隔，不是 GitHub 的数据延迟承诺。
-    - cron: '3-58/5 * * * *'
+    - cron: '2,7,12,17,22,27,32,37,42,47,52,57 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
