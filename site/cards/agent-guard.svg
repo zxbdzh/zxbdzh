@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="492" height="133" viewBox="0 0 492 133" role="img" aria-label="agent-guard · 电脑忙时，让 AI 任务排队。">
+  <defs><radialGradient id="bg" cx="64%" cy="110%" r="100%"><stop stop-color="#0c152c"/><stop offset="1" stop-color="#10172d"/></radialGradient></defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <g transform="translate(28 43) scale(2)"> <rect x="0.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="7.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="14.5" y="3" width="2" height="18" rx="1" fill="#e6edf3"/> <rect x="17.5" y="9" width="6" height="6" rx="1" fill="#3fb950"/> </g>
+  <g font-family="Arial,Microsoft YaHei,sans-serif" fill="#f3f6ff">
+    <text x="102" y="60" font-size="26" font-weight="700" letter-spacing="-1">agent-guard</text>
+    <text x="102" y="92" font-size="19" fill="#c9d4e9">电脑忙时，让 AI 任务排队。</text>
+  </g>
+  <path d="M 449 73 l 14 -14 m -12 0 h 12 v 12" stroke="#8ea5cb" stroke-width="2.5" fill="none"/>
+</svg>

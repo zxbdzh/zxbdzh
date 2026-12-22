@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>zxbdzh · 贡献与作品</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23060916'/%3E%3Cpath d='M6 8h16L7 24h17' fill='none' stroke='%2367f2fe' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./profile.css">
+  <script type="module" src="./profile.mjs"></script>
+</head>
+<body>
+<main>
+  <header><b>zxbdzh</b><span>/ 贡献与作品</span><a href="https://github.com/zxbdzh">GitHub ↗</a></header>
+  <article><section id="B" aria-label="zxbdzh 的贡献与软件">
+    <div id="graph">
+      <div id="cover"><picture><source media="(max-width:620px)" srcset="curve-mobile.svg"><img src="curve.svg" alt="zxbdzh · 重复的事做两遍，第三遍写工具。"></picture></div>
+      <div id="terrain" title="点折线查看当天贡献" hidden></div><span id="cursor" hidden></span>
+    </div>
+    <p id="status" role="status">正在读取贡献记录…</p>
+    <noscript><a href="https://github.com/zxbdzh">在 GitHub 上查看完整记录 ↗</a></noscript>
+    <div id="content" hidden>
+      <div id="picker">
+        <button id="prev" aria-label="前一天">‹</button>
+        <output id="when" for="range" aria-live="polite"></output>
+        <input id="range" type="range" min="0" step="1" aria-label="按日期查看贡献">
+        <button id="reset">回到峰值</button>
+        <button id="next" aria-label="后一天">›</button>
+      </div>
+      <div id="selected" aria-live="polite"></div>
+      <details id="cal">
+        <summary>展开逐日贡献日历</summary>
+        <svg id="daymap" aria-label="点击日期或使用上方时间轴查看每日贡献"></svg>
+        <p>每列是一周，颜色越亮表示当天贡献越多。点选日期查看记录。</p>
+      </details>
+      <div id="ledger"></div>
+      <div class="works-title"><h2>我做的工具</h2><a href="https://github.com/zxbdzh?tab=repositories">更多作品 ↗</a></div>
+      <div id="C"></div>
+    </div>
+  </section></article>
+</main>
+</body>
+</html>

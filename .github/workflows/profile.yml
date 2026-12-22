@@ -1,0 +1,69 @@
+name: 刷新个人主页
+
+on:
+  schedule:
+    # 避开整点高峰；这是检查间隔，不是 GitHub 的数据延迟承诺。
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['site/**', 'scripts/**', 'README.md', '.github/workflows/profile.yml']
+
+permissions: {}
+concurrency:
+  group: profile-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'zxbdzh/zxbdzh' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.save.outputs.deploy }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+      - run: node --test scripts/profile.test.mjs
+      - run: node scripts/update.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - id: save
+        run: |
+          git add -- README.md site/data.json site/curve.svg site/curve-mobile.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'chore(profile): 同步公开贡献与作品数据' -m '- 按访客日历更新主页与交互页快照'
+            git push origin HEAD:main
+          elif [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            echo '数据未变，跳过提交和部署。'
+            exit 0
+          fi
+          # 手动运行也可重试此前失败的 Pages 部署，不创建空提交。
+          echo 'deploy=true' >> "$GITHUB_OUTPUT"
+      - if: steps.save.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site
+
+  publish:
+    needs: sync
+    if: needs.sync.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
