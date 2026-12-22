@@ -1,7 +1,4 @@
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture>
-  <source media="(max-width: 620px)" srcset="./site/curve-mobile.svg">
-  <img width="100%" src="./site/curve.svg" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。">
-</picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg"><img width="100%" src="./site/curve.svg" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
 
