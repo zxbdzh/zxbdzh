@@ -1,12 +1,12 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=32bcb40be034"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=32bcb40be034" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=606c6e204ba3"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=606c6e204ba3" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
 
 ## 开源贡献
 
-2025-12-21 至 2026-12-23　·　**8,597** 次贡献　·　活跃 **297** 天　·　最长连续 **108** 天
+2025-12-21 至 2026-12-23　·　**8,606** 次贡献　·　活跃 **298** 天　·　最长连续 **109** 天
 
 参与 **5** 个外部仓库　[**32 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)
 
@@ -27,10 +27,10 @@
   <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/98">#98　把收藏写回歌曲所在的平台</a></li>
   <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/97">#97　按 Wi-Fi 和移动网络分别设置音质</a></li>
   <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/96">#96　只有普通 LRC 时也能显示原文歌词</a></li>
-  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/93">#93　拖动分享卡上的二维码</a></li>
-  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/92">#92　从播放页找相似歌曲</a></li>
-  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/91">#91　连上蓝牙播放时，系统媒体栏跟着唱词走</a></li>
   <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/90">#90　按时间配对双语歌词</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/91">#91　连上蓝牙播放时，系统媒体栏跟着唱词走</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/92">#92　从播放页找相似歌曲</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/93">#93　拖动分享卡上的二维码</a></li>
   <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/85">#85　锁定桌面歌词后，鼠标可以点到下层窗口</a></li>
   <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/83">#83　让逐字歌词和多行译文对齐</a></li>
   <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/81">#81　桌面歌词跟着封面换色</a></li>
