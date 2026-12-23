@@ -1,14 +1,14 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=c6828a3f57f2"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=c6828a3f57f2" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=32bcb40be034"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=32bcb40be034" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
 
 ## 开源贡献
 
-2025-12-21 至 2026-12-22　·　**8,597** 次贡献　·　活跃 **297** 天　·　最长连续 **108** 天
+2025-12-21 至 2026-12-23　·　**8,597** 次贡献　·　活跃 **297** 天　·　最长连续 **108** 天
 
-在 **5** 个外部仓库中，[**32** 个 PR 已合并 ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-22)。
+在 **5** 个外部仓库中，[**32** 个 PR 已合并 ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)。
 
 <details>
 <summary><strong>kunkundi/crossdesk</strong>　3 PR · 安卓手机一次发多个文件，接收时逐个保存</summary>
