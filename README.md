@@ -1,12 +1,12 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=f2cf41ea4020"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=f2cf41ea4020" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=f14bc7e2c923"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=f14bc7e2c923" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
 
 ## 开源贡献
 
-2025-12-21 至 2026-12-23　·　**8,663** 次贡献　·　活跃 **298** 天　·　最长连续 **109** 天
+2025-12-21 至 2026-12-23　·　**8,664** 次贡献　·　活跃 **298** 天　·　最长连续 **109** 天
 
 参与 **5** 个外部仓库　[**34 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)
 
