@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { calendar, merged } from './github.mjs';
+import { refreshIcons } from './merge-icons.mjs';
 import { render, update } from './update.mjs';
 import { dateAt, summary } from '../site/chart.mjs';
 import { projects } from '../site/works.mjs';
@@ -48,6 +49,9 @@ test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓�
   const result = await merged(first, last, get);
   assert.equal(result.length, 101);
   assert.equal(result[0].number, 101);
+  items[0].pull_request.merged_at = last + 'T20:00:00Z';
+  const [latest] = await merged(first, last, get);
+  assert.deepEqual(latest, { repo: 'other/project', number: 1, date: last, title: '改动' });
   await assert.rejects(merged(first, last, async () => ({ incomplete_results: true, total_count: 0, items: [] })), /不完整/);
   items[100] = items[0];
   await assert.rejects(merged(first, last, get), /重复/);
@@ -78,15 +82,80 @@ test('按仓库合并数排列，图片、展开记录和近 30 天走势对应�
   assert.match(secondRow, /d="M130\.5 0v-\d+" stroke="url\(#activity\)"/);
 });
 
+test('新仓库自动取同仓库 Logo；同名项目互不覆盖，无标志时明确显示所属账号头像', async () => {
+  const data = { ...sample, prs: ['team/app', 'other/app'].map(repo => ({ repo, number: 1, title: '添加中文说明', date: last })) };
+  const calls = [];
+  const encode = text => Buffer.from(text).toString('base64');
+  const logo = '<svg xmlns="http://www.w3.org/2000/svg"><circle r="5"/></svg>';
+  const get = async path => {
+    calls.push(path);
+    if (path === '/repos/team/app/readme') return { path: 'README.md', content: encode('<img src="./docs/icon.svg" alt="App Logo">') };
+    if (path === '/repos/team/app/contents/docs/icon.svg') return { type: 'file', path: 'docs/icon.svg', encoding: 'base64', content: encode(logo), sha: 'a' };
+    if (path === '/repos/other/app/readme') return { path: 'README.md', content: encode('![logo](https://outside.example/icon.png) ![logo](../icon.svg)') };
+    if (path === 'https://avatars.githubusercontent.com/other?s=96') return Buffer.from('<svg><path d="M0 0"/></svg>');
+    throw Error('不应读取：' + path);
+  };
+  const icons = await refreshIcons(data, sample, {}, { get });
+  assert.equal(icons['team/app'].data, 'data:image/svg+xml;base64,' + encode(logo));
+  assert.equal(icons['other/app'].source, 'https://avatars.githubusercontent.com/other?s=96');
+  assert.equal(calls.length, 4);
+  const files = render(data, stub, icons);
+  assert(files['site/merges.svg'].includes(icons['team/app'].data));
+  assert.match(files['README.md'], /other\/app · 添加中文说明 · 1 个已合并 PR · 图为仓库所属账号头像/);
+  assert.deepEqual(JSON.parse(files['scripts/merge-icons.json']), icons);
+  assert.deepEqual(await refreshIcons(data, data, icons, { get }), icons);
+  assert.equal(calls.length, 4, '相同快照不重复取图');
+});
+
+test('新合并替换旧摘要；换日检查新标志；取图失败保留旧图且不丢贡献', async t => {
+  const repo = 'spacering-net/codeg';
+  const previous = { ...sample, prs: [{ repo, number: 1345, date: last, title: '旧记录' }] };
+  const data = { ...sample, prs: [{ repo, number: 1500, date: last, title: '新增文件预览' }, ...previous.prs] };
+  const cached = { [repo]: { path: 'public/icon.svg', sha: 'old', data: 'data:image/svg+xml;base64,PHN2Zz48L3N2Zz4=', source: 'cached' } };
+  const calls = [];
+  const get = async path => {
+    calls.push(path);
+    if (path.endsWith('/readme')) return { path: 'README.md', content: Buffer.from('![Logo](https://raw.githubusercontent.com/spacering-net/codeg/main/new.svg)').toString('base64') };
+    return { type: 'file', path: 'new.svg', encoding: 'base64', sha: 'new', content: Buffer.from('<svg><circle r="8"/></svg>').toString('base64') };
+  };
+  const icons = await refreshIcons(data, previous, cached, { get });
+  assert.equal(icons[repo].path, 'new.svg');
+  assert.deepEqual(calls, ['/repos/spacering-net/codeg/readme', '/repos/spacering-net/codeg/contents/new.svg']);
+  const next = { ...data, days: [...days, 0] };
+  assert.deepEqual(await refreshIcons(next, data, cached, { get }), icons);
+  const warnings = t.mock.method(console, 'warn', () => {});
+  const failed = await refreshIcons(data, previous, cached, { get: async () => { throw Error('离线'); } });
+  assert.deepEqual(failed, cached);
+  assert.equal(warnings.mock.callCount(), 1);
+  const files = render(data, stub, failed);
+  assert(files['site/merges.svg'].includes(cached[repo].data));
+  assert.equal(files['site/merges.svg'].split('新增文件预览').length - 1, 2, '宽窄屏都采用最新合并标题');
+  assert.match(files['README.md'], /新增文件预览 · 2 个已合并 PR/);
+  assert.match(files['README.md'], /codeg\/pull\/1500/);
+  assert.notEqual(render(data, stub, icons)['README.md'], files['README.md'], '仅换图也刷新 README 图片地址');
+  // 缺图时新仓库仍可展开，下一次普通定时刷新不必等到换日就会补齐。
+  const empty = await refreshIcons(data, previous, {}, { get: async () => { throw Error('离线'); } });
+  assert.match(render(data, stub, empty)['README.md'], /codeg\/pull\/1500/);
+  assert.deepEqual(await refreshIcons(data, data, empty, { get }), icons);
+  const unsafe = async path => {
+    const file = await get(path);
+    if (file.type === 'file') file.content = Buffer.from('<svg><script>void 0</script></svg>').toString('base64');
+    return file;
+  };
+  assert.deepEqual(await refreshIcons(data, data, cached, { get: unsafe, manual: true }), cached);
+  assert.equal(warnings.mock.callCount(), 3);
+});
+
 test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚动，手工内容保留', t => {
   const dir = mkdtempDisposableSync(join(tmpdir(), 'profile-check-'));
   t.after(() => dir.remove());
   const root = pathToFileURL(dir.path + sep);
   mkdirSync(new URL('site/', root));
+  mkdirSync(new URL('scripts/', root));
   const readme = new URL('README.md', root);
   writeFileSync(readme, stub);
   const data = structuredClone(sample);
-  assert.equal(update(data, root).length, 5);
+  assert.equal(update(data, root).length, 6);
   assert.deepEqual(update(data, root), []);
   const cover = md => md.match(/<a href="https:\/\/zxbdzh\.github\.io\/zxbdzh\/"><picture>.*?<\/picture><\/a>/)?.[0];
   const before = cover(readFileSync(readme, 'utf8'));

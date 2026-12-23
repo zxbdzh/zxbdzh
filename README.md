@@ -11,7 +11,7 @@
 参与 **5** 个外部仓库　[**32 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 26 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=1ffad91c163d#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 26 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/153">#153　歌曲封面从列表滑入详情页</a></li>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/152">#152　给收藏联动加总开关</a></li>
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=1ffad91c163d#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
   <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
@@ -52,21 +52,21 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=1ffad91c163d#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=1ffad91c163d#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=1ffad91c163d#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>

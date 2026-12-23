@@ -1,15 +1,5 @@
 import { dateAt } from '../site/chart.mjs';
 import { escapeText } from '../site/works.mjs';
-import icons from './merge-icons.json' with { type: 'json' };
-
-// 固定到上游的应用图标，SVG 作为 README 图片时不能再向外加载子图。
-const art = {
-  'mytv-android/myMusic': { icon: 'myMusic', brief: '桌面歌词随歌曲封面换色' },
-  'kunkundi/crossdesk': { icon: 'crossdesk', brief: '安卓端批量发送文件' },
-  'spacering-net/codeg': { icon: 'codeg', brief: '从聊天记录直接打开文件' },
-  'beautifulrem/tdl-next': { icon: 'tdl-next', brief: '编写 Telegram 文件操作指南' },
-  'CinderDesk/crossdesk': { icon: 'crossdesk', brief: '验证剪贴板 PNG 兼容性' },
-};
 
 // 缩略新仓库的长名称和标题；完整内容保留在替代文字和展开列表中。
 function short(text, limit) {
@@ -24,10 +14,10 @@ export function mergeRows(repos, last) {
     return dates.map(date => byDate.get(date)?.length ?? 0);
   });
   const max = Math.max(1, ...activity.flat());
-  const entries = repos.map(({ repo, rows, peek, id }, i) => {
+  const entries = repos.map(({ repo, rows, peek, brief, id, logo }, i) => {
     const [owner, name] = repo.split('/');
-    const project = art[repo];
-    const icon = project ? `<use href="#icon-${project.icon}"/>` :
+    // README 图片不能加载外部子图，直接内嵌本次快照里对应仓库的图标。
+    const icon = logo ? `<image width="36" height="36" href="${logo.data}"><desc>${escapeText(logo.source)}</desc></image>` :
       `<text class="name" x="18" y="24" text-anchor="middle">${escapeText(name[0].toUpperCase())}</text>`;
     const bars = activity[i].map((n, j) => n ? `M${j * 4.5} 0v-${4 + Math.round(16 * n / max)}` : '').join('');
     const count = `${rows.length}<tspan class="unit" dx="4">PR</tspan>`;
@@ -36,11 +26,11 @@ export function mergeRows(repos, last) {
 <g class="wide">
   <text class="name" x="55" y="23">${short(name, 12)}</text>
   <text class="owner" x="55" y="41">${short(owner, 16)}</text>
-  <text class="desc" x="190" y="32">${project ? escapeText(peek) : short(peek, 21)}</text>
+  <text class="desc" x="190" y="32">${brief ? escapeText(peek) : short(peek, 21)}</text>
 </g>
 <g class="compact">
   <text class="name" x="50" y="22">${short(name, 10)}<tspan class="owner" dx="7">${short(owner, 13)}</tspan></text>
-  <text class="desc" x="50" y="41">${project?.brief ?? short(peek, 12)}</text>
+  <text class="desc" x="50" y="41">${brief ?? short(peek, 12)}</text>
   <text class="count" x="100%" dx="-3" y="22">${count}</text>
 </g>
 <svg class="wide" x="100%" overflow="visible">
@@ -67,8 +57,6 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 @media(prefers-color-scheme:dark){text{fill:#eff5ff}.desc{fill:#cbd7eb}.owner{fill:#a2b3cd}.badge{fill:#292444}.merge{stroke:#b69aff}.count{fill:#cebaff}.guide{stroke:#35445c}.rule{fill:#303c52}}
 </style>
 <defs>
-${Object.entries(icons).map(([key, { data, source }]) =>
-  `<image id="icon-${key}" width="36" height="36" href="${data}"><desc>${source}</desc></image>`).join('\n')}
 <linearGradient id="activity" gradientUnits="userSpaceOnUse" x1="0" y1="-20" x2="0" y2="0"><stop stop-color="#a871fb"/><stop offset="1" stop-color="#437bff"/></linearGradient>
 <g id="badge" transform="translate(-89 27)">
   <rect class="badge" width="88" height="28" y="-14" rx="14"/>

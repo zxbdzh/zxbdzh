@@ -43,11 +43,11 @@ const labels = {
 };
 
 const highlights = {
-  "kunkundi/crossdesk": "安卓手机一次发多个文件，接收时逐个保存",
-  "mytv-android/myMusic": "桌面歌词跟着封面换色，蓝牙播放时也能看歌词",
-  "spacering-net/codeg": "点聊天里的文件引用，交给系统默认应用打开",
-  "beautifulrem/tdl-next": "给编程助手写了 Telegram 文件操作指南",
-  "CinderDesk/crossdesk": "测试 Windows 剪贴板的两种 PNG 格式"
+  "kunkundi/crossdesk": ["安卓手机一次发多个文件，接收时逐个保存", "安卓端批量发送文件"],
+  "mytv-android/myMusic": ["桌面歌词跟着封面换色，蓝牙播放时也能看歌词", "桌面歌词随歌曲封面换色"],
+  "spacering-net/codeg": ["点聊天里的文件引用，交给系统默认应用打开", "从聊天记录直接打开文件"],
+  "beautifulrem/tdl-next": ["给编程助手写了 Telegram 文件操作指南", "编写 Telegram 文件操作指南"],
+  "CinderDesk/crossdesk": ["测试 Windows 剪贴板的两种 PNG 格式", "验证剪贴板 PNG 兼容性"]
 };
 
 export function groups(prs) {
@@ -62,7 +62,12 @@ export function groups(prs) {
   }
   const order = Object.keys(highlights);
   return [...byRepo].sort(([a], [b]) => order.indexOf(a) - order.indexOf(b))
-    .map(([repo, rows]) => ({ repo, rows, peek: highlights[repo] ?? rows[0].label }));
+    .map(([repo, rows]) => {
+      // 手写概括只覆盖已整理的 PR；新合并的内容直接展示原题，不继续沿用旧成果。
+      const latest = rows[0];
+      const featured = labels[repo + '#' + latest.number] && highlights[repo];
+      return { repo, rows, peek: featured?.[0] ?? latest.label, brief: featured?.[1] };
+    });
 }
 
 export function searchUrl(period) {

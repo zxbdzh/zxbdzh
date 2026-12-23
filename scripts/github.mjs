@@ -32,7 +32,7 @@ export function calendar(html) {
   return { first, days };
 }
 
-async function request(path) {
+export async function request(path, timeout = 20000) {
   const headers = { 'Accept-Language': 'en', 'User-Agent': 'zxbdzh-profile' };
   // 只给 GitHub API 发送当前作业的令牌，网页请求与本地运行均不需要个人凭据。
   const api = path.startsWith('/');
@@ -40,9 +40,10 @@ async function request(path) {
     headers.Authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
   }
   const res = await fetch(api ? 'https://api.github.com' + path : path, {
-    headers, redirect: 'error', signal: AbortSignal.timeout(20000),
+    headers, redirect: 'error', signal: AbortSignal.timeout(timeout),
   });
-  if (!res.ok) throw new Error(path + ': HTTP ' + res.status);
+  if (!res.ok) throw Object.assign(new Error(path + ': HTTP ' + res.status), { status: res.status });
+  if (path.startsWith('https://avatars.githubusercontent.com/')) return Buffer.from(await res.arrayBuffer());
   return api ? res.json() : res.text();
 }
 
@@ -64,11 +65,14 @@ export async function merged(first, last, get = request) {
       const date = pull_request?.merged_at?.slice(0, 10);
       assert(match && !/^zxbdzh\//i.test(match[1]) && user.login === 'zxbdzh' && title?.trim() && date >= first && date <= last, '非预期 PR');
       assert(!records.has(html_url), 'PR 翻页重复');
-      records.set(html_url, { repo: match[1], number: Number(match[2]), date, title });
+      records.set(html_url, { repo: match[1], number: Number(match[2]), date, title, mergedAt: pull_request.merged_at });
     }
     if (records.size === expected) break;
   }
-  return [...records.values()].sort((a, b) => b.date.localeCompare(a.date) || a.repo.localeCompare(b.repo) || b.number - a.number);
+  // 同一天先开的 PR 也可能最后合并，摘要按实际合并时刻取最新一条。
+  return [...records.values()]
+    .sort((a, b) => b.mergedAt.localeCompare(a.mergedAt) || a.repo.localeCompare(b.repo) || b.number - a.number)
+    .map(({ mergedAt, ...pr }) => pr);
 }
 
 export async function collect(get = request) {
