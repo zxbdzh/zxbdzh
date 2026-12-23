@@ -4,15 +4,18 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { chart, summary } from '../site/chart.mjs';
 import { escapeText, groups, projects, searchUrl } from '../site/works.mjs';
 import { collect } from './github.mjs';
+import { mergeRows } from './merge-rows.mjs';
 
-function contributions(data) {
-  const { last, total, active, best } = summary(data);
+const base = 'https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site';
+
+function contributions(data, repos, version, { last, total, active, best }) {
   const period = `${data.first}..${last}`;
-  const repos = groups(data.prs);
-  const details = repos.map(({ repo, rows, peek }) => {
-    const links = rows.map(pr => `  <li>${pr.date.slice(5)}　<a href="${pr.url}">#${pr.number}　${escapeText(pr.label)}</a></li>`);
+  const details = repos.map(({ repo, rows, peek, id }) => {
+    const links = rows.map(pr => `  <li><code>${pr.date.slice(5)}</code>　<a href="${pr.url}">#${pr.number}　${escapeText(pr.label)}</a></li>`);
+    const alt = `${repo} · ${escapeText(peek).replaceAll('"', '&quot;')} · ${rows.length} 个已合并 PR`;
+    // 图片须放在 picture 中，否则 GitHub 会自动加原图链接，点整行就不能展开。
     return `<details>
-<summary><strong>${repo}</strong>　${rows.length} PR · ${escapeText(peek)}</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="${base}/merges.svg?v=${version}#${id}" alt="${alt}" title="${repo} 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
 ${links.join('\n')}
 </ul>
@@ -22,7 +25,7 @@ ${links.join('\n')}
 
 ${data.first} 至 ${last}　·　**${total}** 次贡献　·　活跃 **${active}** 天　·　最长连续 **${best}** 天
 
-在 **${repos.length}** 个外部仓库中，[**${data.prs.length}** 个 PR 已合并 ↗](${searchUrl(period)})。
+参与 **${repos.length}** 个外部仓库　[**${data.prs.length} 个已合并 PR** ↗](${searchUrl(period)})
 
 ${details.join('\n\n')}`;
 }
@@ -41,7 +44,6 @@ function works(repos) {
 
 function cover(version) {
   // GitHub 会把多行内联标签拆成几段，首图与外层链接须保持在同一行。
-  const base = 'https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site';
   return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)`;
@@ -54,9 +56,15 @@ export function render(data, readme) {
   // 原图会缓存五分钟，只有图形内容变更才更新两种尺寸的地址。
   const desktop = chart(data), mobile = chart(data, true);
   const version = hash('sha256', desktop + mobile).slice(0, 12);
+  // 用仓库名而非排名定位图片，旧 README 遇到新排序也不会展开另一个仓库。
+  const repos = groups(data.prs).sort((a, b) => b.rows.length - a.rows.length)
+    .map(group => ({ ...group, id: group.repo.replace('/', '.') }));
+  const stats = summary(data);
+  const merges = mergeRows(repos, stats.last);
+  const mergeVersion = hash('sha256', merges).slice(0, 12);
   const next = [
     readme.slice(0, readme.indexOf(start) + start.length),
-    cover(version), contributions(data), works(data.repos),
+    cover(version), contributions(data, repos, mergeVersion, stats), works(data.repos),
     readme.slice(readme.indexOf(end)),
   ].join('\n\n');
   return {
@@ -64,6 +72,7 @@ export function render(data, readme) {
     'site/data.json': JSON.stringify(data) + '\n',
     'site/curve.svg': desktop,
     'site/curve-mobile.svg': mobile,
+    'site/merges.svg': merges,
   };
 }
 

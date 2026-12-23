@@ -55,6 +55,29 @@ test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓�
   await assert.rejects(merged(first, last, get), /非预期/);
 });
 
+test('按仓库合并数排列，图片、展开记录和近 30 天走势对应同一仓库', () => {
+  const prs = [
+    { repo: 'other/b', date: last, number: 3, title: 'A "quote" < B & C' },
+    { repo: 'other/a', date: '2024-12-02', number: 2, title: '窗口首日' },
+    { repo: 'other/a', date: '2024-12-01', number: 1, title: '更早的记录' },
+  ];
+  const files = render({ ...sample, prs }, stub);
+  const svg = files['site/merges.svg'];
+  const details = files['README.md'].split('<details>').slice(1);
+  assert.equal(details.length, 2);
+  assert.match(details[0], /#other\.a" alt="other\/a .*2 个已合并 PR/);
+  assert.match(details[1], /#other\.b" alt="other\/b .*&quot;quote&quot; &lt; B &amp; C/);
+  for (const { repo, number } of prs) {
+    assert(details[repo === 'other/a' ? 0 : 1].includes('href="https://github.com/' + repo + '/pull/' + number + '"'));
+  }
+  assert.match(svg, /A "quote" &lt; B &amp; C/);
+  const [, firstRow, secondRow] = svg.split('<g class="row"');
+  assert.match(firstRow, /id="other\.a"/);
+  assert.match(secondRow, /id="other\.b"/);
+  assert.match(firstRow, /d="M0 0v-\d+" stroke="url\(#activity\)"/);
+  assert.match(secondRow, /d="M130\.5 0v-\d+" stroke="url\(#activity\)"/);
+});
+
 test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚动，手工内容保留', t => {
   const dir = mkdtempDisposableSync(join(tmpdir(), 'profile-check-'));
   t.after(() => dir.remove());
@@ -63,7 +86,7 @@ test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚�
   const readme = new URL('README.md', root);
   writeFileSync(readme, stub);
   const data = structuredClone(sample);
-  assert.equal(update(data, root).length, 4);
+  assert.equal(update(data, root).length, 5);
   assert.deepEqual(update(data, root), []);
   const cover = md => md.match(/<a href="https:\/\/zxbdzh\.github\.io\/zxbdzh\/"><picture>.*?<\/picture><\/a>/)?.[0];
   const before = cover(readFileSync(readme, 'utf8'));
@@ -73,7 +96,7 @@ test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚�
   assert.equal(cover(readFileSync(readme, 'utf8')), before);
   data.days.push(1234);
   data.prs.push({ repo: 'example/repo', number: 5, title: 'A < B & C', date: '2025-01-01' });
-  assert.equal(update(data, root).length, 4);
+  assert.equal(update(data, root).length, 5);
   assert.deepEqual(update(data, root), []);
   const md = readFileSync(readme, 'utf8');
   assert.notEqual(cover(md), before);

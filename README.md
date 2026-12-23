@@ -8,67 +8,67 @@
 
 2025-12-21 至 2026-12-23　·　**8,597** 次贡献　·　活跃 **297** 天　·　最长连续 **108** 天
 
-在 **5** 个外部仓库中，[**32** 个 PR 已合并 ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)。
+参与 **5** 个外部仓库　[**32 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)
 
 <details>
-<summary><strong>kunkundi/crossdesk</strong>　3 PR · 安卓手机一次发多个文件，接收时逐个保存</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 26 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li>12-13　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
-  <li>12-05　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
-  <li>12-04　<a href="https://github.com/kunkundi/crossdesk/pull/510">#510　在手机上用双指滚动远程桌面</a></li>
+  <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/153">#153　歌曲封面从列表滑入详情页</a></li>
+  <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/152">#152　给收藏联动加总开关</a></li>
+  <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/151">#151　窄屏下保留音质信息</a></li>
+  <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/150">#150　电视设置页按窗口宽度分栏</a></li>
+  <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/149">#149　让读屏工具能识别更新按钮</a></li>
+  <li><code>12-18</code>　<a href="https://github.com/mytv-android/myMusic/pull/130">#130　按平台和收听轨迹调整推荐频率</a></li>
+  <li><code>12-11</code>　<a href="https://github.com/mytv-android/myMusic/pull/118">#118　批量保存歌曲封面到相册</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/103">#103　给桌面歌词加半透明背景</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/102">#102　桌面歌词太长时分成两行</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/101">#101　分开控制翻译、音译和下一句</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/99">#99　给锁定的媒体卡换上锁图标</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/98">#98　把收藏写回歌曲所在的平台</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/97">#97　按 Wi-Fi 和移动网络分别设置音质</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/mytv-android/myMusic/pull/96">#96　只有普通 LRC 时也能显示原文歌词</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/93">#93　拖动分享卡上的二维码</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/92">#92　从播放页找相似歌曲</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/91">#91　连上蓝牙播放时，系统媒体栏跟着唱词走</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/90">#90　按时间配对双语歌词</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/85">#85　锁定桌面歌词后，鼠标可以点到下层窗口</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/83">#83　让逐字歌词和多行译文对齐</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/81">#81　桌面歌词跟着封面换色</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/mytv-android/myMusic/pull/79">#79　点歌手名直达歌手页</a></li>
+  <li><code>12-03</code>　<a href="https://github.com/mytv-android/myMusic/pull/71">#71　漫游时跨平台推荐音乐</a></li>
+  <li><code>12-02</code>　<a href="https://github.com/mytv-android/myMusic/pull/69">#69　在系统媒体卡上收藏和切换桌面歌词</a></li>
+  <li><code>11-29</code>　<a href="https://github.com/mytv-android/myMusic/pull/60">#60　分享卡二维码直达原曲</a></li>
+  <li><code>11-27</code>　<a href="https://github.com/mytv-android/myMusic/pull/48">#48　将收藏同步回音乐平台账号</a></li>
 </ul>
 </details>
 
 <details>
-<summary><strong>mytv-android/myMusic</strong>　26 PR · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li>12-21　<a href="https://github.com/mytv-android/myMusic/pull/153">#153　歌曲封面从列表滑入详情页</a></li>
-  <li>12-21　<a href="https://github.com/mytv-android/myMusic/pull/152">#152　给收藏联动加总开关</a></li>
-  <li>12-21　<a href="https://github.com/mytv-android/myMusic/pull/151">#151　窄屏下保留音质信息</a></li>
-  <li>12-21　<a href="https://github.com/mytv-android/myMusic/pull/150">#150　电视设置页按窗口宽度分栏</a></li>
-  <li>12-21　<a href="https://github.com/mytv-android/myMusic/pull/149">#149　让读屏工具能识别更新按钮</a></li>
-  <li>12-18　<a href="https://github.com/mytv-android/myMusic/pull/130">#130　按平台和收听轨迹调整推荐频率</a></li>
-  <li>12-11　<a href="https://github.com/mytv-android/myMusic/pull/118">#118　批量保存歌曲封面到相册</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/103">#103　给桌面歌词加半透明背景</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/102">#102　桌面歌词太长时分成两行</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/101">#101　分开控制翻译、音译和下一句</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/99">#99　给锁定的媒体卡换上锁图标</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/98">#98　把收藏写回歌曲所在的平台</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/97">#97　按 Wi-Fi 和移动网络分别设置音质</a></li>
-  <li>12-06　<a href="https://github.com/mytv-android/myMusic/pull/96">#96　只有普通 LRC 时也能显示原文歌词</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/93">#93　拖动分享卡上的二维码</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/92">#92　从播放页找相似歌曲</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/91">#91　连上蓝牙播放时，系统媒体栏跟着唱词走</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/90">#90　按时间配对双语歌词</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/85">#85　锁定桌面歌词后，鼠标可以点到下层窗口</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/83">#83　让逐字歌词和多行译文对齐</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/81">#81　桌面歌词跟着封面换色</a></li>
-  <li>12-05　<a href="https://github.com/mytv-android/myMusic/pull/79">#79　点歌手名直达歌手页</a></li>
-  <li>12-03　<a href="https://github.com/mytv-android/myMusic/pull/71">#71　漫游时跨平台推荐音乐</a></li>
-  <li>12-02　<a href="https://github.com/mytv-android/myMusic/pull/69">#69　在系统媒体卡上收藏和切换桌面歌词</a></li>
-  <li>11-29　<a href="https://github.com/mytv-android/myMusic/pull/60">#60　分享卡二维码直达原曲</a></li>
-  <li>11-27　<a href="https://github.com/mytv-android/myMusic/pull/48">#48　将收藏同步回音乐平台账号</a></li>
+  <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
+  <li><code>12-04</code>　<a href="https://github.com/kunkundi/crossdesk/pull/510">#510　在手机上用双指滚动远程桌面</a></li>
 </ul>
 </details>
 
 <details>
-<summary><strong>spacering-net/codeg</strong>　1 PR · 点聊天里的文件引用，交给系统默认应用打开</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li>11-28　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
+  <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><strong>beautifulrem/tdl-next</strong>　1 PR · 给编程助手写了 Telegram 文件操作指南</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li>12-05　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
+  <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><strong>CinderDesk/crossdesk</strong>　1 PR · 测试 Windows 剪贴板的两种 PNG 格式</summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=9ea62ead6aef#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li>12-06　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
+  <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>
 </details>
 
