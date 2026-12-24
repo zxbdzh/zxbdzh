@@ -2,7 +2,7 @@ export const projects = {
   'QuickPane': 'QuickPane · 按一下叫出浏览器，再按一下收起。',
   'oh-mygo-music': 'Oh MyGo Music · 写代码时，让助手帮我切歌。',
   'shunshou': '顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。',
-  'Siftmark': '页引 · 记得用途，就能找回书签。',
+  'yein': '页引 · 记得用途，就能找回书签。',
   'agent-guard': 'agent-guard · 电脑忙时，让 AI 任务排队。',
 };
 
