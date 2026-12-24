@@ -1,10 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="492" height="133" viewBox="0 0 492 133" role="img" aria-label="agent-guard · 电脑忙时，让 AI 任务排队。">
-  <defs><radialGradient id="bg" cx="64%" cy="110%" r="100%"><stop stop-color="#0c152c"/><stop offset="1" stop-color="#10172d"/></radialGradient></defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <g transform="translate(28 43) scale(2)"> <rect x="0.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="7.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="14.5" y="3" width="2" height="18" rx="1" fill="#e6edf3"/> <rect x="17.5" y="9" width="6" height="6" rx="1" fill="#3fb950"/> </g>
-  <g font-family="Arial,Microsoft YaHei,sans-serif" fill="#f3f6ff">
-    <text x="102" y="60" font-size="26" font-weight="700" letter-spacing="-1">agent-guard</text>
-    <text x="102" y="92" font-size="19" fill="#c9d4e9">电脑忙时，让 AI 任务排队。</text>
-  </g>
-  <path d="M 449 73 l 14 -14 m -12 0 h 12 v 12" stroke="#8ea5cb" stroke-width="2.5" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 894 124" width="894" height="124" role="img">
+<title>agent-guard · 电脑忙时，让 AI 任务排队。</title>
+<style>
+text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
+.sideB,.finished{opacity:0}.later{stroke-dashoffset:1}.progress{stroke-dashoffset:.72}.query{transform-box:fill-box}
+@media(prefers-reduced-motion:no-preference){
+.progress{animation:progress 9s linear infinite}
+.later{animation:later 9s linear infinite}
+.build{animation:status 9s infinite}
+.finished{animation:finished 9s infinite}
+@keyframes progress{0%,60%,100%{stroke-dashoffset:.72}74%,96%{stroke-dashoffset:0}}
+@keyframes later{0%,74%,100%{stroke-dashoffset:1}93%,96%{stroke-dashoffset:.17}}
+@keyframes status{0%,74%,100%{opacity:1}75%,98%{opacity:0}}
+@keyframes finished{0%,74%,100%{opacity:0}75%,98%{opacity:1}}
+}
+#still:target *{animation:none!important}
+</style>
+<defs>
+  <radialGradient id="bg" cx="68%" cy="115%" r="93%"><stop stop-color="#154039"/><stop offset="1" stop-color="#101e2a"/></radialGradient>
+  <clipPath id="bounds"><rect width="100%" height="100%" rx="15"/></clipPath>
+  <g id="logo"><g transform="scale(1.68)"> <rect x="0.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="7.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="14.5" y="3" width="2" height="18" rx="1" fill="#e6edf3"/> <rect x="17.5" y="9" width="6" height="6" rx="1" fill="#3fb950"/> </g></g>
+</defs>
+<g clip-path="url(#bounds)" id="still">
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<g transform="translate(24 27)">
+  <use href="#logo" transform="scale(.825)"/>
+  <text x="44" y="25" fill="#f3f7ff" font-weight="650" font-size="23">agent-guard</text>
+  <text y="62" fill="#cbd7ea" font-size="16">电脑忙时，让 AI 任务排队。</text>
+</g>
+<path d="M854 68l13-13m-13 0h13v13" stroke="#65e6aa" stroke-width="1.6" fill="none"/>
+<g transform="translate(418 0)">
+<path d="M172 62h80m-7-6 7 6-7 6" fill="none" stroke="#81cdb8" stroke-width="1.4" stroke-dasharray="4 4"/>
+<g fill="#10242c" stroke="#396159">
+<rect x="16" y="26" width="158" height="72" rx="10"/>
+<rect x="262" y="26" width="158" height="72" rx="10"/>
+</g>
+<g font-weight="600" font-size="16" fill="#dcfdf1">
+<text x="33" y="57">构建</text>
+<text x="280" y="57">测试</text>
+</g>
+<g font-size="13" class="build">
+<text x="115" y="57" fill="#88f5c0">运行中</text>
+<text x="363" y="57" fill="#a2b7cd">排队中</text>
+</g>
+<g font-size="13" class="finished" fill="#88f5c0">
+<text x="115" y="57">已完成</text>
+<text x="363" y="57">运行中</text>
+</g>
+<g stroke-width="5" stroke-linecap="round">
+<path d="M35 77h120m127 0h120" stroke="#334657"/>
+<path d="M35 77h120" pathLength="1" stroke="#64dba5" stroke-dasharray="1" class="progress"/>
+<path d="M282 77h120" pathLength="1" stroke="#64dba5" stroke-dasharray="1" class="later"/>
+</g>
+</g>
+</g>
+<rect x=".5" y=".5" width="893" height="123" rx="15" stroke="#fff" stroke-opacity=".14" fill="none"/>
 </svg>

@@ -22,7 +22,7 @@ export function mergeRows(repos, last) {
     const bars = activity[i].map((n, j) => n ? `M${j * 4.5} 0v-${4 + Math.round(16 * n / max)}` : '').join('');
     const count = `${rows.length}<tspan class="unit" dx="4">PR</tspan>`;
     return `<g class="row" id="${id}">
-<g transform="translate(3 9)">${icon}</g>
+<g id="icon-${id}" class="logo">${icon}</g>
 <g class="wide">
   <text class="name" x="55" y="23">${short(name, 12)}</text>
   <text class="owner" x="55" y="41">${short(owner, 16)}</text>
@@ -50,7 +50,8 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 .name{font-size:17px;font-weight:700}.owner{font-size:12px;font-weight:400;fill:#576681}.desc{fill:#354259}
 .count{fill:#6846c3;font-size:16px;font-weight:700;text-anchor:end}.unit{font-size:13px;font-weight:500}
 .badge{fill:#f3efff}.merge{stroke:#7852d6}.guide{stroke:#dbe3f0}.rule{fill:#e2e9f3}
-.row,.compact{display:none}.row:target{display:inline}
+.row,.compact{display:none}.row:target{display:inline}.row:has(.logo:target){display:inline}.row:has(.logo:target)>:not(.logo){display:none}
+.row:target .logo{transform:translate(3px,9px)}
 @media(max-width:760px){.trend{display:none}}
 @media(max-width:610px){.wide{display:none}.compact{display:inline}.name{font-size:16px}.desc{font-size:13px}.owner{font-size:11.5px}.count{font-size:15px}}
 @media(max-width:255px){.name{font-size:14px}.owner{font-size:10px}.desc{font-size:12px}.count,.unit{font-size:12px}}

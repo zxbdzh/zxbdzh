@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { hash } from 'node:crypto';
 import { readFileSync, writeFileSync } from 'node:fs';
 import { chart, summary } from '../site/chart.mjs';
+import { sky, starTotal } from '../site/sky.mjs';
 import { escapeText, groups, projects, searchUrl } from '../site/works.mjs';
 import { collect } from './github.mjs';
 import { mergeRows } from './merge-rows.mjs';
@@ -24,7 +25,7 @@ ${links.join('\n')}
 </ul>
 </details>`;
   });
-  return `## 开源贡献
+  return `## 开源足迹
 
 **${repos.length}** 个外部仓库 · [**${data.prs.length}** 个已合并的 PR](${searchUrl(period)})
 
@@ -32,12 +33,17 @@ ${details.join('\n\n')}`;
 }
 
 function works(repos) {
-  // GitHub 不允许自定义布局样式，整行就是仓库链接，图内按实际可用宽度收起右侧演示。
-  const rows = repos.map(({ name, stars, forks }) =>
-    `<a href="https://github.com/zxbdzh/${name}" title="★ ${stars} · Fork ${forks}"><img width="100%" height="96" src="${base}/showcase.svg#${name}" alt="${projects[name]}"></a>`);
+  // 用图片固有宽度和自然换行，不在手机上用表格挤成两列。
+  const cards = repos.map(({ name, stars, forks }) => {
+    const wide = name === 'agent-guard';
+    const mobile = wide ? `<source media="(max-width: 920px)" srcset="${base}/cards/agent-guard-mobile.svg?v=sky">` : '';
+    return `<a href="https://github.com/zxbdzh/${name}" title="★ ${stars} · Fork ${forks}"><picture>${mobile}<img width="${wide ? '100%' : 412}" src="${base}/cards/${name}.svg?v=sky" alt="${projects[name]}"></picture></a>`;
+  });
   return `## 我做的工具
 
-${rows.join('\n')}
+<p align="center">
+${cards.join('\n')}
+</p>
 
 <details>
 <summary>更多工具：笔记、开发、教学</summary>
@@ -54,9 +60,17 @@ ${rows.join('\n')}
 }
 
 function cover(version, first, { last, total, active, best }) {
-  // 统计只在曲线里展示一次，读屏和图片加载失败时仍能读到同一组数字。
-  const alt = `zxbdzh · 重复的事做两遍，第三遍写工具。${first} 至 ${last}，${total} 次贡献，活跃 ${active} 天，最长连续 ${best} 天。点击按日期查看。`;
-  return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="${alt}"></picture></a>`;
+  const alt = `${first} 至 ${last}，${total} 次贡献，活跃 ${active} 天，最长连续 ${best} 天。点击按日期查看。`;
+  return `## 开发动态
+
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="${alt}"></picture></a>`;
+}
+
+function intro(starred, version) {
+  const alt = `zxbdzh · 重复的事做两遍，第三遍写工具。${starred.length} 个公开非 Fork 项目收到 ${starTotal(starred)} 颗星。打开交互星图。`;
+  return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="${base}/stars-mobile.svg?v=${version}"><img width="100%" src="${base}/stars.svg?v=${version}" alt="${alt}"></picture></a>
+
+[博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[GitHub](https://github.com/zxbdzh?tab=repositories)`;
 }
 
 export function render(data, readme, icons = cache) {
@@ -66,6 +80,8 @@ export function render(data, readme, icons = cache) {
   // 原图会缓存五分钟，只有图形内容变更才更新两种尺寸的地址。
   const desktop = chart(data), mobile = chart(data, true);
   const version = hash('sha256', desktop + mobile).slice(0, 12);
+  const stars = sky(data.starred, false).svg, smallStars = sky(data.starred, true).svg;
+  const skyVersion = hash('sha256', stars + smallStars).slice(0, 12);
   // 用仓库名而非排名定位图片，旧 README 遇到新排序也不会展开另一个仓库。
   const repos = groups(data.prs).sort((a, b) => b.rows.length - a.rows.length)
     .map(group => ({ ...group, id: group.repo.replace('/', '.'), logo: icons[group.repo] }));
@@ -74,12 +90,15 @@ export function render(data, readme, icons = cache) {
   const mergeVersion = hash('sha256', merges).slice(0, 12);
   const next = [
     readme.slice(0, readme.indexOf(start) + start.length),
-    cover(version, data.first, stats), works(data.repos), contributions(data, repos, mergeVersion, stats.last),
+    intro(data.starred, skyVersion), works(data.repos), cover(version, data.first, stats),
+    contributions(data, repos, mergeVersion, stats.last),
     readme.slice(readme.indexOf(end)),
   ].join('\n\n');
   return {
     'README.md': next,
     'site/data.json': JSON.stringify(data) + '\n',
+    'site/stars.svg': stars,
+    'site/stars-mobile.svg': smallStars,
     'site/curve.svg': desktop,
     'site/curve-mobile.svg': mobile,
     'site/merges.svg': merges,

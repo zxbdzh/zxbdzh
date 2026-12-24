@@ -4,7 +4,8 @@ import { mkdtempDisposableSync, mkdirSync, readFileSync, writeFileSync } from 'n
 import { tmpdir } from 'node:os';
 import { join, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { calendar, merged } from './github.mjs';
+import { calendar, merged, repositories } from './github.mjs';
+import { sky } from '../site/sky.mjs';
 import { refreshIcons } from './merge-icons.mjs';
 import { render, update } from './update.mjs';
 import { dateAt, summary } from '../site/chart.mjs';
@@ -19,6 +20,7 @@ days[365] = 1;
 const sample = {
   first, days, prs: [],
   repos: Object.keys(projects).map(name => ({ name, stars: 1, forks: 2 })),
+  starred: Object.keys(projects).map(name => [name, 1]),
 };
 const stub = '开头\n<!-- profile:start -->\n<!-- profile:end -->\n结尾';
 
@@ -59,17 +61,44 @@ test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓�
   await assert.rejects(merged(first, last, get), /非预期/);
 });
 
-test('自动刷新后作品仍在贡献之前，每个入口对应自己的图和仓库', () => {
-  const md = render(sample, stub)['README.md'];
-  const artwork = readFileSync(new URL('../site/showcase.svg', import.meta.url), 'utf8');
-  const [works, contributions] = md.split('## 开源贡献');
-  assert(contributions);
-  assert(works.includes('<summary>更多工具'));
-  for (const name of Object.keys(projects)) {
-    const row = works.split('\n').find(line => line.includes(`href="https://github.com/zxbdzh/${name}"`));
-    assert(row?.includes(`showcase.svg#${name}"`) && row.includes(`alt="${projects[name]}"`), name);
-    assert(artwork.includes(`id="${name}"`), `缺少作品图：${name}`);
+test('星图与精选用同一份跨页公开数据，不计 Fork 或零星，缺作品、重复或非公开就停止', async () => {
+  const repo = (name, n) => ({ name, full_name: 'zxbdzh/' + name, fork: false, private: false, stargazers_count: n, forks_count: 0 });
+  const first = Array.from({length:100}, (_, i) => repo('r' + i, i < 16 ? 1 : 0));
+  first[0].fork = true;
+  const second = Object.keys(projects).map((name,i) => repo(name, i ? 0 : 7));
+  const get = async path => path.endsWith('&page=1') ? first : second;
+  const { repos, starred } = await repositories(get);
+  assert.deepEqual(repos.map(r => r.name), Object.keys(projects));
+  assert.equal(starred.length, 16);
+  assert.deepEqual(starred[0], ['QuickPane', 7]);
+  assert.equal(starred.reduce((n, r) => n + r[1], 0), 22);
+  assert.match(sky(starred, true, 15, true).svg, /role="button"/);
+  assert.doesNotMatch(sky([], false).svg, /NaN|undefined/);
+  second.push(first[1]);
+  await assert.rejects(repositories(get), /重复/);
+  second.pop();
+  second.pop();
+  await assert.rejects(repositories(get), /缺少精选/);
+  first[1].private = true;
+  await assert.rejects(repositories(get), /公开/);
+});
+
+test('星图、社交、动态卡片、开发动态和足迹按顺序刷新，卡片各自链接到对应仓库', () => {
+  const files = render(sample, stub);
+  const md = files['README.md'];
+  const sections = ['stars.svg?', '博客', '我做的工具', '更多工具', '开发动态', 'curve.svg?', '开源足迹'];
+  let last = -1;
+  for (const section of sections) {
+    assert(md.indexOf(section) > last, section);
+    last = md.indexOf(section);
   }
+  for (const name of Object.keys(projects)) {
+    const row = md.split('\n').find(line => line.includes(`href="https://github.com/zxbdzh/${name}"`));
+    assert(row?.includes(`cards/${name}.svg`) && row.includes(`alt="${projects[name]}"`), name);
+    const card = readFileSync(new URL(`../site/cards/${name}.svg`, import.meta.url), 'utf8');
+    assert.match(card, /@media\(prefers-reduced-motion:no-preference\)/);
+  }
+  assert.equal(files['site/stars.svg'].match(/href="#spark"/g).length, 5);
 });
 
 test('按仓库合并数排列，图片、展开记录和近 30 天走势对应同一仓库', () => {
@@ -80,7 +109,7 @@ test('按仓库合并数排列，图片、展开记录和近 30 天走势对应�
   ];
   const files = render({ ...sample, prs }, stub);
   const svg = files['site/merges.svg'];
-  const details = files['README.md'].split('## 开源贡献')[1].split('<details>').slice(1);
+  const details = files['README.md'].split('## 开源足迹')[1].split('<details>').slice(1);
   assert.equal(details.length, 2);
   assert.match(details[0], /#other\.a" alt="other\/a .*2 个已合并 PR/);
   assert.match(details[1], /#other\.b" alt="other\/b .*&quot;quote&quot; &lt; B &amp; C/);
@@ -159,7 +188,7 @@ test('新合并替换旧摘要；换日检查新标志；取图失败保留旧�
   assert.equal(warnings.mock.callCount(), 3);
 });
 
-test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚动，手工内容保留', t => {
+test('同数据不写；仅改 Star 不重画曲线；日期、记录和峰值能滚动，手工内容保留', t => {
   const dir = mkdtempDisposableSync(join(tmpdir(), 'profile-check-'));
   t.after(() => dir.remove());
   const root = pathToFileURL(dir.path + sep);
@@ -168,13 +197,14 @@ test('同数据不写；仅改 Star 不重画；日期、记录和峰值能滚�
   const readme = new URL('README.md', root);
   writeFileSync(readme, stub);
   const data = structuredClone(sample);
-  assert.equal(update(data, root).length, 6);
+  assert.equal(update(data, root).length, 8);
   assert.deepEqual(update(data, root), []);
-  const cover = md => md.match(/<a href="https:\/\/zxbdzh\.github\.io\/zxbdzh\/"><picture>.*?<\/picture><\/a>/)?.[0];
+  const cover = md => md.split('\n').find(line => line.includes('curve.svg?v='));
   const before = cover(readFileSync(readme, 'utf8'));
   assert.equal(before?.match(/curve(-mobile)?\.svg\?v=[a-f\d]+/g)?.length, 2);
   data.repos[0].stars++;
-  assert.deepEqual(update(data, root), ['README.md', 'site/data.json']);
+  data.starred[0][1]++;
+  assert.deepEqual(update(data, root), ['README.md', 'site/data.json', 'site/stars.svg', 'site/stars-mobile.svg']);
   assert.equal(cover(readFileSync(readme, 'utf8')), before);
   data.days.push(1234);
   data.prs.push({ repo: 'example/repo', number: 5, title: 'A < B & C', date: '2025-01-01' });

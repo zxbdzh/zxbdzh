@@ -78,13 +78,32 @@ export async function merged(first, last, get = request) {
 export async function collect(get = request) {
   const { first, days } = calendar(await get('https://github.com/users/zxbdzh/contributions'));
   const prs = await merged(first, dateAt(first, days.length - 1), get);
-  const repos = [];
-  for (const name of Object.keys(projects)) {
-    const repo = await get('/repos/zxbdzh/' + name);
-    assert(repo.full_name === 'zxbdzh/' + name && repo.private === false, '作品不是预期公开仓库');
-    const { stargazers_count: stars, forks_count: forks } = repo;
-    assert([stars, forks].every(n => Number.isSafeInteger(n) && n >= 0), '缺少 Star 或 Fork');
-    repos.push({ name, stars, forks });
+  const { repos, starred } = await repositories(get);
+  return { first, days, prs, repos, starred };
+}
+
+// 仅读账号拥有的公开仓库。作品墙是精选，星图覆盖所有收到 Star 的非 Fork 仓库。
+export async function repositories(get = request) {
+  const owned = new Map();
+  for (let page = 1; ; page++) {
+    const items = await get('/users/zxbdzh/repos?type=owner&per_page=100&sort=full_name&direction=asc&page=' + page);
+    assert(Array.isArray(items) && items.length <= 100, '仓库分页异常');
+    for (const repo of items) {
+      const { name, stargazers_count: stars, forks_count: forks } = repo;
+      assert(repo.private === false && repo.full_name === 'zxbdzh/' + name && /^[\w.-]+$/.test(name) && !/^\.{1,2}$/.test(name), '不是预期公开仓库');
+      if (repo.fork !== false) continue;
+      assert(!owned.has(name), '仓库翻页重复');
+      assert([stars, forks].every(n => Number.isSafeInteger(n) && n >= 0), '缺少 Star 或 Fork');
+      owned.set(name, { name, stars, forks });
+    }
+    if (items.length < 100) break;
   }
-  return { first, days, prs, repos };
+  const repos = Object.keys(projects).map(name => {
+    assert(owned.has(name), '缺少精选作品：' + name);
+    return owned.get(name);
+  });
+  const starred = [...owned.values()].filter(r => r.stars > 0)
+    .sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name, 'en'))
+    .map(({ name, stars }) => [name, stars]);
+  return { repos, starred };
 }

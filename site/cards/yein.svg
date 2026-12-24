@@ -1,10 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="492" height="133" viewBox="0 0 492 133" role="img" aria-label="页引 · 记得用途，就能找回书签。">
-  <defs><radialGradient id="bg" cx="64%" cy="110%" r="100%"><stop stop-color="#111831"/><stop offset="1" stop-color="#0b1226"/></radialGradient></defs>
-  <rect width="100%" height="100%" fill="url(#bg)"/>
-  <image x="28" y="40" width="53" height="53" xlink:href="data:image/png;base64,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"/>
-  <g font-family="Arial,Microsoft YaHei,sans-serif" fill="#f3f6ff">
-    <text x="102" y="60" font-size="26" font-weight="700" letter-spacing="-1">页引</text>
-    <text x="102" y="92" font-size="19" fill="#c9d4e9">记得用途，就能找回书签。</text>
-  </g>
-  <path d="M 449 73 l 14 -14 m -12 0 h 12 v 12" stroke="#8ea5cb" stroke-width="2.5" fill="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 260" width="440" height="260" role="img">
+<title>页引 · 搜「抠图」，找回收藏的网站。</title>
+<style>
+text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
+.sideB,.finished{opacity:0}.later{stroke-dashoffset:1}.progress{stroke-dashoffset:.72}.query{transform-box:fill-box}
+@media(prefers-reduced-motion:no-preference){
+.query{animation:type 9s steps(2,end) infinite}
+.result{animation:result 9s infinite}
+.enter{animation:enter 9s infinite}
+@keyframes type{0%,34%,54%,100%{clip-path:inset(0)}43%,46%{clip-path:inset(0 100% 0 0)}}
+@keyframes result{0%,36%,57%,100%{opacity:1;transform:none}42%,52%{opacity:.1;transform:translateY(5px)}}
+@keyframes enter{0%,60%,66%,100%{transform:none}63%{transform:translate(0,3px)}}
+}
+#still:target *{animation:none!important}
+</style>
+<defs>
+  <radialGradient id="bg" cx="68%" cy="115%" r="93%"><stop stop-color="#3c5327"/><stop offset="1" stop-color="#151f22"/></radialGradient>
+  <clipPath id="bounds"><rect width="100%" height="100%" rx="15"/></clipPath>
+  <g id="logo"><image width="40" height="40" xlink:href="data:image/png;base64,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"/></g>
+</defs>
+<g clip-path="url(#bounds)" id="still">
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<g transform="translate(24 20)">
+  <use href="#logo" transform="scale(.825)"/>
+  <text x="44" y="25" fill="#f3f7ff" font-weight="650" font-size="23">页引</text>
+  <text y="62" fill="#cbd7ea" font-size="16">搜「抠图」，找回收藏的网站。</text>
+</g>
+<path d="M400 43l13-13m-13 0h13v13" stroke="#c8f24f" stroke-width="1.6" fill="none"/>
+<g transform="translate(0 85)">
+<rect x="26" y="18" width="388" height="132" rx="14" fill="#131715" stroke="#627351"/>
+<circle cx="56" cy="52" r="8" fill="none" stroke="#c8f24f" stroke-width="2.2"/>
+<path d="m62 58 6 6" stroke="#c8f24f" stroke-width="2"/>
+ <g class="query">
+<text x="82" y="59" font-size="20" font-weight="550" fill="#f3f8ed">抠图</text>
+<path d="M128 40v22" stroke="#c8f24f" stroke-width="1.6"/>
+</g>
+ <path d="M40 78h360" stroke="#323b32"/>
+<g class="result">
+<rect x="37" y="87" width="366" height="52" rx="6" fill="#282f22"/>
+<rect x="37" y="94" width="3" height="38" rx="2" fill="#c8f24f"/>
+<text x="53" y="108" font-size="16" font-weight="650" fill="#f0f5e8">danielgatis / <tspan fill="#c8f24f">rembg</tspan>
+</text>
+<text x="53" y="127" font-size="12" fill="#b3c3ad">移除图片背景</text>
+<text x="384" y="118" text-anchor="end" fill="#d3f57a" font-size="14">切回标签</text>
+</g>
+<g class="enter">
+<rect x="361" y="39" width="32" height="25" rx="5" fill="#29322b" stroke="#53614b"/>
+<path d="M384 46v8h-13l4 4m-4-4 4-4" stroke="#d2e5bc" stroke-width="1.6" fill="none"/>
+</g>
+</g>
+</g>
+<rect x=".5" y=".5" width="439" height="259" rx="15" stroke="#fff" stroke-opacity=".14" fill="none"/>
 </svg>
