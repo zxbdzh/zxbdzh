@@ -59,6 +59,19 @@ test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓�
   await assert.rejects(merged(first, last, get), /非预期/);
 });
 
+test('自动刷新后作品仍在贡献之前，每个入口对应自己的图和仓库', () => {
+  const md = render(sample, stub)['README.md'];
+  const artwork = readFileSync(new URL('../site/showcase.svg', import.meta.url), 'utf8');
+  const [works, contributions] = md.split('## 开源贡献');
+  assert(contributions);
+  assert(works.includes('<summary>更多工具'));
+  for (const name of Object.keys(projects)) {
+    const row = works.split('\n').find(line => line.includes(`href="https://github.com/zxbdzh/${name}"`));
+    assert(row?.includes(`showcase.svg#${name}"`) && row.includes(`alt="${projects[name]}"`), name);
+    assert(artwork.includes(`id="${name}"`), `缺少作品图：${name}`);
+  }
+});
+
 test('按仓库合并数排列，图片、展开记录和近 30 天走势对应同一仓库', () => {
   const prs = [
     { repo: 'other/b', date: last, number: 3, title: 'A "quote" < B & C' },
@@ -67,7 +80,7 @@ test('按仓库合并数排列，图片、展开记录和近 30 天走势对应�
   ];
   const files = render({ ...sample, prs }, stub);
   const svg = files['site/merges.svg'];
-  const details = files['README.md'].split('<details>').slice(1);
+  const details = files['README.md'].split('## 开源贡献')[1].split('<details>').slice(1);
   assert.equal(details.length, 2);
   assert.match(details[0], /#other\.a" alt="other\/a .*2 个已合并 PR/);
   assert.match(details[1], /#other\.b" alt="other\/b .*&quot;quote&quot; &lt; B &amp; C/);

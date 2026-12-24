@@ -11,6 +11,8 @@ const labels = {
   "kunkundi/crossdesk#705": "安卓端批量发送文件，逐个保存",
   "kunkundi/crossdesk#706": "在安卓和鸿蒙上用双指轻点模拟右键",
   "kunkundi/crossdesk#510": "在手机上用双指滚动远程桌面",
+  "mytv-android/myMusic#164": "收藏歌曲时，AI 帮你挑选已有的云歌单",
+  "mytv-android/myMusic#159": "修好损坏的图片样本，避免图片输入测试误报",
   "mytv-android/myMusic#153": "歌曲封面从列表滑入详情页",
   "mytv-android/myMusic#152": "给收藏联动加总开关",
   "mytv-android/myMusic#151": "窄屏下保留音质信息",

@@ -1,20 +1,37 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=6b2ff5a6ec72"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=6b2ff5a6ec72" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=6b2ff5a6ec72"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=6b2ff5a6ec72" alt="zxbdzh · 重复的事做两遍，第三遍写工具。2025-12-21 至 2026-12-24，8,814 次贡献，活跃 299 天，最长连续 110 天。点击按日期查看。"></picture></a>
 
-[按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
+## 我做的工具
+
+<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg#QuickPane" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 0 · Fork 1"><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg#oh-mygo-music" alt="Oh MyGo Music · 写代码时，让助手帮我切歌。"></a>
+<a href="https://github.com/zxbdzh/shunshou" title="★ 0 · Fork 0"><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></a>
+<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg#yein" alt="页引 · 记得用途，就能找回书签。"></a>
+<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></a>
+
+<details>
+<summary>更多工具：笔记、开发、教学</summary>
+
+- **写笔记**　用 [思源发布](https://github.com/zxbdzh/siyuan-publish) 分享文章，或用 [S3 Export & Assets](https://github.com/zxbdzh/siyuan-plugin-export-s3-markdown) 把图片和附件一起导出。
+- **写代码**　[统一搜索](https://github.com/zxbdzh/unified-search-mcp) 让助手能查网页、仓库和论文。想给别人看本机页面时，用 [PassNAT CLI](https://github.com/zxbdzh/passnat-cli) 分享预览。
+- **用 Pi**　直接在终端[看图](https://github.com/zxbdzh/pi-show-image)、[查余额](https://github.com/zxbdzh/pi-newapi-balance)，任务结束时[接收桌面通知](https://github.com/zxbdzh/pi-notify)。
+- **配环境**　改 Windows 的 PATH 之前，用 [ToolNest](https://github.com/zxbdzh/toolnest) 留个快照，改乱了能对比、恢复。
+- **在教室**　[广播机房屏幕](https://github.com/zxbdzh/lan-classroom-control)，把 [PDF 笔记变成练习题](https://github.com/zxbdzh/xige-quiz-nuxt)。
+
+平时写 TypeScript、Go、Python 和 Java / Spring。网页用 React 和 Vue，桌面端用 Tauri 和 Electron。
+
+</details>
 
 ## 开源贡献
 
-2025-12-21 至 2026-12-24　·　**8,814** 次贡献　·　活跃 **299** 天　·　最长连续 **110** 天
-
-参与 **5** 个外部仓库　[**34 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-24)
+**5** 个外部仓库 · [**34** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-24)
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#mytv-android.myMusic" alt="mytv-android/myMusic · fix(harness): 修复图片输入测试样本损坏导致的误判 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b0ba08d32111#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
-  <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/159">#159　fix(harness): 修复图片输入测试样本损坏导致的误判</a></li>
-  <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/164">#164　feat(harness): AI 歌单分类 - 收藏后自动归类到已有云歌单</a></li>
+  <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/159">#159　修好损坏的图片样本，避免图片输入测试误报</a></li>
+  <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/164">#164　收藏歌曲时，AI 帮你挑选已有的云歌单</a></li>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/153">#153　歌曲封面从列表滑入详情页</a></li>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/152">#152　给收藏联动加总开关</a></li>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/151">#151　窄屏下保留音质信息</a></li>
@@ -45,7 +62,7 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b0ba08d32111#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
   <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
@@ -54,43 +71,26 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b0ba08d32111#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b0ba08d32111#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b0ba08d32111#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>
 </details>
 
-## 我做的工具
-
-<table>
-<tr><td width="50%" valign="top"><a href="https://github.com/zxbdzh/QuickPane"><img src="./site/cards/QuickPane.svg" width="100%" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></a><br><a href="https://github.com/zxbdzh/QuickPane/stargazers">★ 1</a>　·　<a href="https://github.com/zxbdzh/QuickPane/forks">Fork 0</a></td><td width="50%" valign="top"><a href="https://github.com/zxbdzh/oh-mygo-music"><img src="./site/cards/oh-mygo-music.svg" width="100%" alt="Oh MyGo Music · 写代码时，让助手帮我切歌。"></a><br><a href="https://github.com/zxbdzh/oh-mygo-music/stargazers">★ 0</a>　·　<a href="https://github.com/zxbdzh/oh-mygo-music/forks">Fork 1</a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/zxbdzh/shunshou"><img src="./site/cards/shunshou.svg" width="100%" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></a><br><a href="https://github.com/zxbdzh/shunshou/stargazers">★ 0</a>　·　<a href="https://github.com/zxbdzh/shunshou/forks">Fork 0</a></td><td width="50%"><a href="https://github.com/zxbdzh/yein"><img src="./site/cards/yein.svg" width="100%" alt="页引 · 记得用途，就能找回书签。"></a><br><a href="https://github.com/zxbdzh/yein/stargazers">★ 0</a>　·　<a href="https://github.com/zxbdzh/yein/forks">Fork 0</a><br><a href="https://github.com/zxbdzh/agent-guard"><img src="./site/cards/agent-guard.svg" width="100%" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></a><br><a href="https://github.com/zxbdzh/agent-guard/stargazers">★ 0</a>　·　<a href="https://github.com/zxbdzh/agent-guard/forks">Fork 1</a></td></tr>
-</table>
-
 <!-- profile:end -->
 
-<details>
-<summary>更多工具和技术栈</summary>
-
-- **Pi**　[在终端看图](https://github.com/zxbdzh/pi-show-image)、[查看余额](https://github.com/zxbdzh/pi-newapi-balance)、[接收桌面通知](https://github.com/zxbdzh/pi-notify)。
-- **Windows**　用 [ToolNest](https://github.com/zxbdzh/toolnest) 给 PATH 拍快照，改乱了可以对比和恢复。
-- **教室里**　做过 [机房屏幕广播](https://github.com/zxbdzh/lan-classroom-control)，也把 [PDF 笔记变成了练习题](https://github.com/zxbdzh/xige-quiz-nuxt)。
-- **常用工具**　TypeScript、Go、Python、Java / Spring，前端用 React 和 Vue，桌面端也用 Tauri 和 Electron。
-
-</details>
-
-[全部仓库](https://github.com/zxbdzh?tab=repositories)　·　[思源笔记发布工具](https://github.com/zxbdzh/siyuan-publish)　·　[Gitee](https://gitee.com/zxbdzh)
+[全部仓库](https://github.com/zxbdzh?tab=repositories) · [贡献日历](https://zxbdzh.github.io/zxbdzh/) · [Gitee](https://gitee.com/zxbdzh)

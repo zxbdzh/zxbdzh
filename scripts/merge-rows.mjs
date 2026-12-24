@@ -54,6 +54,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 @media(max-width:760px){.trend{display:none}}
 @media(max-width:610px){.wide{display:none}.compact{display:inline}.name{font-size:16px}.desc{font-size:13px}.owner{font-size:11.5px}.count{font-size:15px}}
 @media(max-width:255px){.name{font-size:14px}.owner{font-size:10px}.desc{font-size:12px}.count,.unit{font-size:12px}}
+@media(max-width:230px){.unit{display:none}}
 @media(prefers-color-scheme:dark){text{fill:#eff5ff}.desc{fill:#cbd7eb}.owner{fill:#a2b3cd}.badge{fill:#292444}.merge{stroke:#b69aff}.count{fill:#cebaff}.guide{stroke:#35445c}.rule{fill:#303c52}}
 </style>
 <defs>

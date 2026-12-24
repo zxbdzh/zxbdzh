@@ -10,7 +10,7 @@ import cache from './merge-icons.json' with { type: 'json' };
 
 const base = 'https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site';
 
-function contributions(data, repos, version, { last, total, active, best }) {
+function contributions(data, repos, version, last) {
   const period = `${data.first}..${last}`;
   const details = repos.map(({ repo, rows, peek, id, logo }) => {
     const links = rows.map(pr => `  <li><code>${pr.date.slice(5)}</code>　<a href="${pr.url}">#${pr.number}　${escapeText(pr.label)}</a></li>`);
@@ -18,7 +18,7 @@ function contributions(data, repos, version, { last, total, active, best }) {
     const alt = `${repo} · ${escapeText(peek).replaceAll('"', '&quot;')} · ${rows.length} 个已合并 PR${avatar}`;
     // 图片须放在 picture 中，否则 GitHub 会自动加原图链接，点整行就不能展开。
     return `<details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="${base}/merges.svg?v=${version}#${id}" alt="${alt}" title="${repo} 的合并记录${avatar} · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="${base}/merges.svg?v=${version}#${id}" alt="${alt}" title="${repo} 的合并记录${avatar} · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
 ${links.join('\n')}
 </ul>
@@ -26,30 +26,37 @@ ${links.join('\n')}
   });
   return `## 开源贡献
 
-${data.first} 至 ${last}　·　**${total}** 次贡献　·　活跃 **${active}** 天　·　最长连续 **${best}** 天
-
-参与 **${repos.length}** 个外部仓库　[**${data.prs.length} 个已合并 PR** ↗](${searchUrl(period)})
+**${repos.length}** 个外部仓库 · [**${data.prs.length}** 个已合并的 PR](${searchUrl(period)})
 
 ${details.join('\n\n')}`;
 }
 
 function works(repos) {
-  const card = ({ name }) => `<a href="https://github.com/zxbdzh/${name}"><img src="./site/cards/${name}.svg" width="100%" alt="${projects[name]}"></a>`;
-  const stats = ({ name, stars, forks }) => `<a href="https://github.com/zxbdzh/${name}/stargazers">★ ${stars}</a>　·　<a href="https://github.com/zxbdzh/${name}/forks">Fork ${forks}</a>`;
-  const cell = repo => `<td width="50%" valign="top">${card(repo)}<br>${stats(repo)}</td>`;
+  // GitHub 不允许自定义布局样式，整行就是仓库链接，图内按实际可用宽度收起右侧演示。
+  const rows = repos.map(({ name, stars, forks }) =>
+    `<a href="https://github.com/zxbdzh/${name}" title="★ ${stars} · Fork ${forks}"><img width="100%" height="96" src="${base}/showcase.svg#${name}" alt="${projects[name]}"></a>`);
   return `## 我做的工具
 
-<table>
-<tr>${cell(repos[0])}${cell(repos[1])}</tr>
-<tr>${cell(repos[2])}<td width="50%">${card(repos[3])}<br>${stats(repos[3])}<br>${card(repos[4])}<br>${stats(repos[4])}</td></tr>
-</table>`;
+${rows.join('\n')}
+
+<details>
+<summary>更多工具：笔记、开发、教学</summary>
+
+- **写笔记**　用 [思源发布](https://github.com/zxbdzh/siyuan-publish) 分享文章，或用 [S3 Export & Assets](https://github.com/zxbdzh/siyuan-plugin-export-s3-markdown) 把图片和附件一起导出。
+- **写代码**　[统一搜索](https://github.com/zxbdzh/unified-search-mcp) 让助手能查网页、仓库和论文。想给别人看本机页面时，用 [PassNAT CLI](https://github.com/zxbdzh/passnat-cli) 分享预览。
+- **用 Pi**　直接在终端[看图](https://github.com/zxbdzh/pi-show-image)、[查余额](https://github.com/zxbdzh/pi-newapi-balance)，任务结束时[接收桌面通知](https://github.com/zxbdzh/pi-notify)。
+- **配环境**　改 Windows 的 PATH 之前，用 [ToolNest](https://github.com/zxbdzh/toolnest) 留个快照，改乱了能对比、恢复。
+- **在教室**　[广播机房屏幕](https://github.com/zxbdzh/lan-classroom-control)，把 [PDF 笔记变成练习题](https://github.com/zxbdzh/xige-quiz-nuxt)。
+
+平时写 TypeScript、Go、Python 和 Java / Spring。网页用 React 和 Vue，桌面端用 Tauri 和 Electron。
+
+</details>`;
 }
 
-function cover(version) {
-  // GitHub 会把多行内联标签拆成几段，首图与外层链接须保持在同一行。
-  return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
-
-[按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)`;
+function cover(version, first, { last, total, active, best }) {
+  // 统计只在曲线里展示一次，读屏和图片加载失败时仍能读到同一组数字。
+  const alt = `zxbdzh · 重复的事做两遍，第三遍写工具。${first} 至 ${last}，${total} 次贡献，活跃 ${active} 天，最长连续 ${best} 天。点击按日期查看。`;
+  return `<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="${base}/curve-mobile.svg?v=${version}"><img width="100%" src="${base}/curve.svg?v=${version}" alt="${alt}"></picture></a>`;
 }
 
 export function render(data, readme, icons = cache) {
@@ -67,7 +74,7 @@ export function render(data, readme, icons = cache) {
   const mergeVersion = hash('sha256', merges).slice(0, 12);
   const next = [
     readme.slice(0, readme.indexOf(start) + start.length),
-    cover(version), contributions(data, repos, mergeVersion, stats), works(data.repos),
+    cover(version, data.first, stats), works(data.repos), contributions(data, repos, mergeVersion, stats.last),
     readme.slice(readme.indexOf(end)),
   ].join('\n\n');
   return {
