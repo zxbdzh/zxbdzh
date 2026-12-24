@@ -4,40 +4,60 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <title>zxbdzh · 贡献与作品</title>
+  <title>zxbdzh · 星空工位</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23060916'/%3E%3Cpath d='M6 8h16L7 24h17' fill='none' stroke='%2367f2fe' stroke-width='4'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./profile.css">
-  <script type="module" src="./profile.mjs"></script>
+  <link rel="stylesheet" href="./profile.css?v=sky">
+  <script type="module" src="./profile.mjs?v=sky"></script>
 </head>
 <body>
 <main>
-  <header><b>zxbdzh</b><span>/ 贡献与作品</span><a href="https://github.com/zxbdzh">GitHub ↗</a></header>
-  <article><section id="B" aria-label="zxbdzh 的贡献与软件">
-    <div id="graph">
-      <div id="cover"><picture><source media="(max-width:620px)" srcset="curve-mobile.svg"><img src="curve.svg" alt="zxbdzh · 重复的事做两遍，第三遍写工具。"></picture></div>
-      <div id="terrain" title="点折线查看当天贡献" hidden></div><span id="cursor" hidden></span>
-    </div>
-    <p id="status" role="status">正在读取贡献记录…</p>
-    <noscript><a href="https://github.com/zxbdzh">在 GitHub 上查看完整记录 ↗</a></noscript>
-    <div id="content" hidden>
-      <div id="picker">
-        <button id="prev" aria-label="前一天">‹</button>
-        <output id="when" for="range" aria-live="polite"></output>
-        <input id="range" type="range" min="0" step="1" aria-label="按日期查看贡献">
-        <button id="reset">回到峰值</button>
-        <button id="next" aria-label="后一天">›</button>
+  <header><a href="https://github.com/zxbdzh">zxbdzh</a> / 星空工位
+    <button id="motion" hidden>关闭动画</button>
+  </header>
+  <p id="status" role="status">正在读取公开作品和贡献记录…</p>
+  <noscript><a href="https://github.com/zxbdzh">在 GitHub 上查看完整主页 ↗</a></noscript>
+  <div id="profile" hidden>
+    <section id="atlas" aria-label="Star 星图">
+      <h1>zxbdzh · 重复的事做两遍，第三遍写工具。</h1>
+      <div id="stars"></div>
+      <nav class="social" aria-label="社交主页">
+          <a href="https://blog.zxbdwy.online" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18.5V5a2 2 0 0 1 2-2h13v18H6a2.5 2.5 0 0 1 0-5h13M8 7h7M8 10h4"/></svg>博客</a>
+          <a href="https://space.bilibili.com/106360063" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2.7 10 6m7-3.3L14 6M6 6h12q4 0 4 4v6q0 4-4 4H6q-4 0-4-4v-6q0-4 4-4M8 11v3m8-3v3"/></svg>B 站</a>
+          <a href="https://gitee.com/zxbdzh" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 1 0 12 22 10 10 0 0 0 12 2M16.5 7.5H9q-1.5 0-1.5 1.5v6q0 1.5 1.5 1.5h6q1.5 0 1.5-1.5v-3H12"/></svg>Gitee</a>
+          <a href="https://github.com/zxbdzh" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.2a11 11 0 0 0-3.48 21.44c.55.1.75-.23.75-.52l-.01-2.05c-3.05.66-3.7-1.3-3.7-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.69 2.57 1.2 3.2.92.1-.71.39-1.2.7-1.47-2.43-.28-5-1.22-5-5.44 0-1.2.43-2.18 1.14-2.95-.11-.27-.5-1.4.1-2.91 0 0 .94-.3 3.04 1.12a10.5 10.5 0 0 1 5.52 0c2.1-1.42 3.03-1.12 3.03-1.12.6 1.51.22 2.64.11 2.91.71.77 1.14 1.75 1.14 2.95 0 4.23-2.58 5.15-5.03 5.43.4.35.75 1.02.75 2.05v3.02c0 .29.2.63.76.52A11 11 0 0 0 12 1.2Z"/></svg>GitHub</a>
+        </nav>
+      <a id="readout" aria-live="polite" target="_blank" rel="noopener noreferrer"></a>
+    </section>
+    <button id="moreStars" hidden></button>
+    <div class="section"><h2>我做的工具</h2><a href="https://github.com/zxbdzh?tab=repositories">全部仓库 ↗</a></div>
+    <div id="deck"></div>
+    <section id="activity">
+      <div class="section"><h2>开发动态</h2><button id="dates" aria-expanded="false" aria-controls="content">按日期查看 ↓</button></div>
+      <div id="graph">
+        <div id="cover"></div>
+        <div id="terrain" title="点折线查看当天贡献"></div><span id="cursor" hidden></span>
       </div>
-      <div id="selected" aria-live="polite"></div>
-      <details id="cal">
-        <summary>展开逐日贡献日历</summary>
-        <svg id="daymap" aria-label="点击日期或使用上方时间轴查看每日贡献"></svg>
-        <p>每列是一周，颜色越亮表示当天贡献越多。点选日期查看记录。</p>
-      </details>
-      <div id="ledger"></div>
-      <div class="works-title"><h2>我做的工具</h2><a href="https://github.com/zxbdzh?tab=repositories">更多作品 ↗</a></div>
-      <div id="C"></div>
-    </div>
-  </section></article>
+      <div id="content" hidden>
+        <div id="picker">
+          <button id="prev" aria-label="前一天">‹</button>
+          <output id="when" for="range" aria-live="polite"></output>
+          <input id="range" type="range" min="0" step="1" aria-label="按日期查看贡献">
+          <button id="reset">回到峰值</button>
+          <button id="next" aria-label="后一天">›</button>
+        </div>
+        <div id="selected" aria-live="polite"></div>
+        <details id="cal">
+          <summary>展开逐日贡献日历</summary>
+          <svg id="daymap" aria-label="点击日期或使用上方时间轴查看每日贡献"></svg>
+          <p>每列是一周，颜色越亮表示当天贡献越多。点选日期查看记录。</p>
+        </details>
+      </div>
+    </section>
+    <div class="section"><h2>开源足迹</h2><a id="merged"></a></div>
+    <div id="footprints"></div>
+    <div id="ledger"></div>
+    <footer>你有什么重复做了两遍的事？</footer>
+  </div>
 </main>
 </body>
 </html>

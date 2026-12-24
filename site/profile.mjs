@@ -1,10 +1,74 @@
-import { chart, dateAt, layout, summary } from './chart.mjs';
+import { chart, dateAt, layout, summary } from './chart.mjs?v=sky';
+import { capacity, sky } from './sky.mjs';
 import { escapeText, groups, projects, searchUrl } from './works.mjs';
 
 const byId = id => document.getElementById(id);
 const range = byId('range');
 const map = byId('daymap');
-const mobile = matchMedia('(max-width:620px)');
+const mobile = matchMedia('(max-width:696px)');
+const home = 'https://github.com/zxbdzh/';
+
+function atlas(starred) {
+  const map = byId('stars'), link = byId('readout'), more = byId('moreStars');
+  let offset = 0, selected;
+  function draw() {
+    const { svg, coords, start, ox, oy, aim } = sky(starred, mobile.matches, offset, true);
+    map.innerHTML = svg;
+    link.hidden = !coords.length;
+    if (!coords.length) return;
+    const dots = [...map.querySelectorAll('.dot')];
+    function choose(i) {
+      selected = i;
+      const [name, n] = starred[offset+i];
+      for (const [k, dot] of dots.entries()) dot.setAttribute('aria-pressed', k === i);
+      link.href = home + name;
+      link.innerHTML = `<span>${escapeText(name)}</span> ★ ${n} ↗`;
+      const angle = aim(coords[i]);
+      map.querySelector('.scope').style.transform = `rotate(${angle}deg)`;
+      const [x,y] = coords[i];
+      const length = Math.hypot(x-ox, y-oy);
+      map.querySelector('.rays').innerHTML = `<path class="beam" transform="translate(${ox} ${oy}) rotate(${angle})" d="M${mobile.matches?20:30} 0H${length}" pathLength="1"/>`;
+    }
+    for (const [i,dot] of dots.entries()) {
+      dot.addEventListener('click', () => choose(i));
+      dot.addEventListener('keydown', e => {
+        if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); choose(i); }
+      });
+    }
+    choose(selected ?? start);
+    more.hidden = starred.length <= capacity;
+    more.textContent = `切换星区 · ${1 + offset / capacity} / ${Math.ceil(starred.length / capacity)} →`;
+  }
+  more.onclick = () => {
+    offset = offset + capacity >= starred.length ? 0 : offset + capacity;
+    selected = undefined;
+    draw();
+    map.querySelector('[aria-pressed="true"]').focus();
+  };
+  mobile.addEventListener('change', draw);
+  draw();
+}
+
+function works(repos) {
+  const motion = byId('motion'), reduce = matchMedia('(prefers-reduced-motion:reduce)');
+  function draw() {
+    const still = document.body.classList.contains('still');
+    motion.hidden = reduce.matches;
+    motion.textContent = still ? '开启动画' : '关闭动画';
+    // 外部 SVG 在独立文档里播放，通过片段选择静止帧，不依赖页面 CSS 穿透。
+    for (const [i, img] of [...byId('deck').querySelectorAll('img')].entries()) {
+      const name = repos[i].name;
+      const small = mobile.matches && name === 'agent-guard';
+      img.src = `./cards/${name}${small ? '-mobile' : ''}.svg?v=sky${still ? '#still' : ''}`;
+    }
+  }
+  byId('deck').innerHTML = repos.map(({name, stars, forks}) =>
+    `<a href="${home + name}" title="★ ${stars} · Fork ${forks}"><img alt="${projects[name]}"></a>`).join('');
+  motion.onclick = () => { document.body.classList.toggle('still'); draw(); };
+  mobile.addEventListener('change', draw);
+  reduce.addEventListener('change', draw);
+  draw();
+}
 
 function display(data) {
   const { days, first, prs, repos } = data;
@@ -12,18 +76,36 @@ function display(data) {
   const date = i => dateAt(first, i);
   const columns = Math.ceil(days.length / 7);
   const ledger = groups(prs);
-  byId('ledger').innerHTML = `<div class="lead"><h2>我参与的 <b>${ledger.length}</b> 个仓库</h2>
-    <a href="${searchUrl(first + '..' + last)}">${prs.length} 个已合并 PR ↗</a></div>
-    <p class="sub">点开仓库，查看合并记录。</p>` +
-    ledger.map(({ repo, rows, peek }) => `<details>
-      <summary><b>${repo}</b><span class="peek">${escapeText(peek)}</span><span class="count">${rows.length} PR</span></summary>
-      <div class="list">${rows.map(pr => `<a class="row" href="${pr.url}"><span class="pr">#${pr.number} ↗</span><span>${escapeText(pr.label)}</span><time datetime="${pr.date}">${pr.date.slice(5)}</time></a>`).join('')}</div>
-    </details>`).join('');
-  byId('C').innerHTML = repos.map(({ name, stars, forks }) => {
-    const url = 'https://github.com/zxbdzh/' + name;
-    return `<section><a class="tile" href="${url}"><img src="./cards/${name}.svg" alt="${projects[name]}"></a>
-      <div class="stats"><a href="${url}/stargazers">★ ${stars}</a><a href="${url}/forks">Fork ${forks}</a></div></section>`;
+  atlas(data.starred);
+  works(repos);
+  byId('merged').href = searchUrl(first + '..' + last);
+  byId('merged').textContent = prs.length + ' 个已合并的 PR ↗';
+  byId('footprints').innerHTML = ledger.map(({ repo, rows }, i) => {
+    const [org, name] = repo.split('/');
+    return `<button aria-expanded="false" aria-controls="repo-${i}">
+      <img src="./merges.svg#icon-${org}.${name}" width="36" height="36" alt="">
+      <strong>${name}</strong><small>${org}</small><span>${rows.length} PR</span></button>`;
   }).join('');
+  byId('ledger').innerHTML = ledger.map(({ repo, rows, peek }, i) =>
+    `<section id="repo-${i}" hidden><h3>${repo}</h3><p>${escapeText(peek)}</p>
+      ${rows.map(pr => `<a class="row" href="${pr.url}"><span class="pr">#${pr.number} ↗</span><span>${escapeText(pr.label)}</span><time datetime="${pr.date}">${pr.date.slice(5)}</time></a>`).join('')}
+    </section>`).join('');
+  const buttons = [...byId('footprints').children];
+  for (const button of buttons) button.onclick = () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    for (const item of buttons) {
+      item.setAttribute('aria-expanded', item === button && open);
+      byId(item.getAttribute('aria-controls')).hidden = item !== button || !open;
+    }
+    if (open) byId(button.getAttribute('aria-controls')).scrollIntoView({ block:'nearest' });
+  };
+  document.querySelector('footer').append(document.querySelector('.social').cloneNode(true));
+  function dates(open) {
+    byId('content').hidden = !open;
+    byId('dates').setAttribute('aria-expanded', open);
+    byId('dates').textContent = open ? '收起日期 ↑' : '按日期查看 ↓';
+  }
+  byId('dates').onclick = () => dates(byId('content').hidden);
 
   const colors = ['#192843', '#26477c', '#3a61b6', '#6288ee', '#9971f9', '#45c7f6', '#86fff5'];
   map.setAttribute('viewBox', '0 0 ' + columns * 18 + ' 126');
@@ -57,7 +139,7 @@ function display(data) {
     msg.className = 'where';
     if (records.length) {
       const pr = records[0];
-      const repo = pr.closest('details').querySelector('b').textContent.split('/')[1];
+      const repo = pr.closest('section').querySelector('h3').textContent.split('/')[1];
       const link = document.createElement('a');
       link.href = pr.href;
       link.textContent = repo + ' ' + pr.querySelector('.pr').textContent.replace(' ↗', '') + '　' + pr.children[1].textContent;
@@ -79,6 +161,7 @@ function display(data) {
     target.querySelector('summary').textContent = (target.open ? '收起' : '展开') + '逐日贡献日历';
   };
   byId('terrain').onclick = e => {
+    dates(true);
     const b = e.currentTarget.getBoundingClientRect();
     show(Math.round((days.length - 1) * (e.clientX - b.left) / b.width));
   };
@@ -93,7 +176,20 @@ function display(data) {
   draw();
   show(peak);
   byId('status').hidden = true;
-  byId('terrain').hidden = byId('content').hidden = false;
+  byId('profile').hidden = false;
+  // 作品墙之后才出现曲线，进入视口时再播放描边动画。
+  const cover = byId('cover');
+  cover.classList.add('waiting');
+  const reveal = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    cover.classList.remove('waiting');
+    reveal.disconnect();
+  });
+  reveal.observe(cover);
+  if (location.hash === '#activity') {
+    dates(true);
+    byId('activity').scrollIntoView();
+  }
 }
 
 try {
@@ -101,6 +197,6 @@ try {
   if (!res.ok) throw new Error('HTTP ' + res.status);
   display(await res.json());
 } catch (error) {
-  byId('status').innerHTML = '贡献明细暂时不可用。<a href="./">重新加载</a> 或 <a href="https://github.com/zxbdzh">去 GitHub 查看</a>。';
+  byId('status').innerHTML = '主页数据暂时不可用。<a href="./">重新加载</a> 或 <a href="https://github.com/zxbdzh">去 GitHub 查看</a>。';
   console.error(error);
 }
