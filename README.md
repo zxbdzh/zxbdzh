@@ -1,17 +1,17 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=f14bc7e2c923"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=f14bc7e2c923" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 620px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=6b2ff5a6ec72"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=6b2ff5a6ec72" alt="zxbdzh · 重复的事做两遍，第三遍写工具。点开逐日贡献与合并记录。"></picture></a>
 
 [按日期查看贡献与作品 ↗](https://zxbdzh.github.io/zxbdzh/)　·　[GitHub 个人主页](https://github.com/zxbdzh)
 
 ## 开源贡献
 
-2025-12-21 至 2026-12-23　·　**8,664** 次贡献　·　活跃 **298** 天　·　最长连续 **109** 天
+2025-12-21 至 2026-12-24　·　**8,814** 次贡献　·　活跃 **299** 天　·　最长连续 **110** 天
 
-参与 **5** 个外部仓库　[**34 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-23)
+参与 **5** 个外部仓库　[**34 个已合并 PR** ↗](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-24)
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=15ab4402f60b#mytv-android.myMusic" alt="mytv-android/myMusic · fix(harness): 修复图片输入测试样本损坏导致的误判 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#mytv-android.myMusic" alt="mytv-android/myMusic · fix(harness): 修复图片输入测试样本损坏导致的误判 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/159">#159　fix(harness): 修复图片输入测试样本损坏导致的误判</a></li>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/164">#164　feat(harness): AI 歌单分类 - 收藏后自动归类到已有云歌单</a></li>
@@ -45,7 +45,7 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=15ab4402f60b#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
   <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
@@ -54,21 +54,21 @@
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=15ab4402f60b#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=15ab4402f60b#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=15ab4402f60b#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="94%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=72b3aa926ac5#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>
