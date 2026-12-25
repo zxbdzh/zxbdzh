@@ -37,7 +37,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M9 0v-6M18 0v-6M31.5 0v-6M36 0v-6M45 0v-20M49.5 0v-18M72 0v-6M103.5 0v-6M117 0v-14M126 0v-8" stroke="url(#activity)"/>
+    <path d="M4.5 0v-6M13.5 0v-6M27 0v-6M31.5 0v-6M40.5 0v-20M45 0v-18M67.5 0v-6M99 0v-6M112.5 0v-14M121.5 0v-8" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">28<tspan class="unit" dx="4">PR</tspan></text>
@@ -58,7 +58,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M40.5 0v-6M45 0v-6M81 0v-6" stroke="url(#activity)"/>
+    <path d="M36 0v-6M40.5 0v-6M76.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">3<tspan class="unit" dx="4">PR</tspan></text>
@@ -79,7 +79,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M13.5 0v-6" stroke="url(#activity)"/>
+    <path d="M9 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -100,7 +100,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M45 0v-6" stroke="url(#activity)"/>
+    <path d="M40.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -121,7 +121,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M49.5 0v-6" stroke="url(#activity)"/>
+    <path d="M45 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
