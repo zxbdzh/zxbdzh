@@ -29,7 +29,7 @@
 
 ## 开发动态
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=a8a0f7b36236"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=a8a0f7b36236" alt="2025-12-21 至 2026-12-25，8,966 次贡献，活跃 300 天，最长连续 111 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=433362aba426"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=433362aba426" alt="2025-12-21 至 2026-12-25，9,021 次贡献，活跃 300 天，最长连续 111 天。点击按日期查看。"></picture></a>
 
 ## 开源足迹
 
