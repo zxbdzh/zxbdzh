@@ -1,140 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 260" width="440" height="260" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img">
 <title>Oh MyGo Music · 写代码时，让助手帮我切歌。</title>
 <style>
 text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
-.sideB,.finished{opacity:0}.later{stroke-dashoffset:1}.progress{stroke-dashoffset:.72}.query{transform-box:fill-box}
+.second{opacity:0}
 @media(prefers-reduced-motion:no-preference){
-.cover{animation:play 9s ease-in-out infinite;transform-origin:101px 89px}
-.meter{animation:bars 9s ease-in-out infinite;transform-origin:0 96px}
-.song{animation:song 9s linear infinite}
-.sideB{opacity:0;animation:nextSong 9s infinite}
-.sideA{animation:lastSong 9s infinite}
-.cover{animation-name:play,changeSleeve}
-@keyframes play{0%,10%,47%,100%{transform:none}27%{transform:translateY(-3px) scale(1.055)}}
-@keyframes bars{0%,9%,19%,25%,32%,37%,43%,100%{transform:scaleY(.5)}13%,22%,28%,35%,40%{transform:scaleY(1)}}
-@keyframes song{0%,9%{stroke-dashoffset:.78}50%,90%{stroke-dashoffset:.19}100%{stroke-dashoffset:.78}}
-@keyframes nextSong{0%,17%,89%,100%{opacity:0;transform:translateX(8px)}22%,85%{opacity:1;transform:none}}
-@keyframes lastSong{0%,13%,92%,100%{opacity:1;transform:none}17%,89%{opacity:0;transform:translateX(-8px)}}
-@keyframes changeSleeve{0%,14%,94%,100%{filter:none}23%,85%{filter:hue-rotate(-32deg) saturate(1.18) brightness(.86)}}
+  .first{animation:out 12s infinite}
+  .second{animation:in 12s infinite}
+  .shine{animation:tilt 12s ease-in-out infinite}
+  .index{animation:spin 18s linear infinite}
+  .played{animation:seek 12s linear infinite}
+  .skip{animation:tap 6s ease-in-out infinite}
+  @keyframes out{0%,43%,99%,100%{opacity:1}48%,94%{opacity:0}}
+  @keyframes in{0%,45%,97%,100%{opacity:0}50%,92%{opacity:1}}
+  @keyframes tilt{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(13deg)}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes seek{0%,50%,100%{transform:scaleX(.12)}45%,95%{transform:scaleX(.94)}}
+  @keyframes tap{0%,86%,98%,100%{transform:none}91%{transform:scale(.75);fill:#59c3fa}}
 }
 #still:target *{animation:none!important}
 </style>
 <defs>
-  <radialGradient id="bg" cx="68%" cy="115%" r="93%"><stop stop-color="#643b76"/><stop offset="1" stop-color="#191934"/></radialGradient>
-  <clipPath id="bounds"><rect width="100%" height="100%" rx="15"/></clipPath>
-  <g id="logo"><image width="40" height="40" xlink:href="data:image/webp;base64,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"/></g>
+  <clipPath id="bounds"><rect width="440" height="260" rx="15"/></clipPath>
+  <radialGradient id="night" cx="84%" cy="68%" r="82%">
+    <stop stop-color="#3173a7"/><stop offset=".48" stop-color="#193b5f"/><stop offset="1" stop-color="#0e1729"/>
+  </radialGradient>
+  <linearGradient id="edge" x2=".8" y2="1">
+    <stop stop-color="#b9eaff"/><stop offset=".44" stop-color="#3d5878"/><stop offset="1" stop-color="#09121e"/>
+  </linearGradient>
+  <radialGradient id="disc">
+    <stop stop-color="#030509"/><stop offset=".56" stop-color="#121722"/><stop offset=".94" stop-color="#0b0d14"/><stop offset="1" stop-color="#1b2332"/>
+  </radialGradient>
+  <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="-30" x2="30">
+    <stop stop-color="#9ac7f6" stop-opacity="0"/><stop offset=".3" stop-color="#9ac7f6" stop-opacity=".18"/>
+    <stop offset=".54" stop-color="#d9edff" stop-opacity=".46"/><stop offset=".64" stop-color="#cfe7ff" stop-opacity=".27"/>
+    <stop offset="1" stop-color="#9ac7f6" stop-opacity="0"/>
+  </linearGradient>
+  <path id="fan" d="M0 0 -60 -105A121 121 0 0 1 60 -105Z" fill="url(#beam)"/>
+  <clipPath id="label"><circle r="53"/></clipPath>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#102d74"/><stop offset=".36" stop-color="#298bda"/><stop offset=".56" stop-color="#a1f5ff"/>
+  </linearGradient>
+  <linearGradient id="sunset" x2="0" y2="1">
+    <stop stop-color="#524ea2"/><stop offset=".36" stop-color="#ed7992"/><stop offset=".6" stop-color="#ffdb88"/>
+  </linearGradient>
+  <g id="grooves" fill="none" stroke="#94adca" stroke-width=".65" opacity=".31">
+    <circle r="61"/><circle r="64"/><circle r="67"/><circle r="70"/><circle r="73"/>
+    <circle r="79"/><circle r="82"/><circle r="85"/><circle r="88"/><circle r="91"/><circle r="94"/>
+    <circle r="100"/><circle r="103"/><circle r="106"/><circle r="109"/><circle r="112"/><circle r="115"/>
+  </g>
+  <path id="wave" stroke-linecap="round" stroke-width="3" d="M0 -2v4m6 -7v10m6 -14v18m6 -15v12m6 -9v6m6 -11v16m6 -22v28m6 -25v22m6 -16v10m6 -8v6m6 -10v14m6 -17v20m6 -26v32m6 -24v16m6 -12v8m6 -10v12m6 -15v18m6 -15v12m6 -9v6m6 -9v12m6 -16v20m6 -24v28m6 -25v22m6 -18v14m6 -10v6m6 -8v10m6 -14v18m6 -15v12m6 -10v8m6 -6v4"/>
+  <path id="next" d="M-8 -7 3 0 -8 7Z M4 -7h3V7H4Z"/>
 </defs>
 <g clip-path="url(#bounds)" id="still">
-<rect width="100%" height="100%" fill="url(#bg)"/>
-<g transform="translate(24 20)">
-  <use href="#logo" transform="scale(.825)"/>
-  <text x="44" y="25" fill="#f3f7ff" font-weight="650" font-size="23">Oh MyGo Music</text>
-  <text y="62" fill="#cbd7ea" font-size="16">写代码时，让助手帮我切歌。</text>
+  <clipPath id="progress"><rect class="played" x="-2" y="-20" width="178" height="40" transform="scale(.53 1)"/></clipPath>
+  <rect width="440" height="260" fill="url(#night)"/>
+  <!-- 官网小尺寸 Oh 标志，内嵌以兼容 GitHub 的图片加载方式。 -->
+  <g transform="translate(24 20) scale(.0515625)">
+    <rect width="640" height="640" rx="142" fill="#FDFDFE"/><path transform="translate(49 94)" fill="#101419" fill-rule="evenodd" d="M 20 258 C 20 154 98 82 188 82 C 224 82 251 92 274 110 C 274 80 265 67 237 60 L 237 52 C 271 48 305 36 346 20 C 336 54 336 77 336 207 C 352 192 371 185 393 185 C 433 185 453 211 453 252 L 451 355 C 451 390 463 396 477 392 L 478 410 C 451 430 415 419 394 388 C 378 368 364 360 345 360 C 295 360 251 417 165 417 C 77 417 20 347 20 258 Z
+       M 86 241 C 86 329 126 384 181 384 C 230 384 275 327 275 251 C 275 176 235 116 182 116 C 126 116 86 167 86 241 Z
+       M 291 341 C 330 321 361 318 393 330 L 394 267 C 394 240 383 229 367 229 C 350 229 337 246 330 271 C 323 297 311 318 291 341 Z"/>
+<path transform="translate(49 94)" fill="#59C3FA" d="M 500 362 L 557 362 L 548 420 L 491 420 Z"/>
+  </g>
+  <text x="68" y="45" fill="#f3f7ff" font-weight="650" font-size="23">Oh MyGo Music</text>
+  <text x="24" y="82" fill="#cbd7ea" font-size="16">写代码时，让助手帮我切歌。</text>
+  <path d="M400 43l13-13m-13 0h13v13" stroke="#77d0ff" stroke-width="1.6" fill="none"/>
+  <g transform="translate(346 181)">
+    <circle cy="7" r="128" fill="#050b18" opacity=".32"/>
+    <circle r="125" fill="url(#disc)" stroke="url(#edge)" stroke-width="1.5"/>
+    <g class="shine">
+      <g transform="rotate(-32)">
+        <use href="#fan"/><use href="#fan" transform="rotate(180)" opacity=".8"/>
+        <use href="#fan" transform="rotate(97)" opacity=".27"/><use href="#fan" transform="rotate(-83)" opacity=".34"/>
+      </g>
+    </g>
+    <use href="#grooves"/>
+    <circle r="120" fill="none" stroke="#040810" stroke-width="2"/>
+    <circle class="index" r="57" fill="none" stroke="#9fc2e9" stroke-width="1.3" stroke-dasharray="11 4 2 4 2 156"/>
+    <g clip-path="url(#label)">
+      <rect x="-54" y="-54" width="108" height="108" fill="url(#sky)"/>
+      <rect class="second" x="-54" y="-54" width="108" height="108" fill="url(#sunset)"/>
+      <g class="first" fill="#f4fdff">
+        <path d="M20 -38A14 14 0 1 0 31 -16A15 15 0 0 1 20 -38Z"/>
+        <path d="M-23 -38l1 4 4 1-4 1-1 4-1-4-4-1 4-1Z"/>
+        <circle cx="-6" cy="-43" r="1"/><circle cx="-35" cy="-23" r=".85"/><circle cx="36" cy="-28" r="1"/>
+      </g>
+      <circle class="second" cx="16" cy="-18" r="15" fill="#fff4c6"/>
+      <path d="M-54 0 -36 -14 -24 -8 -8 -20 13 -6 29 -10 54 -1V16H-54Z" fill="#4172ab"/>
+      <path d="M-54 -7 -35 -3 -18 -10 6 6 31 -3 42 -11 54 -8V16H-54Z" fill="#183865"/>
+      <path d="M-54 7H54V54H-54Z" fill="#277fbb"/>
+      <path class="second" d="M-54 7H54V54H-54Z" fill="#b3607f"/>
+      <path d="M-14 10H37M3 13H24M12 16H33M-3 20H21M7 24H28M4 29H16M15 35H27" stroke="#c2efff" stroke-width="1.5"/>
+      <path class="second" d="M-11 10H33M4 13H25M11 16H31M-3 20H21M7 24H28M4 29H16" stroke="#ffd697" stroke-width="2"/>
+      <path d="M-54 13Q-14 16 10 39L54 17V54H-54Z" fill="#102342"/>
+      <path d="M-52 32l16-30 9 25 8-12 6 19M28 38l9-25 5 12 9-24 5 31" fill="#102342"/>
+    </g>
+    <circle r="5.5" fill="#0a1425" stroke="#e1f6ff" stroke-width="1.5"/>
+  </g>
+  <g transform="translate(26 135)" font-size="22" font-weight="650" fill="#f8fbff">
+    <text class="first">海边夜航</text>
+    <text class="second">暮色电台</text>
+    <g transform="translate(0 38)">
+      <use href="#wave" stroke="#526b89"/>
+      <use href="#wave" stroke="#59c3fa" clip-path="url(#progress)"/>
+    </g>
+    <g transform="translate(87 84)">
+      <use href="#next" transform="translate(-56) scale(-1 1)"/>
+      <circle r="21" fill="#fdfdfe"/>
+      <path d="M-7 -8h5V8h-5zm9 0h5V8H2Z" fill="#101419"/>
+      <g transform="translate(56)"><use class="skip" href="#next"/></g>
+    </g>
+  </g>
 </g>
-<path d="M400 43l13-13m-13 0h13v13" stroke="#e2bdfc" stroke-width="1.6" fill="none"/>
-<g transform="translate(0 85)">
-<defs>
-<linearGradient id="skyL" x2="0" y2="1">
-<stop stop-color="#202153"/>
-<stop offset=".4" stop-color="#8561a7"/>
-<stop offset=".73" stop-color="#ff936b"/>
-<stop offset="1" stop-color="#ffcf9e"/>
-</linearGradient>
-<clipPath id="album">
-<rect x="44" y="26" width="120" height="120" rx="6"/>
-</clipPath>
-</defs>
-<g class="cover" clip-path="url(#album)">
-<rect x="42" y="24" width="124" height="124" fill="url(#skyL)"/>
-<circle cx="120" cy="86" r="21" fill="#fff2ba"/>
-<circle cx="48" cy="30" r=".64" fill="#fff6ea"/>
-<circle cx="82" cy="43" r=".64" fill="#fff6ea"/>
-<circle cx="126" cy="56" r=".64" fill="#fff6ea"/>
-<circle cx="69" cy="36" r=".64" fill="#fff6ea"/>
-<circle cx="133" cy="49" r=".64" fill="#fff6ea"/>
-<circle cx="96" cy="62" r=".64" fill="#fff6ea"/>
-<circle cx="69" cy="42" r=".64" fill="#fff6ea"/>
-<circle cx="52" cy="55" r=".64" fill="#fff6ea"/>
-<circle cx="156" cy="35" r=".64" fill="#fff6ea"/>
-<circle cx="48" cy="48" r=".64" fill="#fff6ea"/>
-<circle cx="61" cy="61" r=".64" fill="#fff6ea"/>
-<circle cx="84" cy="41" r=".64" fill="#fff6ea"/>
-<circle cx="117" cy="54" r=".64" fill="#fff6ea"/>
-<circle cx="49" cy="34" r=".64" fill="#fff6ea"/>
-<circle cx="102" cy="47" r=".64" fill="#fff6ea"/>
-<circle cx="54" cy="60" r=".64" fill="#fff6ea"/>
-<circle cx="127" cy="40" r=".64" fill="#fff6ea"/>
-<circle cx="99" cy="53" r=".64" fill="#fff6ea"/>
-<circle cx="81" cy="33" r=".64" fill="#fff6ea"/>
-<path d="M45 73h39l-14 1h-8zm44-14h24l-17 1zm28 25h43v2l-33-1zm-65 6h38l-4 2H60Z" fill="#ffd6c8" opacity=".66"/>
-<path d="M40 98 63 87 69 88 78 84 96 97 110 103 125 97 137 99 165 89V151H40Z" fill="#79538d"/>
-<path d="M40 91 69 100 80 99 102 112 135 102 165 97V151H40Z" fill="#43366c"/>
-<path d="M40 109H165V148H40Z" fill="#a07caa"/>
-<path d="M120 110h10" stroke="#ffc19a"/>
-<path d="M113.9 112h17.9" stroke="#ffc19a"/>
-<path d="M103.3 114h20.4" stroke="#ffc19a"/>
-<path d="M96.1 116h17" stroke="#ffc19a"/>
-<path d="M97.1 118h12.7" stroke="#ffc19a"/>
-<path d="M103.6 120h13.3" stroke="#ffc19a"/>
-<path d="M107.6 122h20" stroke="#ffc19a"/>
-<path d="M103.8 124h28.6" stroke="#ffc19a"/>
-<path d="M93.7 126h32.9" stroke="#ffc19a"/>
-<path d="M84.8 128h30.9" stroke="#ffc19a"/>
-<path d="M83.4 130h26.2" stroke="#ffc19a"/>
-<path d="M89 132h25" stroke="#ffc19a"/>
-<path d="M94.6 134h30.2" stroke="#ffc19a"/>
-<path d="M93.2 136h38.9" stroke="#ffc19a"/>
-<path d="M40 108 Q85 120 104 142 L168 125V148H40Z" fill="#211f46"/>
-<path d="M49 122 58 80 67 124M44 123l4-25 8 28M58 126l12-27 5 29M135 135l11-23 9 23M152 136l8-47 8 47" fill="#211f46"/>
-</g>
-<rect x="24" y="8" width="392" height="154" rx="14" fill="#120e24" fill-opacity=".38" stroke="#e6c6ff" stroke-opacity=".12"/>
-<g class="sideB" fill="#fff4fe">
-<text x="188" y="48" font-size="19" font-weight="650">海边夜航</text>
-<text x="188" y="68" font-size="12" fill="#c9b9e1">Midnight Waves</text>
-</g>
-<g class="sideA" fill="#fff4fe">
-<text x="188" y="48" font-size="19" font-weight="650">暮色电台</text>
-<text x="188" y="68" font-size="12" fill="#c9b9e1">Sunset Drive</text>
-</g> <g stroke="#ffbadc" stroke-width="3.5" stroke-linecap="round">
-<path class="meter" style="animation-delay:-0ms" d="M190.0 93.0v6.0"/>
-<path class="meter" style="animation-delay:-71ms" d="M196.2 81.6v28.9"/>
-<path class="meter" style="animation-delay:-142ms" d="M202.4 92.3v7.3"/>
-<path class="meter" style="animation-delay:-213ms" d="M208.6 89.5v13.0"/>
-<path class="meter" style="animation-delay:-284ms" d="M214.8 90.1v11.8"/>
-<path class="meter" style="animation-delay:-355ms" d="M221.0 79.9v32.2"/>
-<path class="meter" style="animation-delay:-6ms" d="M227.2 88.1v15.8"/>
-<path class="meter" style="animation-delay:-77ms" d="M233.4 87.7v16.6"/>
-<path class="meter" style="animation-delay:-148ms" d="M239.6 91.8v8.5"/>
-<path class="meter" style="animation-delay:-219ms" d="M245.8 85.0v22.0"/>
-<path class="meter" style="animation-delay:-290ms" d="M252.0 84.2v23.6"/>
-<path class="meter" style="animation-delay:-361ms" d="M258.2 83.8v24.5"/>
-<path class="meter" style="animation-delay:-12ms" d="M264.4 87.7v16.5"/>
-<path class="meter" style="animation-delay:-83ms" d="M270.6 92.3v7.3"/>
-<path class="meter" style="animation-delay:-154ms" d="M276.8 85.7v20.6"/>
-<path class="meter" style="animation-delay:-225ms" d="M283.0 86.2v19.7"/>
-<path class="meter" style="animation-delay:-296ms" d="M289.2 81.2v29.7"/>
-<path class="meter" style="animation-delay:-367ms" d="M295.4 89.9v12.3"/>
-<path class="meter" style="animation-delay:-18ms" d="M301.6 92.8v6.4"/>
-<path class="meter" style="animation-delay:-89ms" d="M307.8 91.0v10.0"/>
-<path class="meter" style="animation-delay:-160ms" d="M314.0 80.2v31.7"/>
-<path class="meter" style="animation-delay:-231ms" d="M320.2 91.4v9.2"/>
-<path class="meter" style="animation-delay:-302ms" d="M326.4 83.8v24.4"/>
-<path class="meter" style="animation-delay:-373ms" d="M332.6 93.0v6.1"/>
-<path class="meter" style="animation-delay:-24ms" d="M338.8 86.3v19.4"/>
-<path class="meter" style="animation-delay:-95ms" d="M345.0 91.0v10.0"/>
-<path class="meter" style="animation-delay:-166ms" d="M351.2 79.5v33.0"/>
-<path class="meter" style="animation-delay:-237ms" d="M357.4 90.0v11.9"/>
-<path class="meter" style="animation-delay:-308ms" d="M363.6 90.4v11.2"/>
-<path class="meter" style="animation-delay:-379ms" d="M369.8 90.6v10.7"/>
-<path class="meter" style="animation-delay:-30ms" d="M376.0 82.6v26.9"/>
-<path class="meter" style="animation-delay:-101ms" d="M382.2 85.4v21.2"/>
-<path class="meter" style="animation-delay:-172ms" d="M388.4 84.2v23.5"/>
-</g>
-<path d="M189 132h137" stroke="#66587c" stroke-width="3" stroke-linecap="round"/>
-<path class="song" d="M189 132h137" stroke="#eddbf8" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-linecap="round"/>
-<path d="M345 126v12m6-12v12m35-12v12" stroke="#ffffff" stroke-width="3.4"/>
-<path d="M374 125v14l11-7Z" fill="#fff"/>
-</g>
-</g>
-<rect x=".5" y=".5" width="439" height="259" rx="15" stroke="#fff" stroke-opacity=".14" fill="none"/>
 </svg>
