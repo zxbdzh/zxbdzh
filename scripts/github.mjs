@@ -20,9 +20,13 @@ export function calendar(html) {
   cells.sort(([a], [b]) => a.localeCompare(b));
   assert(cells.length >= 365 && cells.length <= 373 && cells.length === counts.size, '贡献日历不完整');
   const first = cells[0][0];
-  // 首尾即使是零贡献日也不能漏；仅靠合计和相邻日期无法发现这类缺失。
-  assert.equal(first, html.match(/\bdata-from="([\d-]+) /)?.[1], '日历首日缺失');
-  assert.equal(cells.at(-1)[0], html.match(/\bdata-to="([\d-]+) /)?.[1], '日历末日缺失');
+  const from = html.match(/\bdata-from="([\d-]+) /)?.[1];
+  const last = cells.at(-1)[0];
+  assert.equal(last, html.match(/\bdata-to="([\d-]+) /)?.[1], '日历末日缺失');
+  // 周日切换时 data-from 可能滞后一周。仅接受从周日到周日的 52 整周加当天，仍逐日核对日期和总数。
+  const rollover = cells.length === 365 && new Date(last).getUTCDay() === 0 &&
+    first === dateAt(last, -364) && from === dateAt(first, -7);
+  if (!rollover) assert.equal(first, from, '日历首日缺失');
   const days = cells.map(([date, n], i) => {
     assert.equal(date, dateAt(first, i), '贡献日历日期不连续');
     return n;

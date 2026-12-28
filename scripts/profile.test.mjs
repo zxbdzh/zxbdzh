@@ -39,6 +39,21 @@ test('访客日历：按日期关联乱序的提示，校验总数和空白首�
   assert.deepEqual(summary(sample), { last, peak: 60, active: 3, best: 2, total: '1,042' });
 });
 
+test('访客日历：周日换周只接受完整的 53 列，沿用实际首日', () => {
+  const start = '2025-12-28';
+  const days = Array(365).fill(0);
+  days[1] = 2;
+  const html = '<h2 id="js-contribution-activity-description">2 contributions</h2>' +
+    '<div data-from="2025-12-21 00:00:00 UTC" data-to="2026-12-27 23:59:59 UTC">' +
+    days.map((n, i) => `<td data-date="${dateAt(start, i)}" id="contribution-day-${i}"></td>` +
+      `<tool-tip for="contribution-day-${i}">${n || 'No'} contributions on ...</tool-tip>`).join('');
+  assert.deepEqual(calendar(html), { first: start, days });
+  assert.throws(() => calendar(html.replace('2025-12-21', '2025-12-14')), /首日/);
+  assert.throws(() => calendar(html.replace('2026-12-27 23', '2026-12-28 23')), /末日/);
+  assert.throws(() => calendar(html.replace('2026-01-10', '2026-01-11')), /不连续/);
+  assert.throws(() => calendar(html.replace('2 contributions', '3 contributions')), /合计/);
+});
+
 test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓库结果', async () => {
   const items = Array.from({ length: 101 }, (_, i) => ({
     html_url: 'https://github.com/other/project/pull/' + (i + 1),
