@@ -1,6 +1,6 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars-mobile.svg?v=dfbb3ff0113e"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars.svg?v=dfbb3ff0113e" alt="zxbdzh · 重复的事做两遍，第三遍写工具。15 个公开非 Fork 项目收到 24 颗星。打开交互星图。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars-mobile.svg?v=99940ef73410"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars.svg?v=99940ef73410" alt="zxbdzh · 重复的事做两遍，第三遍写工具。16 个公开非 Fork 项目收到 25 颗星。打开交互星图。"></picture></a>
 
 [博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[GitHub](https://github.com/zxbdzh?tab=repositories)
 
@@ -9,7 +9,7 @@
 <p align="center">
 <a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/QuickPane.svg?v=sky" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
 <a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 0 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 写代码时，让助手帮我切歌。"></picture></a>
-<a href="https://github.com/zxbdzh/shunshou" title="★ 0 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/shunshou.svg?v=sky" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
+<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/shunshou.svg?v=sky" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
 <a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/yein.svg?v=sky" alt="页引 · 记得用途，就能找回书签。"></picture></a>
 <a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard-mobile.svg?v=sky"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard.svg?v=sky" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
 </p>
@@ -29,14 +29,14 @@
 
 ## 开发动态
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=f34128e9fe53"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=f34128e9fe53" alt="2025-12-21 至 2026-12-26，9,100 次贡献，活跃 301 天，最长连续 112 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=c7bf805a7d33"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=c7bf805a7d33" alt="2025-12-28 至 2026-12-28，9,229 次贡献，活跃 301 天，最长连续 114 天。点击按日期查看。"></picture></a>
 
 ## 开源足迹
 
-**5** 个外部仓库 · [**34** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-21..2026-12-26)
+**5** 个外部仓库 · [**34** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-28..2026-12-28)
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b64ea9d4519c#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=db9d1b3ecf96#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/159">#159　修好损坏的图片样本，避免图片输入测试误报</a></li>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/164">#164　收藏歌曲时，AI 帮你挑选已有的云歌单</a></li>
@@ -70,7 +70,7 @@
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b64ea9d4519c#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=db9d1b3ecf96#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
   <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
@@ -79,21 +79,21 @@
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b64ea9d4519c#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=db9d1b3ecf96#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b64ea9d4519c#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=db9d1b3ecf96#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=b64ea9d4519c#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=db9d1b3ecf96#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>
