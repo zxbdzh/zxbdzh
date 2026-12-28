@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/QuickPane.svg?v=sky" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
-<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 0 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 写代码时，让助手帮我切歌。"></picture></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 0 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
 <a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/shunshou.svg?v=sky" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
 <a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/yein.svg?v=sky" alt="页引 · 记得用途，就能找回书签。"></picture></a>
 <a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard-mobile.svg?v=sky"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard.svg?v=sky" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>

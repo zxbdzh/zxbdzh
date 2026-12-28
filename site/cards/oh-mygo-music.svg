@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 260" width="440" height="260" role="img">
-<title>Oh MyGo Music · 写代码时，让助手帮我切歌。</title>
+<title>Oh MyGo Music · 多个音源，一个播放器。</title>
 <style>
 text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
 .second{opacity:0}
@@ -62,7 +62,7 @@ text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
 <path transform="translate(49 94)" fill="#59C3FA" d="M 500 362 L 557 362 L 548 420 L 491 420 Z"/>
   </g>
   <text x="68" y="45" fill="#f3f7ff" font-weight="650" font-size="23">Oh MyGo Music</text>
-  <text x="24" y="82" fill="#cbd7ea" font-size="16">写代码时，让助手帮我切歌。</text>
+  <text x="24" y="82" fill="#cbd7ea" font-size="16">多个音源，一个播放器。</text>
   <path d="M400 43l13-13m-13 0h13v13" stroke="#77d0ff" stroke-width="1.6" fill="none"/>
   <g transform="translate(346 181)">
     <circle cy="7" r="128" fill="#050b18" opacity=".32"/>

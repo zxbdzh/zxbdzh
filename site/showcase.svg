@@ -54,7 +54,7 @@
     <rect width="100%" height="96" rx="9" fill="url(#bg-oh-mygo-music)"/>
     <use class="icon" xlink:href="#icon-oh-mygo-music"/>
     <text class="name" y="40">Oh MyGo Music</text>
-    <text class="desc" y="66">写代码时，让助手帮我切歌。</text>
+    <text class="desc" y="66">多个音源，一个播放器。</text>
     <svg x="100%" overflow="visible">
       <use xlink:href="#arrow"/>
       <g class="demo" transform="translate(-313 0)"><g transform="translate(7 24)">
