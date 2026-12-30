@@ -1,6 +1,6 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars-mobile.svg?v=21c4429146d0"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars.svg?v=21c4429146d0" alt="zxbdzh · 重复的事做两遍，第三遍写工具。17 个公开非 Fork 项目收到 26 颗星。打开交互星图。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars-mobile.svg?v=b0c9b0a96b43"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars.svg?v=b0c9b0a96b43" alt="zxbdzh · 重复的事做两遍，第三遍写工具。17 个公开非 Fork 项目收到 27 颗星。打开交互星图。"></picture></a>
 
 [博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[GitHub](https://github.com/zxbdzh?tab=repositories)
 
@@ -8,7 +8,7 @@
 
 <p align="center">
 <a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/QuickPane.svg?v=sky" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
-<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 1 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
 <a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/shunshou.svg?v=sky" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
 <a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/yein.svg?v=sky" alt="页引 · 记得用途，就能找回书签。"></picture></a>
 <a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard-mobile.svg?v=sky"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard.svg?v=sky" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
@@ -29,7 +29,7 @@
 
 ## 开发动态
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=28f86337766d"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=28f86337766d" alt="2025-12-28 至 2026-12-30，9,443 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=5241dc34fd11"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=5241dc34fd11" alt="2025-12-28 至 2026-12-30，9,552 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
 
 ## 开源足迹
 
