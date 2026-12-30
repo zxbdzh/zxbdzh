@@ -25,7 +25,12 @@
       .art{transform:translate(-97px,29px) scale(.29)}
       .heading{transform:translateY(14px) scale(.72)}.bio{font-size:13px}
     }
-    @media(max-width:238px){.art{display:none}.bio{font-size:12px}}
+    .compact{display:none}
+    @media(max-width:265px){
+      .bio.narrow{display:none}.bio.compact{display:inline}
+      .art{transform:translate(-84px,32px) scale(.25)}
+    }
+    @media(max-width:215px){.art{display:none}.bio{font-size:12px}}
     @media(prefers-color-scheme:dark){
       text{fill:#f0f6fc}.bio{fill:#bdc8d5}
       .notes{stroke:#f0f6fc}.notes ellipse{fill:#f0f6fc}
@@ -44,6 +49,7 @@
   </g>
   <text class="bio wide" y="153">我喜欢听歌，也喜欢给自己写软件。<tspan x="0" dy="29">找书签、存视频、切歌，哪里麻烦就改哪里。</tspan></text>
   <text class="bio narrow" y="159">我喜欢听歌，也喜欢给自己写软件。<tspan x="0" dy="25">找书签、存视频、切歌，哪里麻烦就改哪里。</tspan></text>
+  <text class="bio compact" y="143">我喜欢听歌，也喜欢给自己写软件。<tspan x="0" dy="22">找书签、存视频、切歌，</tspan><tspan x="0" dy="22">哪里麻烦就改哪里。</tspan></text>
   <svg x="100%" overflow="visible"><g class="art">
     <svg width="330" height="250" viewBox="0 0 330 250" fill="none" stroke="#22262a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
      <ellipse cx="167" cy="210" rx="138" ry="12" fill="#f0f1f3" stroke="none"/>

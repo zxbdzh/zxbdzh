@@ -1,6 +1,6 @@
 <!-- profile:start -->
 
-<picture><img width="100%" height="200" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hello.svg?v=0b3ceeaa7281" alt="嗨，我是 zxbdzh。为了少点两下，我能写一晚上。我喜欢听歌，也喜欢给自己写软件。找书签、存视频、切歌，哪里麻烦就改哪里。"></picture>
+<picture><img width="100%" height="200" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hello.svg?v=853ae7b29ba7" alt="嗨，我是 zxbdzh。为了少点两下，我能写一晚上。我喜欢听歌，也喜欢给自己写软件。找书签、存视频、切歌，哪里麻烦就改哪里。"></picture>
 
 [博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[全部仓库 ↗](https://github.com/zxbdzh?tab=repositories)
 
@@ -10,11 +10,11 @@
 
 ### 我给自己做的工具
 
-<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#QuickPane" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
-<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#oh-mygo-music" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
-<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
-<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#yein" alt="页引 · 记得用途，就能找回书签。"></picture></a>
-<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
+<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#QuickPane" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#oh-mygo-music" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
+<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
+<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#yein" alt="页引 · 记得用途，就能找回书签。"></picture></a>
+<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
 
 <details>
 <summary>更多工具：笔记、开发、教学</summary>
