@@ -1,5 +1,7 @@
 import { escapeText } from './works.mjs';
 
+export const slogan = '为了少点两下，我能写一晚上。';
+
 // 星位只用于构图，不表示时间或排名。分屏保留触控间距，新增仓库也能逐一选到。
 const slots = [[23,37],[69,39],[52,63],[41,19],[90,72],[6,58],[24,78],[36,53],[44,90],[92,20],[81,90],[65,11],[9,13],[63,86],[84,45]];
 const paths = [[12,0,3,11,1,14,9],[0,5,6,7,0],[7,2,1],[6,8,2,13,10,4,14]];
@@ -104,7 +106,7 @@ ${horizon(w,h,mobile)}
 <g transform="translate(${w*.7} ${mobile?226:64})"><path class="meteor" d="M0 0l125-63-118 62Z" fill="url(#tail)" opacity="0"/></g>
 <g transform="translate(${left} 0)" fill="#eff4ff">
 <text y="${mobile?63:81}" font-size="${mobile?47:63}" font-weight="750" letter-spacing="-3">zxbdzh<tspan fill="#73e7ff" dx="5">_</tspan></text>
-<text y="${mobile?93:119}" fill="#d1d9ee" font-size="${mobile?15:18}">重复的事做两遍，第三遍写工具。</text>
+<text y="${mobile?93:119}" fill="#d1d9ee" font-size="${mobile?15:18}">${slogan}</text>
 <text y="${mobile?165:219}" font-size="16"><tspan fill="#ffdf93">★</tspan>　<tspan font-size="24" font-weight="650">${starTotal(starred)}</tspan> 颗星　·　<tspan font-size="24" font-weight="650">${starred.length}</tspan> 个项目</text>
 <text y="${mobile?189:248}" font-size="14" fill="#c3d6f0">${starred.length?tip:'公开作品收到的第一颗星将在这里点亮。'}</text>
 </g>

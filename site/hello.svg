@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" role="img" aria-labelledby="title">
+  <title id="title">嗨，我是 zxbdzh。为了少点两下，我能写一晚上。</title>
+  <style>
+    text{font-family:"Segoe UI","Microsoft YaHei",sans-serif;fill:#20242a}
+    .hi{font-size:20px;font-weight:600}.name{font-size:24px}
+    .tag{font-size:32px;font-weight:700;letter-spacing:-1px}
+    .bio{font-size:15px;fill:#4b5463}
+    .art{transform:translate(-302px,-3px) scale(.88)}
+    .narrow{display:none}
+    @media(max-width:740px){
+      .art{transform:translate(-221px,20px) scale(.66)}
+      .heading{transform:translateY(6px) scale(.84)}
+      .bio{font-size:14px}
+    }
+    @media(max-width:590px){
+      .wide{display:none}.narrow{display:inline}
+      .heading{transform:translateY(4px) scale(.94)}
+      .art{transform:translate(-165px,0) scale(.5)}
+    }
+    @media(max-width:385px){
+      .heading{transform:translateY(9px) scale(.81)}
+      .art{transform:translate(-133px,15px) scale(.4)}
+    }
+    @media(max-width:306px){
+      .art{transform:translate(-97px,29px) scale(.29)}
+      .heading{transform:translateY(14px) scale(.72)}.bio{font-size:13px}
+    }
+    @media(max-width:238px){.art{display:none}.bio{font-size:12px}}
+    @media(prefers-color-scheme:dark){
+      text{fill:#f0f6fc}.bio{fill:#bdc8d5}
+      .notes{stroke:#f0f6fc}.notes ellipse{fill:#f0f6fc}
+    }
+  </style>
+  <g class="heading">
+    <text class="hi" y="39">嗨，我是 <tspan class="name">zxbdzh</tspan>。</text>
+    <g class="wide">
+      <path d="M4 112Q176 100 391 109Q105 108 6 117" fill="#ffc450" stroke="#ffc450" stroke-linecap="round" stroke-width="4"/>
+      <text class="tag" y="99">为了少点两下，我能写一晚上。</text>
+    </g>
+    <g class="narrow">
+      <path d="M2 125Q100 116 180 123L2 130Z" fill="#ffc450"/>
+      <text font-size="25" font-weight="700" y="80">为了少点两下，<tspan x="0" y="116">我能写一晚上。</tspan></text>
+    </g>
+  </g>
+  <text class="bio wide" y="153">我喜欢听歌，也喜欢给自己写软件。<tspan x="0" dy="29">找书签、存视频、切歌，哪里麻烦就改哪里。</tspan></text>
+  <text class="bio narrow" y="159">我喜欢听歌，也喜欢给自己写软件。<tspan x="0" dy="25">找书签、存视频、切歌，哪里麻烦就改哪里。</tspan></text>
+  <svg x="100%" overflow="visible"><g class="art">
+    <svg width="330" height="250" viewBox="0 0 330 250" fill="none" stroke="#22262a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+     <ellipse cx="167" cy="210" rx="138" ry="12" fill="#f0f1f3" stroke="none"/>
+     <path d="M241 198C318 199 308 127 284 138C265 148 311 177 236 178" fill="#f8b644" stroke-width="4"/>
+     <path d="M296 164l-13-3m8 15-13-7m3 18-11-11"/>
+     <path d="M113 202Q106 145 136 114L211 113Q262 143 257 203Z" fill="#fff"/>
+     <path d="M205 122q53 19 52 81h-42q1-19-20-28" fill="#ffbe49"/><path d="M240 150l-12 5m19 9-11 4"/>
+     <path d="M106 88C97 21 109 23 144 54Q166 46 185 53C216 28 221 25 220 87Q236 141 179 145Q94 152 106 88Z" fill="#ffbe49"/>
+     <path d="M111 68l1-22 15 13m73 0 12-12 1 22" fill="#ffebbf" stroke="none"/>
+     <path d="M114 103q11-7 19-21 10-16 20 0 14 24 48 23l-2 22q-8 15-42 14-45-1-43-38" fill="#fff" stroke="none"/>
+     <path d="M156 53l-1 13m12-14-1 12m11-10-1 9M120 92l10 1m29-2 11-2" stroke-width="3.6"/>
+     <path d="M139 101l7 0-3 4z" fill="#252525"/><path d="M143 105q0 10-9 6m9-6q0 9 9 5m-38-4-20-6m21 14-19 1m79-10 20-3m-19 11 18 4" stroke-width="2"/>
+     <path d="M103 106C73-4 245-7 223 100" stroke-width="11"/><path d="M103 106C73-4 245-7 223 100" stroke="#fff" stroke-width="3"/>
+     <rect x="95" y="78" width="14" height="43" rx="7" fill="#26272b" transform="rotate(-8 95 78)"/>
+     <rect x="196" y="73" width="32" height="55" rx="14" fill="#25262b" transform="rotate(7 196 73)"/>
+     <rect x="207" y="79" width="26" height="46" rx="12" fill="#fff" transform="rotate(7 207 79)"/>
+     <path d="M214 92l-2 13m4-11 3-4m-6 13q-3-4-7 1t6 2" stroke-width="2.1"/>
+     <path d="M217 124c51 97-41 82-47 66M222 162q-4 10-23 15c-17 4-25 21-4 23h22q10-3 17-13" fill="white"/>
+     <path d="M195 193l-2 6m10-6-2 6" stroke-width="2"/>
+     <path d="M45 128q-2-7 6-7h100q6 0 7 6l17 72h27q6 0 1 7H65Z" fill="#ccd6e1"/>
+     <path d="M64 199h111"/><path d="M89 162l-8 7 12 7m23-14 12 7-8 7m-15-17-3 21" stroke-width="3.6"/>
+     <path d="M26 207q147-2 276 0m-259 9h45m133 2 47-1" stroke-width="2"/>
+     <path d="M258 167l1 34q1 6 30 4l2-39z" fill="#fff"/><ellipse cx="274" cy="166" rx="17" ry="3.7" fill="#25272a"/><path d="M292 172q22-2 8 15l-10 5m-23-37c-6-9 8-9 1-18m11 18c-4-5 6-8 2-14" stroke-width="2.5"/>
+     <g class="notes">
+       <path d="M64 65l-3-21 21-9 3 20m-24-4 21-9"/><ellipse cx="59" cy="67" rx="6" ry="4" transform="rotate(-22 59 67)" fill="#272828"/><ellipse cx="80" cy="57" rx="6" ry="4" fill="#272828"/>
+       <path d="M254 43q1 13 14 14-13 0-14 15-1-14-13-15 12-2 13-14Z" fill="#ffc34e" stroke-width="2"/>
+       <path d="M50 88l15 7m-21 5 14 2m195-5q12-4 7-10-6-8-12 7m6-2 10-17 6 9" stroke-width="2.5"/>
+     </g>
+    </svg>
+  </g></svg>
+</svg>

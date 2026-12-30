@@ -98,19 +98,29 @@ test('星图与精选用同一份跨页公开数据，不计 Fork 或零星，�
   await assert.rejects(repositories(get), /公开/);
 });
 
-test('星图、社交、动态卡片、开发动态和足迹按顺序刷新，卡片各自链接到对应仓库', () => {
+test('个人介绍、常用技术、精选作品和开源经历按选稿顺序刷新，每行指向对应仓库', () => {
   const files = render(sample, stub);
   const md = files['README.md'];
-  const sections = ['stars.svg?', '博客', '我做的工具', '更多工具', '开发动态', 'curve.svg?', '开源足迹'];
+  const sections = ['hello.svg?', '为了少点两下，我能写一晚上。', '博客', '常用技术', 'stack.svg?',
+    '我给自己做的工具', '更多工具', '也给别人的项目写代码', '写代码的日子', 'curve.svg?'];
   let last = -1;
   for (const section of sections) {
     assert(md.indexOf(section) > last, section);
     last = md.indexOf(section);
   }
+  const svg = name => readFileSync(new URL(`../site/${name}.svg`, import.meta.url), 'utf8');
+  assert.match(svg('hello'), /为了少点两下，我能写一晚上。/);
+  assert.match(files['site/stars.svg'], /为了少点两下，我能写一晚上。/);
+  const stack = svg('stack');
+  for (const tech of ['Go', 'Rust', 'TypeScript', 'Python', 'Tauri', 'React', 'Svelte', 'Node.js']) {
+    assert(stack.includes('>' + tech + '</text>'), tech);
+  }
+  const list = svg('showcase');
   for (const name of Object.keys(projects)) {
     const row = md.split('\n').find(line => line.includes(`href="https://github.com/zxbdzh/${name}"`));
-    assert(row?.includes(`cards/${name}.svg`) && row.includes(`alt="${projects[name]}"`), name);
-    const card = readFileSync(new URL(`../site/cards/${name}.svg`, import.meta.url), 'utf8');
+    assert(row?.includes('showcase.svg?v=') && row.includes(`#${name}" alt="${projects[name]}"`), name);
+    assert(list.includes(`class="project" id="${name}"`), name);
+    const card = svg('cards/' + name);
     assert.match(card, /@media\(prefers-reduced-motion:no-preference\)/);
   }
   assert.equal(files['site/stars.svg'].match(/href="#spark"/g).length, 5);
@@ -124,7 +134,7 @@ test('按仓库合并数排列，图片、展开记录和近 30 天走势对应�
   ];
   const files = render({ ...sample, prs }, stub);
   const svg = files['site/merges.svg'];
-  const details = files['README.md'].split('## 开源足迹')[1].split('<details>').slice(1);
+  const details = files['README.md'].split('### 也给别人的项目写代码')[1].split('<details>').slice(1);
   assert.equal(details.length, 2);
   assert.match(details[0], /#other\.a" alt="other\/a .*2 个已合并 PR/);
   assert.match(details[1], /#other\.b" alt="other\/b .*&quot;quote&quot; &lt; B &amp; C/);

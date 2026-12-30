@@ -1,18 +1,20 @@
 <!-- profile:start -->
 
-<a href="https://zxbdzh.github.io/zxbdzh/"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars-mobile.svg?v=b0c9b0a96b43"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stars.svg?v=b0c9b0a96b43" alt="zxbdzh · 重复的事做两遍，第三遍写工具。17 个公开非 Fork 项目收到 27 颗星。打开交互星图。"></picture></a>
+<picture><img width="100%" height="200" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hello.svg?v=0b3ceeaa7281" alt="嗨，我是 zxbdzh。为了少点两下，我能写一晚上。我喜欢听歌，也喜欢给自己写软件。找书签、存视频、切歌，哪里麻烦就改哪里。"></picture>
 
-[博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[GitHub](https://github.com/zxbdzh?tab=repositories)
+[博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[全部仓库 ↗](https://github.com/zxbdzh?tab=repositories)
 
-## 我做的工具
+### 常用技术
 
-<p align="center">
-<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/QuickPane.svg?v=sky" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
-<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/oh-mygo-music.svg?v=sky" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
-<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/shunshou.svg?v=sky" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
-<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="412" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/yein.svg?v=sky" alt="页引 · 记得用途，就能找回书签。"></picture></a>
-<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard-mobile.svg?v=sky"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/cards/agent-guard.svg?v=sky" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
-</p>
+<picture><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=f3d83a07f6a6" alt="Go、Rust、TypeScript、Python、Tauri、React、Svelte、Node.js"></picture>
+
+### 我给自己做的工具
+
+<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#QuickPane" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#oh-mygo-music" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
+<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
+<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#yein" alt="页引 · 记得用途，就能找回书签。"></picture></a>
+<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b8c16702dc35#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
 
 <details>
 <summary>更多工具：笔记、开发、教学</summary>
@@ -23,15 +25,9 @@
 - **配环境**　改 Windows 的 PATH 之前，用 [ToolNest](https://github.com/zxbdzh/toolnest) 留个快照，改乱了能对比、恢复。
 - **在教室**　[广播机房屏幕](https://github.com/zxbdzh/lan-classroom-control)，把 [PDF 笔记变成练习题](https://github.com/zxbdzh/xige-quiz-nuxt)。
 
-平时写 TypeScript、Go、Python 和 Java / Spring。网页用 React 和 Vue，桌面端用 Tauri 和 Electron。
-
 </details>
 
-## 开发动态
-
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=5241dc34fd11"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=5241dc34fd11" alt="2025-12-28 至 2026-12-30，9,552 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
-
-## 开源足迹
+### 也给别人的项目写代码
 
 **6** 个外部仓库 · [**35** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-28..2026-12-30)
 
@@ -106,6 +102,10 @@
 </ul>
 </details>
 
+### 写代码的日子
+
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=9a28e687a618"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=9a28e687a618" alt="2025-12-28 至 2026-12-30，9,552 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
+
 <!-- profile:end -->
 
-你有什么重复做了两遍的事？　[全部仓库](https://github.com/zxbdzh?tab=repositories) · [逐日贡献](https://zxbdzh.github.io/zxbdzh/#activity)
+想逛逛其他项目？去看看我的 [交互星图 ↗](https://zxbdzh.github.io/zxbdzh/)
