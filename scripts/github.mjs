@@ -82,13 +82,12 @@ export async function merged(first, last, get = request) {
 export async function collect(get = request) {
   const { first, days } = calendar(await get('https://github.com/users/zxbdzh/contributions'));
   const prs = await merged(first, dateAt(first, days.length - 1), get);
-  const { repos, starred } = await repositories(get);
-  return { first, days, prs, repos, starred };
+  return { first, days, prs, ...await repositories(get) };
 }
 
-// 仅读账号拥有的公开仓库。作品墙是精选，星图覆盖所有收到 Star 的非 Fork 仓库。
+// 星图和精选共用公开仓库数据；主动撤下的作品也不通过星图重新展示。
 export async function repositories(get = request) {
-  const owned = new Map();
+  const owned = new Map(), counts = new Map();
   for (let page = 1; ; page++) {
     const items = await get('/users/zxbdzh/repos?type=owner&per_page=100&sort=full_name&direction=asc&page=' + page);
     assert(Array.isArray(items) && items.length <= 100, '仓库分页异常');
@@ -99,6 +98,11 @@ export async function repositories(get = request) {
       assert(!owned.has(name), '仓库翻页重复');
       assert([stars, forks].every(n => Number.isSafeInteger(n) && n >= 0), '缺少 Star 或 Fork');
       owned.set(name, { name, stars, forks });
+      // 一个公开非 Fork 仓库只计一次主语言；没有识别到语言时不计入分母。
+      if (name !== 'QuickPane' && repo.language) {
+        assert(typeof repo.language === 'string', '主语言格式异常');
+        counts.set(repo.language, (counts.get(repo.language) ?? 0) + 1);
+      }
     }
     if (items.length < 100) break;
   }
@@ -106,8 +110,9 @@ export async function repositories(get = request) {
     assert(owned.has(name), '缺少精选作品：' + name);
     return owned.get(name);
   });
-  const starred = [...owned.values()].filter(r => r.stars > 0)
+  const starred = [...owned.values()].filter(r => r.stars > 0 && r.name !== 'QuickPane')
     .sort((a, b) => b.stars - a.stars || a.name.localeCompare(b.name, 'en'))
     .map(({ name, stars }) => [name, stars]);
-  return { repos, starred };
+  const primaryLanguages = [...counts].sort(([a, n], [b, m]) => m - n || a.localeCompare(b, 'en'));
+  return { repos, starred, primaryLanguages };
 }

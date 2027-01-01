@@ -54,7 +54,7 @@ export function sky(starred, mobile, offset = 0, interactive = false) {
   });
   const lines = paths.map(ids => ids.filter(i => i < coords.length)).filter(ids => ids.length > 1)
     .map(ids => `<polyline points="${ids.map(i=>coords[i]).join(' ')}"/>`).join('');
-  const start = Math.max(0,entries.findIndex(([name]) => name === 'QuickPane'));
+  const start = 0;
   const [ox,oy] = mobile ? [72,475] : [237,271];
   const stars = entries.map(([name,n],i) => {
     const [x,y] = coords[i];

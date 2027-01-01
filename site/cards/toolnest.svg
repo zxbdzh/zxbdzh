@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="894" height="124" viewBox="0 0 894 124" role="img">
+<title>ToolNest · 对比 Windows PATH 快照，按需恢复。</title>
+<style>
+  text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
+  @media(prefers-reduced-motion:no-preference){
+    .change{animation:notice 5s ease-in-out infinite}
+    @keyframes notice{0%,100%{opacity:.58}30%,80%{opacity:1}}
+  }
+  #still:target *{animation:none!important}
+</style>
+<defs>
+  <radialGradient id="bg" cx="72%" cy="100%" r="86%"><stop stop-color="#254966"/><stop offset="1" stop-color="#101f32"/></radialGradient>
+</defs>
+<g id="still">
+  <rect x=".5" y=".5" width="893" height="123" rx="15" fill="url(#bg)" stroke="#395672"/>
+  <g transform="translate(24 27)">
+    <g transform="scale(.825)"><g transform="scale(1.25)">
+      <rect x="2" y="2" width="28" height="28" rx="6" fill="#416b8c"/>
+      <path fill="none" stroke="#f7fbff" stroke-width="1.44" stroke-linejoin="round" stroke-linecap="round" d="M16 6.5 24.2 11.25V20.75L16 25.5 7.8 20.75V11.25Z M16 11 20.4 13.55V18.65L16 21.2 11.6 18.65V13.55Z M11.6 13.55 16 16.1 20.4 13.55 M16 16.1V21.2"/>
+    </g></g>
+    <text x="44" y="25" fill="#f3f7ff" font-weight="650" font-size="23">ToolNest</text>
+    <text y="62" fill="#cbd7ea" font-size="16">对比 Windows PATH 快照，按需恢复。</text>
+  </g>
+  <path d="M854 68l13-13m-13 0h13v13" stroke="#93caff" stroke-width="1.6" fill="none"/>
+  <g transform="translate(410 15)">
+    <rect width="392" height="94" rx="10" fill="#0c1a2b" stroke="#42617d"/>
+    <text x="17" y="25" fill="#abc7e3" font-size="13">PATH 快照对比</text>
+    <text x="376" y="25" text-anchor="end" fill="#abc7e3" font-size="13">1 项变更</text>
+    <text x="17" y="51" fill="#c3d6ef" font-size="15">　 C:\Windows\System32</text>
+    <g class="change">
+      <rect x="10" y="59" width="372" height="26" rx="5" fill="#153c43"/>
+      <text x="17" y="77" fill="#92f3cd" font-size="15">+　C:\Tools\bin</text>
+      <text x="370" y="77" text-anchor="end" fill="#92f3cd" font-size="13">新增</text>
+    </g>
+  </g>
+</g>
+</svg>

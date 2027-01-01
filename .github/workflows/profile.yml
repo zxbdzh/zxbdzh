@@ -31,12 +31,45 @@ jobs:
         with:
           node-version: '24'
       - run: node --test scripts/profile.test.mjs
+      # 主页仍按原计划采集；独立统计每天刷新一次，手动触发或推送时可立即校对。
+      - id: stats
+        run: |
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || ! grep -q "data-day=\"$(date -u +%F)\"" site/hours.svg; then
+            echo 'due=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: 生成公开统计卡
+        if: steps.stats.outputs.due == 'true'
+        id: overview
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          core_version: '2.3.1'
+          fail_on_error: 'true'
+          path: overview.svg
+          options: 'username=zxbdzh&locale=cn&theme_light=light_github&theme_dark=dark_github&card_width=392&border_radius=10&disable_animations=true&exclude_repo=QuickPane&custom_title=GitHub 公开统计&show_icons=true&hide_rank=true&hide=commits,contribs&show=prs_merged&line_height=29&number_format=long'
+      - name: 生成语言分布卡
+        if: steps.stats.outputs.due == 'true' && steps.overview.outcome == 'success'
+        id: languages
+        continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: top-langs
+          core_version: '2.3.1'
+          fail_on_error: 'true'
+          path: languages.svg
+          options: 'username=zxbdzh&locale=cn&theme_light=light_github&theme_dark=dark_github&card_width=392&border_radius=10&disable_animations=true&exclude_repo=QuickPane&custom_title=开源代码语言分布&layout=compact&langs_count=8'
+      - name: 合并有效双卡并更新公开提交时段
+        if: steps.stats.outputs.due == 'true'
+        run: node scripts/stats.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: node scripts/update.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - id: save
         run: |
-          git add -- README.md scripts/merge-icons.json site/data.json site/curve.svg site/curve-mobile.svg site/merges.svg site/stars.svg site/stars-mobile.svg
+          git add -- README.md scripts/merge-icons.json site/data.json site/curve.svg site/curve-mobile.svg site/merges.svg site/stars.svg site/stars-mobile.svg site/overview.svg site/languages.svg site/hours.svg site/calendar.svg site/weekdays.svg site/repo-languages.svg
           if ! git diff --cached --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

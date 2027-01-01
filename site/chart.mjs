@@ -20,9 +20,10 @@ export function summary({ first, days }) {
 export function layout(days, mobile) {
   const base = mobile ? 335 : 228;
   const height = mobile ? 518 : 326;
-  const scale = (mobile ? 186 : 151) / Math.max(1, ...days);
-  const x = i => +(48 + 904 * i / (days.length - 1)).toFixed(2);
-  const y = i => +(base - days[i] * scale).toFixed(2);
+  // 平方根轴让小额贡献也可见；指示器和图形共用变换，提示仍用真实次数。
+  const scale = (mobile ? 186 : 151) / Math.sqrt(Math.max(1, ...days));
+  const x = i => +(48 + 904 * i / Math.max(1, days.length - 1)).toFixed(2);
+  const y = i => +(base - Math.sqrt(days[i]) * scale).toFixed(2);
   return { base, height, x, y };
 }
 
@@ -61,6 +62,7 @@ text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#edf4ff}
 </defs>
 <rect width="1000" height="${height}" rx="17" fill="url(#sky)"/>
 <text x="45" y="${size(61, 95)}" class="num" font-size="${size(40, 65)}" font-weight="600">${total}<tspan font-family="Arial,Microsoft YaHei,sans-serif" font-weight="400" letter-spacing="0" class="muted" font-size="${size(18, 31)}" dx="14">次贡献</tspan></text>
+<text x="952" y="${size(32, 55)}" class="time" text-anchor="end">纵轴 · 平方根刻度</text>
 <line x1="48" x2="952" y1="${base}" y2="${base}" stroke="#455680"/>
 <polyline points="48,${base} ${points} 952,${base}" fill="url(#ink)" opacity=".2"/>
 <polyline class="run" points="${points}" fill="none" stroke="url(#ink)" stroke-width="${size(2.15, 3.6)}" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/>

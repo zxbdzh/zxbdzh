@@ -23,7 +23,11 @@
   </style>
   <defs>
     <path id="arrow" d="M0 0l9-9M1-9h8v8" fill="none" stroke="#738399" stroke-width="1.4"/>
-    <g id="icon-QuickPane"><image width="40" height="40" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAYAAADDPmHLAAAFKUlEQVR42u2dz2scZRyHv+9MtE3c6CaVKBhKNFWwl+QgWIXo5qIHka5QDx4K6V+QFtSTxYo3FUxv3hR68KDQza31YDep4DV6aC9ZSEtFEyWJzeaH1dnXeVMjqQq1+74770ze5wP5cUlmeJ9n3u/7Y3amS0jQ6aIJEIAgAEEAggAEAQgCEAQgCEAQgCAAQQCCAAQBrDM0WilvrbWOatFVUVLWosqi9SgI0ig1p0SvipZVJaq2vzeaXpirr2Zy6E4fYGC4UlUqmdRaKpC+FyekrnV8dqlRrxVSgEcPVSpakncBby+Ckvi9n+br9cIIMDA89mn6YwJ8LkVQU4vzs6dyLYCp85vN5DxXfed6g+5S/JrL8YFyCX+j2brEwK7zA8aeUjTuSoLI1XmZKx/4GSRt4+22dpTYYc2vQiezDJX6h/rWV65d8F4CzGi/pZNLMMk+kYrHbWcH1iXATPVA4akaOGj7yHaRhxG/z+GAVAwDbwKkK3wnweB7UpBMeBkDbE/71pIVEPhPT2/c1+60sO0eYGs9YdSfk9iwiCzqDwLkZyxQ9bEdXLY98YdHjue+cVeunpfkVjPvp1nOXIB0P/8h891KgNH8C9B78Hm5fvGtXEtwm0XWs4BAln339Q/LwZc/lPj+Uq6Xh73vBSBBMYMAgUuAAJ4lOPZcJEeeihAgRAkM/A+Ox/QAIUqQB/gI4EmCvMBHAA8S5Ak+AjiSwHwVEb7w0bDskkf4CBA4fAQIHD4CBA4fAQKHjwCBw98zAmwsfu/1+K1d9woUCX7hBTDgf/j6TG5u1iga/MIL8Ov8V8APWYDfm4u5OA+znVtE+AwCHWXylYiHRIWcpx9TCBByHuwRBCAIQBCAIABBAIIABAEIAhAEIAhAEIAgAEEAggAEAQgCEAQQx7djkwAF2FpuQDBUAcwTPEmgAvy20pBf5s5BL0QBWrfW5cdvPirC83sRoBPwr198k9ofogDAD1gA4AcsQN7hvzQSIYAv+IcHlfR2+zu/wQNKTh+LEcDXlX/69ViefVIJ2WMCUPMDFgD4AQsA/IAFAH7AAgA/YAGAL+E+Lt4W/vtfJLK2WXwIhwcDFcD2yr9yQ8sbH/9ReAneSReTzGPmghPARbe/VyQwj5nzIcGeeGMIEvDKGCTgnUFIwEujkIAPhuyWwOwW+p/itb9lvfP84S+/bXXs/NreSx0YHtMso/w/AT4/1WV138Lb55K7SrDUuKwoAXu0JHWyHCBA4BJEFsXjO9DmRAILFpHF4GEVrPmQwIaFTZ+CAPmRIHsBlJIaOPMhgQ2LtgXY/0CMAJ4lODEeWbNoW4CFufpqat4MKP1IcNX87VRirv5pw8LLNFDreAqM2UuwA//mhjYMPhMfK4E7eeTQWF1reRGUksmK4W74pgdenL9c8boQpCQ+A75seoLd8F21vfVuSXN5YaHUP9SX/noEjHb5+abI7BUtrz4Tyb777gZfnV1szHzibTOIUpBdOfgXfAddv/O9gO5SXGV52H05+Cd808bbbS2et4P/K0OjlfJmM6nRE7jrCW4syx1XvoFvM+3rqAB/l4PhF6bSCcokCMXhjRum5s+edP1/O3LLzPrKtQu9B56YEaUfNx0D+CzAp1d9pOITLgZ8mfUAcsedQ5WqUslEWhaOgvOewE+bRZ6lRr3W2Z4lo5jxwdZ6Uk1FMAOYclrVyqJlBNS3B3Z/bema5fWaWdt3WedzIQARPh1MEIAgAEEAggAEAQgCEAQgCEAQgCAAQQCCACTb/Amy34xWUz8ipgAAAABJRU5ErkJggg=="/></g>
+    <!-- 按 zxbdzh/toolnest 的 internal/brand/icon.go 原始坐标和颜色绘制。 -->
+    <g id="icon-toolnest"><g transform="scale(1.25)">
+      <rect x="2" y="2" width="28" height="28" rx="6" fill="#416b8c"/>
+      <path fill="none" stroke="#f7fbff" stroke-width="1.44" stroke-linejoin="round" stroke-linecap="round" d="M16 6.5 24.2 11.25V20.75L16 25.5 7.8 20.75V11.25Z M16 11 20.4 13.55V18.65L16 21.2 11.6 18.65V13.55Z M11.6 13.55 16 16.1 20.4 13.55 M16 16.1V21.2"/>
+    </g></g>
     <g id="icon-oh-mygo-music"><g transform="scale(.0625)">
       <rect width="640" height="640" rx="142" fill="#FDFDFE"/><path transform="translate(49 94)" fill="#101419" fill-rule="evenodd" d="M 20 258 C 20 154 98 82 188 82 C 224 82 251 92 274 110 C 274 80 265 67 237 60 L 237 52 C 271 48 305 36 346 20 C 336 54 336 77 336 207 C 352 192 371 185 393 185 C 433 185 453 211 453 252 L 451 355 C 451 390 463 396 477 392 L 478 410 C 451 430 415 419 394 388 C 378 368 364 360 345 360 C 295 360 251 417 165 417 C 77 417 20 347 20 258 Z
        M 86 241 C 86 329 126 384 181 384 C 230 384 275 327 275 251 C 275 176 235 116 182 116 C 126 116 86 167 86 241 Z
@@ -35,18 +39,6 @@
     <g id="icon-agent-guard"><g transform="scale(1.68)"> <rect x="0.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="7.5" y="9" width="6" height="6" rx="1" fill="#6e7681"/> <rect x="14.5" y="3" width="2" height="18" rx="1" fill="#e6edf3"/> <rect x="17.5" y="9" width="6" height="6" rx="1" fill="#3fb950"/> </g></g>
   </defs>
   <rect class="rule" width="100%" height="1" y="81"/>
-  <g class="project" id="QuickPane">
-    <rect class="tile" x="1" y="18" width="46" height="46" rx="12"/>
-    <use class="icon" href="#icon-QuickPane"/>
-    <g class="label">
-      <text class="name" y="34">QuickPane</text>
-      <use href="#arrow" x="107" y="32"/>
-      <text class="desc" y="59">一键呼出浏览器，再按一下就收起。</text>
-    </g>
-    <svg x="100%" overflow="visible"><g class="language">
-      <circle r="5" fill="#dea584"/><text class="lang" x="13" y="5">Rust</text>
-    </g></svg>
-  </g>
   <g class="project" id="oh-mygo-music">
     <rect class="tile" x="1" y="18" width="46" height="46" rx="12"/>
     <use class="icon" href="#icon-oh-mygo-music"/>
@@ -93,6 +85,18 @@
     </g>
     <svg x="100%" overflow="visible"><g class="language">
       <circle r="5" fill="#3572a5"/><text class="lang" x="13" y="5">Python</text>
+    </g></svg>
+  </g>
+  <g class="project" id="toolnest">
+    <rect class="tile" x="1" y="18" width="46" height="46" rx="12"/>
+    <use class="icon" href="#icon-toolnest"/>
+    <g class="label">
+      <text class="name" y="34">ToolNest</text>
+      <use href="#arrow" x="89" y="32"/>
+      <text class="desc" y="59">对比 Windows PATH 快照，按需恢复。</text>
+    </g>
+    <svg x="100%" overflow="visible"><g class="language">
+      <circle r="5" fill="#00add8"/><text class="lang" x="13" y="5">Go</text>
     </g></svg>
   </g>
 </svg>

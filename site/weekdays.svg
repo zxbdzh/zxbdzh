@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="230" viewBox="0 0 392 230" role="img">
+<title>每周贡献节奏</title>
+<style>
+  text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#59636e}
+  .title{font-size:18px;font-weight:650;fill:#0969da}.n{font-size:28px;font-weight:650;fill:#1f2328}
+  .frame{fill:#fff;stroke:#d1d9e0}.empty{fill:#ebeff4}.grid{stroke:#d8e0e8}
+  @media(prefers-color-scheme:dark){text{fill:#b7c2cf}.title{fill:#58a6ff}.n{fill:#f0f6fc}
+    .frame{fill:#0d1117;stroke:#30363d}.empty{fill:#273544}.grid{stroke:#384657}}
+</style>
+<rect class="frame" x=".5" y=".5" width="391" height="229" rx="10"/>
+<text class="title" x="22" y="34">每周贡献节奏</text>
+<text x="22" y="60">按星期汇总本期贡献次数</text>
+<path class="grid" d="M19 183H373"/>
+<g text-anchor="middle" transform="translate(43 183)"><rect x="-14" y="-64" width="28" height="64" rx="4" fill="#388bfd"/><text y="-73">1162</text><text y="25">周一</text></g>
+<g text-anchor="middle" transform="translate(94 183)"><rect x="-14" y="-81" width="28" height="81" rx="4" fill="#388bfd"/><text y="-90">1460</text><text y="25">周二</text></g>
+<g text-anchor="middle" transform="translate(145 183)"><rect x="-14" y="-74" width="28" height="74" rx="4" fill="#388bfd"/><text y="-83">1340</text><text y="25">周三</text></g>
+<g text-anchor="middle" transform="translate(196 183)"><rect x="-14" y="-88" width="28" height="88" rx="4" fill="#d99312"/><text y="-97">1589</text><text y="25">周四</text></g>
+<g text-anchor="middle" transform="translate(247 183)"><rect x="-14" y="-79" width="28" height="79" rx="4" fill="#388bfd"/><text y="-88">1424</text><text y="25">周五</text></g>
+<g text-anchor="middle" transform="translate(298 183)"><rect x="-14" y="-60" width="28" height="60" rx="4" fill="#388bfd"/><text y="-69">1090</text><text y="25">周六</text></g>
+<g text-anchor="middle" transform="translate(349 183)"><rect x="-14" y="-82" width="28" height="82" rx="4" fill="#388bfd"/><text y="-91">1488</text><text y="25">周日</text></g>
+</svg>

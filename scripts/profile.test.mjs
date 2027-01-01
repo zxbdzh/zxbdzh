@@ -8,7 +8,8 @@ import { calendar, merged, repositories } from './github.mjs';
 import { sky } from '../site/sky.mjs';
 import { refreshIcons } from './merge-icons.mjs';
 import { render, update } from './update.mjs';
-import { dateAt, summary } from '../site/chart.mjs';
+import { hourCard, cleanCard } from './stats.mjs';
+import { chart, dateAt, layout, summary } from '../site/chart.mjs';
 import { projects } from '../site/works.mjs';
 
 const first = '2023-12-31';
@@ -78,14 +79,20 @@ test('PR 跨页完整；拒绝接口截断、翻页重叠或意外的个人仓�
 
 test('星图与精选用同一份跨页公开数据，不计 Fork 或零星，缺作品、重复或非公开就停止', async () => {
   const repo = (name, n) => ({ name, full_name: 'zxbdzh/' + name, fork: false, private: false, stargazers_count: n, forks_count: 0 });
-  const first = Array.from({length:100}, (_, i) => repo('r' + i, i < 16 ? 1 : 0));
+  const first = Array.from({length:100}, (_, i) => repo('r' + i, i < 17 ? 1 : 0));
   first[0].fork = true;
-  const second = Object.keys(projects).map((name,i) => repo(name, i ? 0 : 7));
+  first[0].language = 'Java';
+  first[1] = { ...repo('QuickPane', 7), language: 'Rust' };
+  first[2].language = first[3].language = 'Go';
+  const second = ['oh-mygo-music', 'shunshou', 'yein', 'agent-guard', 'toolnest'].map((name, i) => repo(name, i ? 0 : 7));
   const get = async path => path.endsWith('&page=1') ? first : second;
-  const { repos, starred } = await repositories(get);
+  const { repos, starred, primaryLanguages } = await repositories(get);
+  assert.deepEqual(primaryLanguages, [['Go', 2]]);
   assert.deepEqual(repos.map(r => r.name), Object.keys(projects));
+  assert.deepEqual(repos.map(r => r.name), second.map(r => r.name));
+  assert(!starred.some(([name]) => name === 'QuickPane'));
   assert.equal(starred.length, 16);
-  assert.deepEqual(starred[0], ['QuickPane', 7]);
+  assert.deepEqual(starred[0], ['oh-mygo-music', 7]);
   assert.equal(starred.reduce((n, r) => n + r[1], 0), 22);
   assert.match(sky(starred, true, 15, true).svg, /role="button"/);
   assert.doesNotMatch(sky([], false).svg, /NaN|undefined/);
@@ -102,7 +109,8 @@ test('个人介绍、常用技术、精选作品和开源经历按选稿顺序�
   const files = render(sample, stub);
   const md = files['README.md'];
   const sections = ['hello.svg?', '为了少点两下，我能写一晚上。', '博客', '常用技术', 'stack.svg?',
-    '我给自己做的工具', '更多工具', '也给别人的项目写代码', '写代码的日子', 'curve.svg?'];
+    '我给自己做的工具', '更多工具', '也给别人的项目写代码', '我的 GitHub 数据', 'overview.svg?', 'languages.svg?',
+    '写代码的日子', 'curve.svg?', '我到底几点在写代码？', 'hours.svg?'];
   let last = -1;
   for (const section of sections) {
     assert(md.indexOf(section) > last, section);
@@ -111,19 +119,111 @@ test('个人介绍、常用技术、精选作品和开源经历按选稿顺序�
   const svg = name => readFileSync(new URL(`../site/${name}.svg`, import.meta.url), 'utf8');
   assert.match(svg('hello'), /为了少点两下，我能写一晚上。/);
   assert.match(files['site/stars.svg'], /为了少点两下，我能写一晚上。/);
+  const social = [...md.matchAll(/<a href="([^"]+)"><picture><img [^>]*src="[^"]*social\.svg\?v=[a-f0-9]+#([a-z]+)" alt="([^"]+)"><\/picture><\/a>/g)];
+  assert.deepEqual(social.map(([, url, id, label]) => [id, label, url]), [
+    ['blog', '博客', 'https://blog.zxbdwy.online'],
+    ['bilibili', 'B 站', 'https://space.bilibili.com/106360063'],
+    ['gitee', 'Gitee', 'https://gitee.com/zxbdzh'],
+    ['repositories', '全部仓库', 'https://github.com/zxbdzh?tab=repositories'],
+  ]);
+  for (const [, , id] of social) assert(svg('social').includes(`class="link" id="${id}"`));
   const stack = svg('stack');
-  for (const tech of ['Go', 'Rust', 'TypeScript', 'Python', 'Tauri', 'React', 'Svelte', 'Node.js']) {
-    assert(stack.includes('>' + tech + '</text>'), tech);
+  const links = [...md.matchAll(/<a href="([^"]+)"><picture><img [^>]*src="[^"]*stack\.svg\?v=[a-f0-9]+#([a-z]+)" alt="([^"]+)"><\/picture><\/a>/g)];
+  assert.deepEqual(links.map(([, url, , label]) => [label, url]), [
+    ['Go', 'https://go.dev/'], ['MyGo', 'https://mygo.run/'], ['TypeScript', 'https://www.typescriptlang.org/'],
+    ['JavaScript', 'https://developer.mozilla.org/zh-CN/docs/Web/JavaScript'], ['Python', 'https://www.python.org/'],
+    ['Node.js', 'https://nodejs.org/'], ['React', 'https://react.dev/'], ['Vue', 'https://vuejs.org/'],
+    ['Svelte', 'https://svelte.dev/'],
+  ]);
+  for (const [, , id, label] of links) {
+    const item = stack.split(`class="tech" id="${id}"`)[1]?.split('</text>')[0];
+    assert(item?.endsWith('>' + label) && item.includes('fill="#424951"') && item.includes('<image '), id);
   }
+  assert.doesNotMatch(md, /QuickPane/i);
+  assert.deepEqual([...md.matchAll(/href="https:\/\/github.com\/zxbdzh\/([\w-]+)" title="★/g)].map(m => m[1]),
+    ['oh-mygo-music', 'shunshou', 'yein', 'agent-guard', 'toolnest']);
+  assert.equal(md.match(/github\.com\/zxbdzh\/toolnest/g)?.length, 1);
   const list = svg('showcase');
   for (const name of Object.keys(projects)) {
     const row = md.split('\n').find(line => line.includes(`href="https://github.com/zxbdzh/${name}"`));
-    assert(row?.includes('showcase.svg?v=') && row.includes(`#${name}" alt="${projects[name]}"`), name);
+    assert(row?.includes(`alt="${projects[name]}"`), name);
+    assert(row.includes('height="82"') && row.includes('showcase.svg?v=') && row.includes(`#${name}"`), name);
     assert(list.includes(`class="project" id="${name}"`), name);
     const card = svg('cards/' + name);
     assert.match(card, /@media\(prefers-reduced-motion:no-preference\)/);
   }
   assert.equal(files['site/stars.svg'].match(/href="#spark"/g).length, 5);
+});
+
+test('贡献刻度拉开小数值，README、交互图和指示器保留真实贡献数', () => {
+  const data = { ...sample, days: [0, 1, 4, 16] };
+  const files = render(data, stub);
+  for (const mobile of [false, true]) {
+    const { base, y } = layout(data.days, mobile);
+    assert.equal(y(0), base);
+    assert.equal(base - y(1), (base - y(3)) / 4);
+    assert.equal(base - y(2), (base - y(3)) / 2);
+    const svg = files[mobile ? 'site/curve-mobile.svg' : 'site/curve.svg'];
+    assert.match(svg, /平方根刻度/);
+    assert.match(svg, /峰值　16 次/);
+    assert.match(chart(data, mobile), /平方根刻度/);
+    assert.doesNotMatch(chart({ ...data, days: [0, 0] }, mobile), /NaN|Infinity/);
+  }
+});
+
+test('统计卡窄屏只合并第六至八种语言，桌面保留全部图例', () => {
+  const entries = [40, 18, 16, 11, 7, 5, 2, 1].map((n, i) =>
+    `<circle fill="#102030"/><text data-testid="lang-name">语言${i} ${n}%</text>`);
+  const svg = cleanCard(`<svg role="img">${entries.join('')}</svg>`, 'languages');
+  const [wide, small] = svg.split('<g class="small">');
+  assert.match(wide, /语言7/);
+  assert.doesNotMatch(small, /语言5/);
+  assert.match(small, /其他<\/text>\s*<text[^>]*>8.00%/);
+  assert.throws(() => cleanCard(`<svg role="img">${entries[0]}</svg>`, 'languages'));
+});
+
+test('统计卡保留双主题并拒绝限流错误图和错误类型', () => {
+  for (const name of ['overview', 'languages']) {
+    const svg = readFileSync(new URL(`../site/${name}.svg`, import.meta.url), 'utf8');
+    assert.match(cleanCard(svg, name), /prefers-color-scheme:\s*dark/);
+    assert.throws(() => cleanCard(svg, name === 'overview' ? 'languages' : 'overview'));
+    assert.throws(() => cleanCard('<svg>Something went wrong</svg>', name));
+  }
+});
+
+test('提交时段按北京时间跨日分桶，拒绝私有、重复和不完整结果', () => {
+  const items = ['2026-12-31T16:30:00Z', '2027-01-01T00:10:00+08:00', '2027-01-01T15:59:00Z'].map((date, i) => ({
+    author: { login: 'zxbdzh' }, commit: { author: { date } }, sha: String(i).repeat(40),
+    repository: { full_name: 'zxbdzh/demo', private: false },
+  }));
+  const sample = { items, incomplete_results: false, total_count: 3 };
+  const svg = hourCard(sample, '2027-01-01');
+  assert.match(svg, /<title>0 时：2 次/);
+  assert.match(svg, /<title>23 时：1 次/);
+  assert.equal(svg.match(/<rect /g).length, 24);
+  assert.throws(() => hourCard({ ...sample, incomplete_results: true }, first));
+  assert.throws(() => hourCard({ ...sample, items: [items[0], items[0], items[2]] }, first));
+  items[1].repository.private = true;
+  assert.throws(() => hourCard(sample, first));
+});
+
+test('更多开发者数据默认折叠：日历按真实天数，星期按日期，主语言按仓库数', () => {
+  const data = { ...sample, first: '2026-12-27', days: [3, 5, 0, 0, 0, 2, 1, 7], primaryLanguages: [['C&C', 4], ['Go', 2]] };
+  const files = render(data, stub);
+  const md = files['README.md'];
+  const section = md.split('<details>\n<summary><strong>更多开发者数据')[1].split('</details>')[0];
+  for (const name of ['calendar', 'weekdays', 'repo-languages']) assert(section.includes(name + '.svg?v='));
+  assert.equal(files['site/calendar.svg'].match(/<use href="#d/g).length, 8);
+  assert.match(section, /18 次贡献，最长连续 3 天，单日最高 7 次/);
+  const week = files['site/weekdays.svg'];
+  assert.match(week, />10<\/text><text y="25">周日/);
+  assert.match(week, />5<\/text><text y="25">周一/);
+  assert.match(files['site/repo-languages.svg'], /C&amp;C/);
+  const zero = render({ ...sample, days: days.map(() => 0) }, stub);
+  for (const name of ['calendar', 'weekdays', 'repo-languages']) {
+    assert.doesNotMatch(zero['site/' + name + '.svg'], /NaN|Infinity|undefined/);
+  }
+  assert.match(zero['site/repo-languages.svg'], /暂无可识别/);
 });
 
 test('按仓库合并数排列，图片、展开记录和近 30 天走势对应同一仓库', () => {
@@ -134,7 +234,7 @@ test('按仓库合并数排列，图片、展开记录和近 30 天走势对应�
   ];
   const files = render({ ...sample, prs }, stub);
   const svg = files['site/merges.svg'];
-  const details = files['README.md'].split('### 也给别人的项目写代码')[1].split('<details>').slice(1);
+  const details = files['README.md'].split('### 也给别人的项目写代码')[1].split('### 我的 GitHub 数据')[0].split('<details>').slice(1);
   assert.equal(details.length, 2);
   assert.match(details[0], /#other\.a" alt="other\/a .*2 个已合并 PR/);
   assert.match(details[1], /#other\.b" alt="other\/b .*&quot;quote&quot; &lt; B &amp; C/);
@@ -222,7 +322,7 @@ test('同数据不写；仅改 Star 不重画曲线；日期、记录和峰值�
   const readme = new URL('README.md', root);
   writeFileSync(readme, stub);
   const data = structuredClone(sample);
-  assert.equal(update(data, root).length, 8);
+  assert.equal(update(data, root).length, 11);
   assert.deepEqual(update(data, root), []);
   const cover = md => md.split('\n').find(line => line.includes('curve.svg?v='));
   const before = cover(readFileSync(readme, 'utf8'));
@@ -233,7 +333,7 @@ test('同数据不写；仅改 Star 不重画曲线；日期、记录和峰值�
   assert.equal(cover(readFileSync(readme, 'utf8')), before);
   data.days.push(1234);
   data.prs.push({ repo: 'example/repo', number: 5, title: 'A < B & C', date: '2025-01-01' });
-  assert.equal(update(data, root).length, 5);
+  assert.equal(update(data, root).length, 7);
   assert.deepEqual(update(data, root), []);
   const md = readFileSync(readme, 'utf8');
   assert.notEqual(cover(md), before);

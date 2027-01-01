@@ -1,6 +1,6 @@
-import { chart, dateAt, layout, summary } from './chart.mjs?v=sky';
+import { chart, dateAt, layout, summary } from './chart.mjs?v=sqrt';
 import { capacity, sky } from './sky.mjs';
-import { escapeText, groups, projects, searchUrl } from './works.mjs';
+import { escapeText, groups, projects, searchUrl } from './works.mjs?v=tools';
 
 const byId = id => document.getElementById(id);
 const range = byId('range');
@@ -58,8 +58,8 @@ function works(repos) {
     // 外部 SVG 在独立文档里播放，通过片段选择静止帧，不依赖页面 CSS 穿透。
     for (const [i, img] of [...byId('deck').querySelectorAll('img')].entries()) {
       const name = repos[i].name;
-      const small = mobile.matches && name === 'agent-guard';
-      img.src = `./cards/${name}${small ? '-mobile' : ''}.svg?v=sky${still ? '#still' : ''}`;
+      const small = mobile.matches && (name === 'agent-guard' || name === 'toolnest');
+      img.src = `./cards/${name}${small ? '-mobile' : ''}.svg?v=tools${still ? '#still' : ''}`;
     }
   }
   byId('deck').innerHTML = repos.map(({name, stars, forks}) =>

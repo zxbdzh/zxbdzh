@@ -2,19 +2,32 @@
 
 <picture><img width="100%" height="200" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hello.svg?v=853ae7b29ba7" alt="嗨，我是 zxbdzh。为了少点两下，我能写一晚上。我喜欢听歌，也喜欢给自己写软件。找书签、存视频、切歌，哪里麻烦就改哪里。"></picture>
 
-[博客](https://blog.zxbdwy.online)　·　[B 站](https://space.bilibili.com/106360063)　·　[Gitee](https://gitee.com/zxbdzh)　·　[全部仓库 ↗](https://github.com/zxbdzh?tab=repositories)
+<a href="https://blog.zxbdwy.online"><picture><img width="58" height="22" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/social.svg?v=a8a621548958#blog" alt="博客"></picture></a>
+<a href="https://space.bilibili.com/106360063"><picture><img width="58" height="22" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/social.svg?v=a8a621548958#bilibili" alt="B 站"></picture></a>
+<a href="https://gitee.com/zxbdzh"><picture><img width="66" height="22" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/social.svg?v=a8a621548958#gitee" alt="Gitee"></picture></a>
+<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="84" height="22" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/social.svg?v=a8a621548958#repositories" alt="全部仓库"></picture></a>
 
 ### 常用技术
 
-<picture><img width="100%" height="96" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=f3d83a07f6a6" alt="Go、Rust、TypeScript、Python、Tauri、React、Svelte、Node.js"></picture>
+<p align="center">
+<a href="https://go.dev/"><picture><img width="54" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#go" alt="Go"></picture></a>
+<a href="https://mygo.run/"><picture><img width="72" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#mygo" alt="MyGo"></picture></a>
+<a href="https://www.typescriptlang.org/"><picture><img width="102" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#typescript" alt="TypeScript"></picture></a>
+<a href="https://developer.mozilla.org/zh-CN/docs/Web/JavaScript"><picture><img width="100" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#javascript" alt="JavaScript"></picture></a>
+<a href="https://www.python.org/"><picture><img width="80" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#python" alt="Python"></picture></a>
+<a href="https://nodejs.org/"><picture><img width="83" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#nodejs" alt="Node.js"></picture></a>
+<a href="https://react.dev/"><picture><img width="72" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#react" alt="React"></picture></a>
+<a href="https://vuejs.org/"><picture><img width="61" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#vue" alt="Vue"></picture></a>
+<a href="https://svelte.dev/"><picture><img width="76" height="22" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/stack.svg?v=8417b241c4df#svelte" alt="Svelte"></picture></a>
+</p>
 
 ### 我给自己做的工具
 
-<a href="https://github.com/zxbdzh/QuickPane" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#QuickPane" alt="QuickPane · 按一下叫出浏览器，再按一下收起。"></picture></a>
-<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#oh-mygo-music" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
-<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
-<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#yein" alt="页引 · 记得用途，就能找回书签。"></picture></a>
-<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=b02b189e09be#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
+<a href="https://github.com/zxbdzh/oh-mygo-music" title="★ 2 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=f9110cc9b3a6#oh-mygo-music" alt="Oh MyGo Music · 多个音源，一个播放器。"></picture></a>
+<a href="https://github.com/zxbdzh/shunshou" title="★ 1 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=f9110cc9b3a6#shunshou" alt="顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。"></picture></a>
+<a href="https://github.com/zxbdzh/yein" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=f9110cc9b3a6#yein" alt="页引 · 记得用途，就能找回书签。"></picture></a>
+<a href="https://github.com/zxbdzh/agent-guard" title="★ 0 · Fork 1"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=f9110cc9b3a6#agent-guard" alt="agent-guard · 电脑忙时，让 AI 任务排队。"></picture></a>
+<a href="https://github.com/zxbdzh/toolnest" title="★ 0 · Fork 0"><picture><img width="100%" height="82" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/showcase.svg?v=f9110cc9b3a6#toolnest" alt="ToolNest · 对比 Windows PATH 快照，按需恢复。"></picture></a>
 
 <details>
 <summary>更多工具：笔记、开发、教学</summary>
@@ -22,7 +35,6 @@
 - **写笔记**　用 [思源发布](https://github.com/zxbdzh/siyuan-publish) 分享文章，或用 [S3 Export & Assets](https://github.com/zxbdzh/siyuan-plugin-export-s3-markdown) 把图片和附件一起导出。
 - **写代码**　[统一搜索](https://github.com/zxbdzh/unified-search-mcp) 让助手能查网页、仓库和论文。想给别人看本机页面时，用 [PassNAT CLI](https://github.com/zxbdzh/passnat-cli) 分享预览。
 - **用 Pi**　直接在终端[看图](https://github.com/zxbdzh/pi-show-image)、[查余额](https://github.com/zxbdzh/pi-newapi-balance)，任务结束时[接收桌面通知](https://github.com/zxbdzh/pi-notify)。
-- **配环境**　改 Windows 的 PATH 之前，用 [ToolNest](https://github.com/zxbdzh/toolnest) 留个快照，改乱了能对比、恢复。
 - **在教室**　[广播机房屏幕](https://github.com/zxbdzh/lan-classroom-control)，把 [PDF 笔记变成练习题](https://github.com/zxbdzh/xige-quiz-nuxt)。
 
 </details>
@@ -102,9 +114,34 @@
 </ul>
 </details>
 
+### 我的 GitHub 数据
+
+<p align="center">
+<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/overview.svg?v=3d16c854be15" alt="GitHub 公开统计：获星、发起及合并的 PR、Issues"></picture></a>
+<a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/languages.svg?v=20a905d28278" alt="公开非 Fork 仓库的前八种语言，按代码字节数统计" title="按前八种语言的代码字节占比，不代表熟练度"></picture></a>
+</p>
+
 ### 写代码的日子
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=7b9ca072fb10"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=7b9ca072fb10" alt="2025-12-28 至 2026-12-30，9,553 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=526fabef04a2"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=526fabef04a2" alt="2025-12-28 至 2026-12-30，9,553 次贡献，活跃 303 天，最长连续 116 天。点击按日期查看。"></picture></a>
+
+### 我到底几点在写代码？
+
+<a href="https://github.com/search?q=author%3Azxbdzh+is%3Apublic&amp;type=commits&amp;s=author-date&amp;o=desc"><picture><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hours.svg?v=34031c97822c" alt="最近公开提交的北京时间分布，按提交作者时间统计，不代表工时"></picture></a>
+
+<details>
+<summary><strong>更多开发者数据</strong> · 日历与习惯</summary>
+
+<p align="center">
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=0b19a79ca3f6" alt="立体贡献日历：9,553 次贡献，最长连续 116 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
+</p>
+<p align="center">
+<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=ca3fc240d2f8" alt="本期星期一到星期日的贡献次数"></picture>
+<a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/repo-languages.svg?v=1c9ce5916f24" alt="按仓库数量排名的前五种主语言，不含 Fork 和未识别语言的仓库"></picture></a>
+</p>
+
+<sub>柱高按对数分档 · 改编自 <a href="https://github.com/lowlighter/metrics/tree/master/source/plugins/isocalendar">Metrics</a></sub>
+</details>
 
 <!-- profile:end -->
 

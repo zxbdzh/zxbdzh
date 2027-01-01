@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <style>
+    .link{display:none}.link:target{display:inline}
+    text{font:600 12px 'Segoe UI','Microsoft YaHei',sans-serif;fill:white;text-anchor:middle}
+  </style>
+  <defs>
+    <clipPath id="corners"><rect width="100%" height="22" rx="3"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="100%">
+      <stop stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-opacity=".10"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="24" height="22" fill="#424951"/>
+    <g class="link" id="blog">
+      <rect x="24" width="100%" height="22" fill="#0969da"/>
+      <path d="M12 5H6a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h11a1 1 0 0 0 1-1v-5M9 13l.6-2.7 6.6-6.6 2.1 2.1-6.6 6.6Z" fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="50%" dx="12" y="15.5">博客</text>
+    </g>
+    <g class="link" id="bilibili">
+      <rect x="24" width="100%" height="22" fill="#c83268"/>
+      <g fill="none" stroke="white" stroke-width="1.7" stroke-linecap="round">
+        <rect x="5" y="7" width="14" height="10" rx="2.5"/>
+        <path d="m8 4 3 3m5-3-3 3m-4 4v2m6-2v2"/>
+      </g>
+      <text x="50%" dx="12" y="15.5">B 站</text>
+    </g>
+    <g class="link" id="gitee">
+      <rect x="24" width="100%" height="22" fill="#c71d23"/>
+      <circle cx="12" cy="11" r="7.6" fill="white"/>
+      <path d="M16 7H10a2 2 0 0 0-2 2v5a1 1 0 0 0 1 1h5a2 2 0 0 0 2-2v-3h-5v2h3v1h-4V9h6Z" fill="#424951"/>
+      <text x="50%" dx="12" y="15">Gitee</text>
+    </g>
+    <g class="link" id="repositories">
+      <rect x="24" width="100%" height="22" fill="#24292f"/>
+      <path d="M7 16V6a2 2 0 0 1 2-2h8v13h-3M7 16a2 2 0 0 1 2-2h8M10 7v4" fill="none" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M9 15.5h4V19l-2-1.3L9 19Z" fill="white"/>
+      <text x="50%" dx="12" y="15.5">全部仓库</text>
+    </g>
+    <rect width="100%" height="22" fill="url(#shine)"/>
+  </g>
+</svg>

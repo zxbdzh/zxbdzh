@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 894 124" width="894" height="124" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 440 260" width="440" height="260" role="img">
 <title>agent-guard · 电脑忙时，让 AI 任务排队。</title>
 <style>
 text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
@@ -22,13 +22,13 @@ text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
 </defs>
 <g clip-path="url(#bounds)" id="still">
 <rect width="100%" height="100%" fill="url(#bg)"/>
-<g transform="translate(24 27)">
+<g transform="translate(24 20)">
   <use href="#logo" transform="scale(.825)"/>
   <text x="44" y="25" fill="#f3f7ff" font-weight="650" font-size="23">agent-guard</text>
   <text y="62" fill="#cbd7ea" font-size="16">电脑忙时，让 AI 任务排队。</text>
 </g>
-<path d="M854 68l13-13m-13 0h13v13" stroke="#65e6aa" stroke-width="1.6" fill="none"/>
-<g transform="translate(418 0)">
+<path d="M400 43l13-13m-13 0h13v13" stroke="#65e6aa" stroke-width="1.6" fill="none"/>
+<g transform="translate(0 110)">
 <path d="M172 62h80m-7-6 7 6-7 6" fill="none" stroke="#81cdb8" stroke-width="1.4" stroke-dasharray="4 4"/>
 <g fill="#10242c" stroke="#396159">
 <rect x="16" y="26" width="158" height="72" rx="10"/>
@@ -53,5 +53,5 @@ text{font-family:'Segoe UI','Microsoft YaHei',sans-serif}
 </g>
 </g>
 </g>
-<rect x=".5" y=".5" width="893" height="123" rx="15" stroke="#fff" stroke-opacity=".14" fill="none"/>
+<rect x=".5" y=".5" width="439" height="259" rx="15" stroke="#fff" stroke-opacity=".14" fill="none"/>
 </svg>

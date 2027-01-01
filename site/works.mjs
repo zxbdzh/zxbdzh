@@ -1,9 +1,9 @@
 export const projects = {
-  'QuickPane': 'QuickPane · 按一下叫出浏览器，再按一下收起。',
   'oh-mygo-music': 'Oh MyGo Music · 多个音源，一个播放器。',
   'shunshou': '顺手收了 · 收藏 B 站视频时，AI 帮我挑收藏夹。',
   'yein': '页引 · 记得用途，就能找回书签。',
   'agent-guard': 'agent-guard · 电脑忙时，让 AI 任务排队。',
+  'toolnest': 'ToolNest · 对比 Windows PATH 快照，按需恢复。',
 };
 
 // 已手写的成果描述优先保留，新合并的 PR 自动使用原始标题。
