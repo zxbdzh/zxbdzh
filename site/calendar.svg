@@ -498,7 +498,7 @@
 <use href="#d15" x="744" y="250"/>
 <use href="#d17" x="734" y="257"/>
 <use href="#d13" x="724" y="264"/>
-<use href="#d11" x="714" y="271"/>
+<use href="#d13" x="714" y="271"/>
 <text class="quarter" x="28" y="205">1月</text>
 <text class="minor" x="93" y="215">2月</text>
 <text class="minor" x="145" y="223">3月</text>
@@ -512,7 +512,7 @@
 <text class="minor" x="600" y="293">11月</text>
 <text class="minor" x="652" y="301">12月</text>
 <path class="grid" d="M24 325H764"/>
-<g text-anchor="middle" transform="translate(135 371)"><text class="n">9,635</text><text y="33">累计贡献（次）</text></g>
+<g text-anchor="middle" transform="translate(135 371)"><text class="n">9,652</text><text y="33">累计贡献（次）</text></g>
 <g text-anchor="middle" transform="translate(394 371)"><text class="n">118</text><text y="33">最长连续（天）</text></g>
 <g text-anchor="middle" transform="translate(653 371)"><text class="n">343</text><text y="33">单日最高（次）</text></g>
 </svg>
