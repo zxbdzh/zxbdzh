@@ -35,7 +35,7 @@
 <g transform="translate(21 0)" fill="#eff4ff">
 <text y="63" font-size="47" font-weight="750" letter-spacing="-3">zxbdzh<tspan fill="#73e7ff" dx="5">_</tspan></text>
 <text y="93" fill="#d1d9ee" font-size="15">为了少点两下，我能写一晚上。</text>
-<text y="165" font-size="16"><tspan fill="#ffdf93">★</tspan>　<tspan font-size="24" font-weight="650">26</tspan> 颗星　·　<tspan font-size="24" font-weight="650">16</tspan> 个项目</text>
+<text y="165" font-size="16"><tspan fill="#ffdf93">★</tspan>　<tspan font-size="24" font-weight="650">28</tspan> 颗星　·　<tspan font-size="24" font-weight="650">17</tspan> 个项目</text>
 <text y="189" font-size="14" fill="#c3d6f0">点击星图，去看看每颗星属于谁。</text>
 </g>
 <g class="threads" stroke="#b6d5ff" stroke-width="1.1" stroke-opacity=".45" fill="none"><polyline points="49,231 97,287 159,245 242,227 255,291 307,305 334,247"/><polyline points="97,287 39,336 101,382 142,324 97,287"/><polyline points="142,324 197,347 255,291"/><polyline points="101,382 169,410 197,347 235,401 297,410 328,368 307,305"/></g>
@@ -59,7 +59,7 @@
       <g class="shine" style="animation-delay:615ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g></g>
 <g class="dot" transform="translate(101 382)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
-      <g class="shine" style="animation-delay:698ms"><use href="#spark" transform="translate(0 0) scale(1)"/></g></g>
+      <g class="shine" style="animation-delay:698ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g></g>
 <g class="dot" transform="translate(142 324)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
       <g class="shine" style="animation-delay:781ms"><use href="#spark" transform="translate(0 0) scale(1)"/></g></g>

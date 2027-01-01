@@ -37,7 +37,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M4.5 0v-6M9 0v-6M18 0v-20M22.5 0v-18M45 0v-6M76.5 0v-6M90 0v-14M99 0v-8" stroke="url(#activity)"/>
+    <path d="M0 0v-6M9 0v-20M13.5 0v-18M36 0v-6M67.5 0v-6M81 0v-14M90 0v-8" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">28<tspan class="unit" dx="4">PR</tspan></text>
@@ -58,10 +58,31 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M13.5 0v-6M18 0v-6M54 0v-6" stroke="url(#activity)"/>
+    <path d="M4.5 0v-6M9 0v-6M45 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">3<tspan class="unit" dx="4">PR</tspan></text>
+</svg>
+</g>
+<g class="row" id="nicobailon.pi-subagents">
+<g id="icon-nicobailon.pi-subagents" class="logo"><image width="36" height="36" href="data:image/jpeg;base64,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"><desc>https://avatars.githubusercontent.com/nicobailon?s=96</desc></image></g>
+<g class="wide">
+  <text class="name" x="55" y="23">pi-subagents</text>
+  <text class="owner" x="55" y="41">nicobailon</text>
+  <text class="desc" x="190" y="32">fix: run Herdr Core …</text>
+</g>
+<g class="compact">
+  <text class="name" x="50" y="22">pi-subage…<tspan class="owner" dx="7">nicobailon</tspan></text>
+  <text class="desc" x="50" y="41">fix: run He…</text>
+  <text class="count" x="100%" dx="-3" y="22">1<tspan class="unit" dx="4">PR</tspan></text>
+</g>
+<svg class="wide" x="100%" overflow="visible">
+  <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
+    <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
+    <path d="M126 0v-6" stroke="url(#activity)"/>
+  </g>
+  <use href="#badge"/>
+  <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
 </svg>
 </g>
 <g class="row" id="setube.github-chinese">
@@ -79,7 +100,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M121.5 0v-6" stroke="url(#activity)"/>
+    <path d="M112.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -121,7 +142,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M18 0v-6" stroke="url(#activity)"/>
+    <path d="M9 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -142,7 +163,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M22.5 0v-6" stroke="url(#activity)"/>
+    <path d="M13.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
