@@ -124,26 +124,26 @@
 ### 我的 GitHub 数据
 
 <p align="center">
-<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/overview.svg?v=3d16c854be15" alt="GitHub 公开统计：获星、发起及合并的 PR、Issues"></picture></a>
+<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/overview.svg?v=cdf6fb87bf64" alt="GitHub 公开统计：获星、发起及合并的 PR、Issues"></picture></a>
 <a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/languages.svg?v=20a905d28278" alt="公开非 Fork 仓库的前八种语言，按代码字节数统计" title="按前八种语言的代码字节占比，不代表熟练度"></picture></a>
 </p>
 
 ### 写代码的日子
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=730473a64fdf"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=730473a64fdf" alt="2025-12-28 至 2027-01-01，9,627 次贡献，活跃 305 天，最长连续 118 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=4f56b4f0b459"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=4f56b4f0b459" alt="2025-12-28 至 2027-01-01，9,635 次贡献，活跃 305 天，最长连续 118 天。点击按日期查看。"></picture></a>
 
 ### 我到底几点在写代码？
 
-<a href="https://github.com/search?q=author%3Azxbdzh+is%3Apublic&amp;type=commits&amp;s=author-date&amp;o=desc"><picture><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hours.svg?v=34031c97822c" alt="最近公开提交的北京时间分布，按提交作者时间统计，不代表工时"></picture></a>
+<a href="https://github.com/search?q=author%3Azxbdzh+is%3Apublic&amp;type=commits&amp;s=author-date&amp;o=desc"><picture><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hours.svg?v=2f08508544eb" alt="最近公开提交的北京时间分布，按提交作者时间统计，不代表工时"></picture></a>
 
 <details>
 <summary><strong>更多开发者数据</strong> · 日历与习惯</summary>
 
 <p align="center">
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=e4a14f5066ee" alt="立体贡献日历：9,627 次贡献，最长连续 118 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=bbfa3f320a53" alt="立体贡献日历：9,635 次贡献，最长连续 118 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
 </p>
 <p align="center">
-<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=2b0188402c52" alt="本期星期一到星期日的贡献次数"></picture>
+<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=f527081ba5cf" alt="本期星期一到星期日的贡献次数"></picture>
 <a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/repo-languages.svg?v=1c9ce5916f24" alt="按仓库数量排名的前五种主语言，不含 Fork 和未识别语言的仓库"></picture></a>
 </p>
 

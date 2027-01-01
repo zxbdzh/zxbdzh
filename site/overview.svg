@@ -6,7 +6,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub &#20844;&#24320;&#32479;&#35745;</title>
-        <desc id="descId">&#33719;&#26631;&#26143;&#25968;: 31, &#21457;&#36215;&#30340; PR &#24635;&#25968;: 195, &#21512;&#24182;&#30340; PR &#24635;&#25968;: 153, &#25552;&#20986;&#30340; issue &#24635;&#25968;: 154</desc>
+        <desc id="descId">&#33719;&#26631;&#26143;&#25968;: 31, &#21457;&#36215;&#30340; PR &#24635;&#25968;: 200, &#21512;&#24182;&#30340; PR &#24635;&#25968;: 154, &#25552;&#20986;&#30340; issue &#24635;&#25968;: 154</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -70,7 +70,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 251.32741228718345;
+        stroke-dashoffset: 83.06998043313497;
       }
     }
 
@@ -132,7 +132,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 251.32741228718345;
+        stroke-dashoffset: 83.06998043313497;
       }
     }
 
@@ -235,7 +235,7 @@
         x="100%" dx="-32" text-anchor="end"
         y="12.5"
         data-testid="prs"
-      >195</text>
+      >200</text>
     </g>
   </g><g transform="translate(0, 58)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(16, 0)">
@@ -250,7 +250,7 @@
         x="100%" dx="-32" text-anchor="end"
         y="12.5"
         data-testid="prs_merged"
-      >153</text>
+      >154</text>
     </g>
   </g><g transform="translate(0, 87)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(16, 0)">
