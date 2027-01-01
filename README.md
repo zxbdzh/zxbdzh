@@ -111,7 +111,7 @@
 
 ### 写代码的日子
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=f0100be48673"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=f0100be48673" alt="2025-12-28 至 2027-01-01，9,614 次贡献，活跃 305 天，最长连续 118 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 920px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=b6b31a06ba93"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=b6b31a06ba93" alt="2025-12-28 至 2027-01-01，9,627 次贡献，活跃 305 天，最长连续 118 天。点击按日期查看。"></picture></a>
 
 <!-- profile:end -->
 

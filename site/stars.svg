@@ -35,7 +35,7 @@
 <g transform="translate(34 0)" fill="#eff4ff">
 <text y="81" font-size="63" font-weight="750" letter-spacing="-3">zxbdzh<tspan fill="#73e7ff" dx="5">_</tspan></text>
 <text y="119" fill="#d1d9ee" font-size="18">为了少点两下，我能写一晚上。</text>
-<text y="219" font-size="16"><tspan fill="#ffdf93">★</tspan>　<tspan font-size="24" font-weight="650">28</tspan> 颗星　·　<tspan font-size="24" font-weight="650">18</tspan> 个项目</text>
+<text y="219" font-size="16"><tspan fill="#ffdf93">★</tspan>　<tspan font-size="24" font-weight="650">29</tspan> 颗星　·　<tspan font-size="24" font-weight="650">18</tspan> 个项目</text>
 <text y="248" font-size="14" fill="#c3d6f0">点击星图，去看看每颗星属于谁。</text>
 </g>
 <g class="threads" stroke="#b6d5ff" stroke-width="1.1" stroke-opacity=".45" fill="none"><polyline points="432,50 501,109 590,65 709,45 729,114 803,129 842,67"/><polyline points="501,109 417,161 506,211 565,149 501,109"/><polyline points="565,149 644,174 729,114"/><polyline points="506,211 605,240 644,174 699,230 788,240 833,196 803,129"/></g>
@@ -53,13 +53,13 @@
       <g class="shine" style="animation-delay:449ms"><use href="#spark" transform="translate(-7 4) scale(1.03)"/><use href="#spark" transform="translate(1 -8) scale(0.75)"/><use href="#spark" transform="translate(8 2) scale(0.87)"/></g><text x="0" y="-22" fill="#dee7ff" font-size="12" text-anchor="middle">webstack-vue</text></g>
 <g class="dot" transform="translate(833 196)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
-      <g class="shine" style="animation-delay:532ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g><text x="-22" y="-22" fill="#dee7ff" font-size="12" text-anchor="middle">oh-mygo-music</text></g>
+      <g class="shine" style="animation-delay:532ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g></g>
 <g class="dot" transform="translate(417 161)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
       <g class="shine" style="animation-delay:615ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g></g>
 <g class="dot" transform="translate(506 211)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
-      <g class="shine" style="animation-delay:698ms"><use href="#spark" transform="translate(0 0) scale(1)"/></g></g>
+      <g class="shine" style="animation-delay:698ms"><use href="#spark" transform="translate(-5 3) scale(1.2)"/><use href="#spark" transform="translate(6 -6) scale(0.79)"/></g></g>
 <g class="dot" transform="translate(565 149)" >
       <circle r="22" fill="transparent"/><circle class="ring" r="18" fill="none" stroke="#ffe3a2" opacity="0"/>
       <g class="shine" style="animation-delay:781ms"><use href="#spark" transform="translate(0 0) scale(1)"/></g></g>
