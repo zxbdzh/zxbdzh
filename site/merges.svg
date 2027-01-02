@@ -27,20 +27,20 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <g class="wide">
   <text class="name" x="55" y="23">myMusic</text>
   <text class="owner" x="55" y="41">mytv-android</text>
-  <text class="desc" x="190" y="32">桌面歌词跟着封面换色，蓝牙播放时也能看歌词</text>
+  <text class="desc" x="190" y="32">fix(电视): 矮屏下侧栏可以上下滚动…</text>
 </g>
 <g class="compact">
   <text class="name" x="50" y="22">myMusic<tspan class="owner" dx="7">mytv-android</tspan></text>
-  <text class="desc" x="50" y="41">桌面歌词随歌曲封面换色</text>
-  <text class="count" x="100%" dx="-3" y="22">28<tspan class="unit" dx="4">PR</tspan></text>
+  <text class="desc" x="50" y="41">fix(电视): 矮屏…</text>
+  <text class="count" x="100%" dx="-3" y="22">32<tspan class="unit" dx="4">PR</tspan></text>
 </g>
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M0 0v-6M9 0v-20M13.5 0v-18M36 0v-6M67.5 0v-6M81 0v-14M90 0v-8" stroke="url(#activity)"/>
+    <path d="M4.5 0v-20M9 0v-18M31.5 0v-6M63 0v-6M76.5 0v-14M85.5 0v-8M130.5 0v-12" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
-  <text class="count" x="-12" y="32">28<tspan class="unit" dx="4">PR</tspan></text>
+  <text class="count" x="-12" y="32">32<tspan class="unit" dx="4">PR</tspan></text>
 </svg>
 </g>
 <g class="row" id="kunkundi.crossdesk">
@@ -58,7 +58,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M4.5 0v-6M9 0v-6M45 0v-6" stroke="url(#activity)"/>
+    <path d="M0 0v-6M4.5 0v-6M40.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">3<tspan class="unit" dx="4">PR</tspan></text>
@@ -79,7 +79,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M126 0v-6" stroke="url(#activity)"/>
+    <path d="M121.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -100,7 +100,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M112.5 0v-6" stroke="url(#activity)"/>
+    <path d="M108 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -142,7 +142,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M9 0v-6" stroke="url(#activity)"/>
+    <path d="M4.5 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>
@@ -163,7 +163,7 @@ text{font:14px "Segoe UI",Arial,"Microsoft YaHei",sans-serif;fill:#19243a}
 <svg class="wide" x="100%" overflow="visible">
   <g class="trend" transform="translate(-249 34)" stroke-width="3.2" stroke-linecap="round">
     <path class="guide" d="M0 0H131" stroke-dasharray="0 4.5"/>
-    <path d="M13.5 0v-6" stroke="url(#activity)"/>
+    <path d="M9 0v-6" stroke="url(#activity)"/>
   </g>
   <use href="#badge"/>
   <text class="count" x="-12" y="32">1<tspan class="unit" dx="4">PR</tspan></text>

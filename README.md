@@ -41,11 +41,15 @@
 
 ### 也给别人的项目写代码
 
-**7** 个外部仓库 · [**36** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-28..2027-01-01)
+**7** 个外部仓库 · [**40** 个已合并的 PR](https://github.com/search?type=pullrequests&q=is%3Apr%20is%3Amerged%20author%3Azxbdzh%20-user%3Azxbdzh%20is%3Apublic%20merged%3A2025-12-28..2027-01-02)
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#mytv-android.myMusic" alt="mytv-android/myMusic · 桌面歌词跟着封面换色，蓝牙播放时也能看歌词 · 28 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#mytv-android.myMusic" alt="mytv-android/myMusic · fix(电视): 矮屏下侧栏可以上下滚动，设置固定在底部 · 32 个已合并 PR" title="mytv-android/myMusic 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
+  <li><code>01-02</code>　<a href="https://github.com/mytv-android/myMusic/pull/203">#203　fix(电视): 矮屏下侧栏可以上下滚动，设置固定在底部</a></li>
+  <li><code>01-02</code>　<a href="https://github.com/mytv-android/myMusic/pull/202">#202　fix(桌面歌词): 倍速播放时进度和换行跟着倍速走</a></li>
+  <li><code>01-02</code>　<a href="https://github.com/mytv-android/myMusic/pull/201">#201　fix(分享): 图片没存进相册时不再提示保存成功</a></li>
+  <li><code>01-02</code>　<a href="https://github.com/mytv-android/myMusic/pull/200">#200　fix(控件): 等宽按钮组按最宽一项判断是否换行</a></li>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/159">#159　修好损坏的图片样本，避免图片输入测试误报</a></li>
   <li><code>12-23</code>　<a href="https://github.com/mytv-android/myMusic/pull/164">#164　收藏歌曲时，AI 帮你挑选已有的云歌单</a></li>
   <li><code>12-21</code>　<a href="https://github.com/mytv-android/myMusic/pull/153">#153　歌曲封面从列表滑入详情页</a></li>
@@ -78,7 +82,7 @@
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#kunkundi.crossdesk" alt="kunkundi/crossdesk · 安卓手机一次发多个文件，接收时逐个保存 · 3 个已合并 PR" title="kunkundi/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-13</code>　<a href="https://github.com/kunkundi/crossdesk/pull/705">#705　安卓端批量发送文件，逐个保存</a></li>
   <li><code>12-05</code>　<a href="https://github.com/kunkundi/crossdesk/pull/706">#706　在安卓和鸿蒙上用双指轻点模拟右键</a></li>
@@ -87,35 +91,35 @@
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#nicobailon.pi-subagents" alt="nicobailon/pi-subagents · fix: run Herdr Core child subagents on Windows · 1 个已合并 PR · 图为仓库所属账号头像" title="nicobailon/pi-subagents 的合并记录 · 图为仓库所属账号头像 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#nicobailon.pi-subagents" alt="nicobailon/pi-subagents · fix: run Herdr Core child subagents on Windows · 1 个已合并 PR · 图为仓库所属账号头像" title="nicobailon/pi-subagents 的合并记录 · 图为仓库所属账号头像 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-31</code>　<a href="https://github.com/nicobailon/pi-subagents/pull/3574">#3574　fix: run Herdr Core child subagents on Windows</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#setube.github-chinese" alt="setube/github-chinese · feat(groups): 支持分组独立排序与自定义顺序 · 1 个已合并 PR · 图为仓库所属账号头像" title="setube/github-chinese 的合并记录 · 图为仓库所属账号头像 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#setube.github-chinese" alt="setube/github-chinese · feat(groups): 支持分组独立排序与自定义顺序 · 1 个已合并 PR · 图为仓库所属账号头像" title="setube/github-chinese 的合并记录 · 图为仓库所属账号头像 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-28</code>　<a href="https://github.com/setube/github-chinese/pull/106">#106　feat(groups): 支持分组独立排序与自定义顺序</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#spacering-net.codeg" alt="spacering-net/codeg · 点聊天里的文件引用，交给系统默认应用打开 · 1 个已合并 PR" title="spacering-net/codeg 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>11-28</code>　<a href="https://github.com/spacering-net/codeg/pull/1345">#1345　在聊天里点文件引用，用系统默认应用打开</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#beautifulrem.tdl-next" alt="beautifulrem/tdl-next · 给编程助手写了 Telegram 文件操作指南 · 1 个已合并 PR" title="beautifulrem/tdl-next 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-05</code>　<a href="https://github.com/beautifulrem/tdl-next/pull/2">#2　给编程助手写了一份 tdl-next 操作指南</a></li>
 </ul>
 </details>
 
 <details>
-<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=028ff92f7cda#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
+<summary><picture><img width="92%" height="56" align="absmiddle" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/merges.svg?v=98bc2a3261cb#CinderDesk.crossdesk" alt="CinderDesk/crossdesk · 测试 Windows 剪贴板的两种 PNG 格式 · 1 个已合并 PR" title="CinderDesk/crossdesk 的合并记录 · 柱形图为近 30 天每日合并数"></picture></summary>
 <ul>
   <li><code>12-06</code>　<a href="https://github.com/CinderDesk/crossdesk/pull/1">#1　验证 Windows 剪贴板两种 PNG 格式的回读结果</a></li>
 </ul>
@@ -124,26 +128,26 @@
 ### 我的 GitHub 数据
 
 <p align="center">
-<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/overview.svg?v=cdf6fb87bf64" alt="GitHub 公开统计：获星、发起及合并的 PR、Issues"></picture></a>
-<a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/languages.svg?v=20a905d28278" alt="公开非 Fork 仓库的前八种语言，按代码字节数统计" title="按前八种语言的代码字节占比，不代表熟练度"></picture></a>
+<a href="https://github.com/zxbdzh?tab=repositories"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/overview.svg?v=1c195cfa1a93" alt="GitHub 公开统计：获星、发起及合并的 PR、Issues"></picture></a>
+<a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="336" height="196" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/languages.svg?v=fff26c467dcd" alt="公开非 Fork 仓库的前八种语言，按代码字节数统计" title="按前八种语言的代码字节占比，不代表熟练度"></picture></a>
 </p>
 
 ### 写代码的日子
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=6d98ef297abf"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=6d98ef297abf" alt="2025-12-28 至 2027-01-01，9,652 次贡献，活跃 305 天，最长连续 118 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=c0b452f1c2f3"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=c0b452f1c2f3" alt="2025-12-28 至 2027-01-02，9,664 次贡献，活跃 306 天，最长连续 119 天。点击按日期查看。"></picture></a>
 
 ### 我到底几点在写代码？
 
-<a href="https://github.com/search?q=author%3Azxbdzh+is%3Apublic&amp;type=commits&amp;s=author-date&amp;o=desc"><picture><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hours.svg?v=2f08508544eb" alt="最近公开提交的北京时间分布，按提交作者时间统计，不代表工时"></picture></a>
+<a href="https://github.com/search?q=author%3Azxbdzh+is%3Apublic&amp;type=commits&amp;s=author-date&amp;o=desc"><picture><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/hours.svg?v=302fe2eb904d" alt="最近公开提交的北京时间分布，按提交作者时间统计，不代表工时"></picture></a>
 
 <details>
 <summary><strong>更多开发者数据</strong> · 日历与习惯</summary>
 
 <p align="center">
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=45350ddb2279" alt="立体贡献日历：9,652 次贡献，最长连续 118 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=63fb264f8d7e" alt="立体贡献日历：9,664 次贡献，最长连续 119 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
 </p>
 <p align="center">
-<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=dba83628e7be" alt="本期星期一到星期日的贡献次数"></picture>
+<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=711341e582be" alt="本期星期一到星期日的贡献次数"></picture>
 <a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/repo-languages.svg?v=1c9ce5916f24" alt="按仓库数量排名的前五种主语言，不含 Fork 和未识别语言的仓库"></picture></a>
 </p>
 
