@@ -134,7 +134,7 @@
 
 ### 写代码的日子
 
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=c0b452f1c2f3"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=c0b452f1c2f3" alt="2025-12-28 至 2027-01-02，9,664 次贡献，活跃 306 天，最长连续 119 天。点击按日期查看。"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><source media="(max-width: 680px)" srcset="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve-mobile.svg?v=5348888125ed"><img width="100%" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/curve.svg?v=5348888125ed" alt="2025-12-28 至 2027-01-02，9,678 次贡献，活跃 306 天，最长连续 119 天。点击按日期查看。"></picture></a>
 
 ### 我到底几点在写代码？
 
@@ -144,10 +144,10 @@
 <summary><strong>更多开发者数据</strong> · 日历与习惯</summary>
 
 <p align="center">
-<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=63fb264f8d7e" alt="立体贡献日历：9,664 次贡献，最长连续 119 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
+<a href="https://zxbdzh.github.io/zxbdzh/#activity"><picture><img width="788" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/calendar.svg?v=a3556676dd06" alt="立体贡献日历：9,678 次贡献，最长连续 119 天，单日最高 343 次" title="柱高按对数分档，点击查看逐日数据"></picture></a>
 </p>
 <p align="center">
-<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=711341e582be" alt="本期星期一到星期日的贡献次数"></picture>
+<picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/weekdays.svg?v=8413456d4618" alt="本期星期一到星期日的贡献次数"></picture>
 <a href="https://github.com/zxbdzh?tab=repositories&amp;type=source"><picture><img width="392" src="https://raw.githubusercontent.com/zxbdzh/zxbdzh/main/site/repo-languages.svg?v=1c9ce5916f24" alt="按仓库数量排名的前五种主语言，不含 Fork 和未识别语言的仓库"></picture></a>
 </p>
 
